@@ -1,4 +1,4 @@
-# SSC CGL Typing Test — typingtest.upscone.in
+# SSC CGL Typing Test — pyqpulse.in
 
 Standalone SSC CGL DEST typing-test website (separate from UPSCOne web/native repos).
 
@@ -15,4 +15,4 @@ Static site served by nginx from `/opt/apps/typingtest`.
 cd /opt/apps/typingtest && ./deploy.sh
 ```
 
-DNS: GoDaddy A record `typingtest` -> Oracle VM IP. HTTPS via certbot after DNS resolves.
+DNS: DNS A records `@` and `www` -> Oracle VM IP. HTTPS via certbot after DNS resolves.
