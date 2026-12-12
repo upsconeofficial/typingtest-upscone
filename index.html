@@ -1,0 +1,1162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>SSC CGL Typing Test — DEST</title>
+<meta name="description" content="Free SSC CGL DEST typing test in the exact exam interface: 15 minutes, 2,000 key depressions, full and half mistake analysis, gross and net speed, accuracy and error percentage." />
+<link rel="canonical" href="https://typingtest.upscone.in/" />
+<meta property="og:title" content="SSC CGL Typing Test — DEST" />
+<meta property="og:description" content="Exact SSC CGL DEST interface replica: 15-minute typing test with SSC full/half mistake result and analysis." />
+<meta property="og:url" content="https://typingtest.upscone.in/" />
+<meta property="og:type" content="website" />
+
+<style>
+  :root{
+    --bg:#e8eef5; --surface:#ffffff; --surface2:#f4f6fa; --ink:#17233b; --muted:#5b6a84;
+    --line:#d7dee9; --blue:#0b4f9c; --blue2:#083a75; --sky:#e8f1fc; --green:#137333; --green-bg:#e6f4ea;
+    --red:#b3261e; --red-bg:#fce8e6; --amber:#8a5a00; --amber-bg:#fef3d8; --purple:#6b21a8; --purple-bg:#f3e8fd;
+    --shadow:none;
+  }
+    *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;font-family:Arial,Tahoma,Helvetica,sans-serif;background:var(--bg);color:var(--ink);
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));line-height:1.5}
+  button,input,select,textarea{font:inherit;color:inherit}
+  button{min-height:44px;cursor:pointer}
+  [hidden]{display:none!important}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px 48px}
+
+  /* ---------- Home ---------- */
+  .topband{background:#083a75;color:#fff;margin:0 0 20px}
+  .topband .wrap{padding-top:26px;padding-bottom:22px}
+  .topband h1{margin:0;font-size:clamp(26px,4.5vw,38px);line-height:1.15;font-weight:700}
+  .topband p{margin:6px 0 0;color:#cfe2f7;font-size:15px}
+  .statstrip{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .statstrip div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:2px;padding:8px 14px}
+  .statstrip b{display:block;font-size:19px;line-height:1.2}
+  .statstrip span{font-size:12px;color:#cfe2f7;text-transform:uppercase;letter-spacing:.04em}
+  h2.section{font-size:20px;margin:28px 0 4px}
+  .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+  .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .mode{background:var(--surface);border:2px solid var(--line);border-radius:2px;padding:16px;text-align:left;box-shadow:var(--shadow);width:100%}
+  .mode b{font-size:16px;display:block}
+  .mode span{color:var(--muted);font-size:13.5px;display:block;margin-top:3px}
+  .mode .tag{display:inline-block;background:var(--sky);color:var(--blue);font-weight:700;font-size:12px;
+    border-radius:2px;padding:2px 10px;margin-bottom:8px}
+  .mode[aria-pressed="true"]{border-color:var(--blue);background:var(--sky)}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}
+  .filters input[type="search"],.filters select{min-height:44px;border:1px solid var(--line);border-radius:2px;
+    background:var(--surface);padding:8px 12px;font-size:15px}
+  .filters input[type="search"]{flex:1 1 220px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:14px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:16px;box-shadow:var(--shadow);
+    display:flex;flex-direction:column;gap:8px}
+  .card .num{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.05em}
+  .card h3{margin:0;font-size:17px;line-height:1.3}
+  .card .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px;color:var(--muted)}
+  .card .meta span{background:var(--surface2);border:1px solid var(--line);border-radius:2px;padding:2px 9px}
+  .card .snippet{color:var(--muted);font-size:13.5px;margin:0;display:-webkit-box;-webkit-line-clamp:3;
+    -webkit-box-orient:vertical;overflow:hidden}
+  .card .spacer{flex:1}
+  .btn{background:#0b4f9c;color:#fff;border:1px solid #083a75;border-radius:2px;padding:10px 20px;font-weight:700}
+  .btn:hover{background:#083a75}
+  .btn:disabled{opacity:.45;cursor:not-allowed}
+  .btn.secondary{background:#f0f0f0;color:#1a1a1a;border:1px solid #8fa3bd}
+  .btn.secondary:hover{background:#e2e8f2}
+  .btn.danger{background:#0b4f9c;border-color:#083a75;color:#fff}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:18px 20px}
+  .panel h3{margin:0 0 8px;font-size:16px}
+  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:720px){.twocol{grid-template-columns:1fr}}
+  table.plain{width:100%;border-collapse:collapse;font-size:14.5px}
+  table.plain th,table.plain td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  table.plain th{background:#eef3fa}
+  .formula{font-family:ui-monospace,Consolas,monospace;background:var(--surface2);border:1px solid var(--line);
+    border-radius:2px;padding:10px 14px;font-size:13.5px;overflow-wrap:anywhere}
+  .histwrap{overflow-x:auto}
+  .empty{color:var(--muted);font-size:14.5px}
+  .foot{color:var(--muted);font-size:13px;margin-top:34px}
+  .foot a{color:var(--blue);display:inline-block;padding:6px 0}
+
+  /* ---------- Instruction screen (exam style) ---------- */
+  .exam{--e-ink:#1a1a1a;--e-muted:#555;--e-line:#b9c4d4;--e-blue:#0b4f9c;background:#e8eef5;color:var(--e-ink);
+    min-height:100dvh;font-family:Arial,Tahoma,Helvetica,sans-serif}
+  .exam .bar{background:#083a75;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;
+    align-items:center;justify-content:space-between}
+  .exam .bar .t{font-weight:700;font-size:16px}
+  .exam .bar .s{font-size:13px;color:#cfe2f7}
+  .exam .sheet{max-width:920px;margin:18px auto;background:#fff;border:1px solid var(--e-line);padding:22px 26px 26px}
+  @media(max-width:640px){.exam .sheet{margin:10px;padding:16px}}
+  .exam h2{margin:0 0 4px;font-size:20px;text-align:center}
+  .exam .centre{text-align:center;color:var(--e-muted);font-size:13.5px;margin:0 0 16px}
+  .exam table.info{width:100%;border-collapse:collapse;font-size:14.5px;margin-bottom:18px}
+  .exam table.info th,.exam table.info td{border:1px solid var(--e-line);padding:8px 10px;text-align:left}
+  .exam table.info th{background:#eef3fa;width:38%;font-weight:700}
+  .candform{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:18px}
+  @media(max-width:720px){.candform{grid-template-columns:1fr}}
+  .candform label{font-size:13.5px;font-weight:700;display:block}
+  .candform input,.candform select{width:100%;min-height:44px;border:1px solid #8fa3bd;border-radius:2px;
+    padding:8px 10px;margin-top:4px;font-size:15px;background:#fff;color:#1a1a1a}
+  .exam ol.rules{margin:0 0 16px;padding-left:22px;font-size:14.5px}
+  .exam ol.rules li{margin:7px 0}
+  .seg{display:inline-flex;border:1px solid #8fa3bd;border-radius:2px;overflow:hidden;max-width:100%}
+  .seg button{background:#f0f0f0;border:0;padding:10px 18px;font-weight:700;color:#33475f;min-height:44px}
+  .seg button[aria-pressed="true"]{background:#0b4f9c;color:#fff}
+  .declare{display:flex;gap:12px;align-items:flex-start;background:#eef3fa;border:1px solid var(--e-line);
+    padding:14px 16px;font-size:14.5px;cursor:pointer;margin:18px 0}
+  .declare input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:#0b4f9c}
+  .exam .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+  /* ---------- Test screen (TCS iON-style exam screen) ---------- */
+  .testscreen{position:fixed;inset:0;background:#e8eef5;color:#1a1a1a;font-family:Arial,Tahoma,Helvetica,sans-serif;
+    display:flex;flex-direction:column;z-index:20;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  .testhead{background:#083a75;color:#fff;padding:8px 14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .testhead .examname{font-weight:700;font-size:15px;line-height:1.25}
+  .testhead .examname small{display:block;font-weight:400;color:#cfe2f7;font-size:12px}
+  .testhead .sp{flex:1}
+  .timeleft{color:#fff;font-size:16px;font-weight:700;white-space:nowrap}
+  .timeleft .clock{font-family:ui-monospace,Consolas,monospace;font-size:20px}
+  .timeleft.low .clock{color:#ffb3ae}
+  .fsbtn{background:#f0f0f0;border:1px solid #8fa3bd;color:#1a1a1a;border-radius:2px;padding:8px 12px;font-size:13px;font-weight:700}
+  .sectionbar{background:#c9d6e8;border-bottom:1px solid #8fa3bd;padding:6px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+  .sectionbar .sectab{background:#fff;border:1px solid #8fa3bd;border-bottom:3px solid #083a75;padding:5px 16px;font-weight:700;color:#083a75}
+  .sectionbar .qlabel{margin-left:auto;font-weight:700;color:#33475f}
+  .testsub{background:#eef3fa;border-bottom:1px solid #b9c4d4;padding:6px 14px;display:flex;flex-wrap:wrap;
+    gap:4px 22px;font-size:13.5px;align-items:center}
+  .testsub b{font-variant-numeric:tabular-nums}
+  .testsub .seg button{padding:5px 12px;min-height:36px;font-size:13px}
+  .testlayout{flex:1;display:flex;min-height:0}
+  .testmain{flex:1;display:flex;flex-direction:column;min-width:0}
+  .testbody{flex:1;display:flex;flex-direction:column;gap:10px;padding:12px 14px;min-height:0;width:100%}
+  .candpanel{width:212px;flex:none;background:#e8eef5;border-left:1px solid #b9c4d4;padding:14px;font-size:13px;overflow-y:auto}
+  .candpanel .photo{width:110px;height:130px;background:#cfd8e4;border:1px solid #8fa3bd;margin:0 auto 12px;
+    display:flex;align-items:center;justify-content:center;color:#5b6a84;font-size:12px;text-align:center}
+  .candpanel table{width:100%;border-collapse:collapse}
+  .candpanel th,.candpanel td{border:1px solid #b9c4d4;padding:6px 8px;text-align:left;vertical-align:top;background:#fff;overflow-wrap:anywhere}
+  .candpanel th{background:#eef3fa;width:42%}
+  @media(max-width:820px){
+    .testlayout{flex-direction:column}
+    .candpanel{width:100%;border-left:0;border-top:1px solid #b9c4d4;padding:8px 14px;display:flex;gap:14px;align-items:center;order:2}
+    .candpanel .photo{width:58px;height:62px;margin:0;flex:none;font-size:10px}
+    .candpanel table{flex:1}
+    .testmain{order:1;min-height:0}
+  }
+  .pane{display:flex;flex-direction:column;min-height:0}
+  .pane.master{flex:1.05}.pane.typing{flex:1}
+  .pane .plabel{font-size:12.5px;font-weight:700;color:#33475f;margin:0 0 5px}
+  .masterbox{flex:1;overflow-y:auto;background:#fff;border:1px solid #8fa3bd;border-radius:2px;
+    padding:14px 16px;font-size:17px;line-height:1.7;user-select:none;-webkit-user-select:none;min-height:80px;color:#000}
+  .masterbox .w.cur{background:#ffe082}
+  .masterbox .w.ok{color:#137333}
+  .masterbox .w.bad{color:#b3261e;text-decoration:underline}
+  #typebox{flex:1;width:100%;resize:none;background:#fff;border:1px solid #8fa3bd;border-radius:2px;
+    padding:14px 16px;font-size:17px;line-height:1.7;font-family:Arial,Tahoma,Helvetica,sans-serif;color:#000;min-height:80px}
+  #typebox:focus{outline:2px solid #0b4f9c;outline-offset:0}
+  #typebox:disabled{background:#f0f0f0;color:#666}
+  .practicestrip{background:#fff8e1;border:1px solid #e3c878;border-radius:2px;padding:8px 12px;font-size:14px;
+    max-height:70px;overflow-y:auto}
+  .practicestrip .ok{color:#137333}.practicestrip .bad{color:#b3261e;font-weight:700}
+  .testfoot{background:#dbe5f1;border-top:1px solid #8fa3bd;padding:10px 14px;display:flex;flex-wrap:wrap;
+    gap:10px;align-items:center;justify-content:space-between}
+  .testfoot .note{font-size:13px;color:#33475f}
+  .modalback{position:fixed;inset:0;background:rgba(8,25,50,.55);z-index:40;display:flex;align-items:center;
+    justify-content:center;padding:18px}
+  .modal{background:#fff;color:#1a1a1a;border:1px solid #8fa3bd;border-radius:2px;max-width:440px;width:100%;padding:0;
+    font-family:Arial,Tahoma,Helvetica,sans-serif}
+  .modal .mhead{background:#083a75;color:#fff;font-weight:700;padding:10px 16px;font-size:15px}
+  .modal .mbody{padding:16px}
+  .modal p{margin:0 0 18px;font-size:14.5px}
+  .modal .row{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
+
+  /* ---------- Result (official summary table + analysis, same palette) ---------- */
+  .resultbar{background:#083a75;color:#fff;padding:10px 16px;margin:18px 0 0}
+  .resultbar h2{margin:0;font-size:18px}
+  .resultbar p{margin:2px 0 0;color:#cfe2f7;font-size:13px}
+  .greybar{background:#dbe5f1;border:1px solid #b9c4d4;color:#083a75;font-weight:700;padding:8px 14px;margin:22px 0 0;font-size:15px}
+  .summarytable{width:100%;border-collapse:collapse;background:#fff;font-size:14.5px}
+  .summarytable th,.summarytable td{border:1px solid #b9c4d4;padding:8px 12px;text-align:left}
+  .summarytable th{background:#eef3fa;width:36%}
+  .summarytable td{font-variant-numeric:tabular-nums}
+  .verdictcell-pass{color:#137333;font-weight:700;font-size:17px}
+  .verdictcell-fail{color:#b3261e;font-weight:700;font-size:17px}
+  .catrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#eef3fa;border:1px solid #b9c4d4;
+    border-top:0;padding:10px 14px;font-size:14.5px}
+  .catrow select{min-height:44px;border:1px solid #8fa3bd;border-radius:2px;background:#fff;padding:8px 10px}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+  @media(max-width:760px){.compare{grid-template-columns:1fr}}
+  .compare .box{background:#fff;border:1px solid #b9c4d4;border-radius:2px;padding:14px 16px;
+    font-size:15px;line-height:1.8;max-height:420px;overflow-y:auto}
+  .compare h3{margin:0 0 6px;font-size:13px;color:#33475f}
+  .cw-wrong{background:#fef3d8;color:#8a5a00;padding:0 2px;font-weight:700}
+  .cw-missed{background:#fce8e6;color:#b3261e;padding:0 2px;text-decoration:line-through}
+  .cw-extra{background:#f3e8fd;color:#6b21a8;padding:0 2px;font-weight:700}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--muted);margin:10px 0}
+  .errlist{max-height:380px;overflow-y:auto;border:1px solid #b9c4d4;background:#fff;margin-top:14px}
+  .errrow{display:grid;grid-template-columns:44px 1fr 1fr 1.3fr;gap:10px;padding:9px 14px;border-bottom:1px solid #d7dee9;
+    font-size:14.5px;align-items:center}
+  .errrow.head{font-weight:700;color:#33475f;font-size:12.5px;position:sticky;top:0;background:#eef3fa}
+  @media(max-width:640px){.errrow{grid-template-columns:30px 1fr 1fr}.errrow .etype{grid-column:2/4}}
+  .pill{display:inline-block;border:1px solid;padding:1px 10px;font-size:12px;font-weight:700}
+  .pill.full{background:#fce8e6;color:#b3261e;border-color:#e5a49f}
+  .pill.half{background:#fef3d8;color:#8a5a00;border-color:#e3c878}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chips span{background:#eef3fa;border:1px solid #b9c4d4;padding:5px 12px;font-size:14px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+  .chartbox{background:#fff;border:1px solid #b9c4d4;padding:16px;margin-top:14px}
+  @media print{
+    .topband,.actions,.filters,.modes,.testscreen,.modalback{display:none!important}
+    body{background:#fff;color:#000}
+  }
+  </style>
+</head>
+<body>
+
+<!-- ================= HOME ================= -->
+<div id="screen-home">
+  <header class="topband">
+    <div class="wrap">
+      <h1>SSC CGL Typing Test</h1>
+      <p>Data Entry Speed Test (DEST) &middot; Tier-II, Paper-I, Section-IV &middot; exam-screen replica for practice</p>
+      <div class="statstrip">
+        <div><b>15 minutes</b><span>Duration</span></div>
+        <div><b>~2,000</b><span>Key depressions</span></div>
+        <div><b>8,000 KDPH</b><span>Speed standard</span></div>
+        <div><b>~27 WPM</b><span>Equivalent speed</span></div>
+        <div><b>Qualifying</b><span>Nature of test</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2 class="section">1. Choose your test</h2>
+    <p class="sub">The CGL DEST is the default and always runs for exactly 15 minutes. The other modes are separate practice options and never change the CGL test.</p>
+    <div class="modes" id="mode-cards" role="group" aria-label="Test mode"></div>
+
+    <h2 class="section">2. Choose a passage</h2>
+    <p class="sub">CGL-pattern practice passages in the style of the real DEST — general awareness, governance, economy, environment and technology prose with capitals, punctuation, dates and figures. These are practice passages written to the CGL pattern, not official SSC passages.</p>
+    <div class="filters">
+      <input type="search" id="f-search" placeholder="Search passages by title or topic…" aria-label="Search passages" />
+      <select id="f-topic" aria-label="Filter by topic"><option value="">All topics</option></select>
+      <select id="f-diff" aria-label="Filter by difficulty">
+        <option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option>
+      </select>
+    </div>
+    <div class="grid" id="passage-grid"></div>
+    <p class="empty" id="no-passages" hidden>No passage matches that search. Clear the filters to see all passages.</p>
+
+    <h2 class="section">How the SSC scoring works</h2>
+    <p class="sub">The result page uses the SSC method below — the same formulas are shown again with your numbers after every test.</p>
+    <div class="twocol">
+      <div class="panel">
+        <h3>Full mistakes — 1 mark each</h3>
+        <p class="sub" style="margin:0">Omission of a word, substitution of a word, addition of an extra word, spelling error, repetition of a word, and an incomplete word left at the end.</p>
+        <h3 style="margin-top:16px">Half mistakes — 0.5 mark each</h3>
+        <p class="sub" style="margin:0">Spacing errors, punctuation errors, wrong capital or small letter, transposition / wrong word order, and paragraph errors (extra line breaks or tabs).</p>
+      </div>
+      <div class="panel">
+        <h3>Formulas</h3>
+        <p class="formula">5 key depressions = 1 word<br/>
+        Gross WPM = (key depressions ÷ 5) ÷ minutes<br/>
+        Weighted errors = full mistakes + (half mistakes ÷ 2)<br/>
+        Error % = weighted errors ÷ total passage words × 100<br/>
+        Net WPM = gross WPM − (weighted errors ÷ minutes)</p>
+        <p class="sub" style="margin:10px 0 0">If you submit early, the official gross and net speed are still calculated over the full test duration, as in the exam. Your actual pace for the time you typed is shown separately.</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px">
+      <h3>Maximum errors allowed to qualify (CGL DEST, general posts)</h3>
+      <table class="plain">
+        <tr><th>Category</th><th>Maximum error</th><th>Minimum accuracy</th></tr>
+        <tr><td>UR (General)</td><td>20%</td><td>80%</td></tr>
+        <tr><td>OBC / EWS</td><td>25%</td><td>75%</td></tr>
+        <tr><td>SC / ST / Other categories</td><td>30%</td><td>70%</td></tr>
+      </table>
+      <p class="sub" style="margin:10px 0 0">Some posts (for example Tax Assistant) prescribe a higher DEST standard with a much lower error limit. Aim well below your category limit to be safe for every post.</p>
+    </div>
+
+    <h2 class="section">Your attempts</h2>
+    <p class="sub" id="history-sub">Attempts from this session appear here, with your best net speed.</p>
+    <div class="panel histwrap" id="history-box"><p class="empty" style="margin:0">No attempt yet. Pick a passage above and take your first test.</p></div>
+
+    <p class="foot">Practice replica built to the SSC CGL DEST pattern: 15 minutes, about 2,000 key depressions, 8,000 key depressions per hour. Always confirm the rules for your exam year in the official SSC notification at
+      <a href="https://ssc.gov.in" target="_blank" rel="noopener">ssc.gov.in</a>.
+      Rule references:
+      <a href="https://www.oliveboard.in/blog/ssc-cgl-typing-test-error/" target="_blank" rel="noopener">Oliveboard — CGL typing error rules</a> ·
+      <a href="https://governmenttyping.com/exams/ssc-cgl-deo" target="_blank" rel="noopener">GovernmentTyping — CGL DEST</a> ·
+      <a href="https://91typing.com/exam-typing/practice/ssc-cgl-dest-typing-test" target="_blank" rel="noopener">91Typing — CGL DEST</a>
+    </p>
+  </main>
+</div>
+
+<!-- ================= INSTRUCTIONS ================= -->
+<div id="screen-instructions" class="exam" hidden>
+  <div class="bar">
+    <div><span class="t" id="ins-exam-name">SSC CGL — Data Entry Speed Test (DEST)</span><br/>
+    <span class="s">Tier-II &middot; Paper-I &middot; Section-IV</span></div>
+    <div class="s" id="ins-clock-note">Timer starts when the test screen opens</div>
+  </div>
+  <div class="sheet">
+    <h2>Instructions to the Candidates</h2>
+    <p class="centre">Read all instructions carefully before you begin. The test will not pause once it starts.</p>
+    <table class="info">
+      <tr><th>Test</th><td id="ins-test">Data Entry Speed Test (DEST)</td></tr>
+      <tr><th>Passage</th><td id="ins-passage">—</td></tr>
+      <tr><th>Duration</th><td id="ins-duration">15 minutes (00:15:00)</td></tr>
+      <tr><th>Passage size</th><td id="ins-size">About 2,000 key depressions</td></tr>
+      <tr><th>Speed standard</th><td id="ins-standard">8,000 key depressions per hour (about 27 WPM)</td></tr>
+    </table>
+
+    <div class="candform">
+      <label>Candidate name
+        <input id="cand-name" type="text" placeholder="Your name" autocomplete="off" /></label>
+      <label>Roll number
+        <input id="cand-roll" type="text" placeholder="Practice roll number" autocomplete="off" /></label>
+      <label>Category
+        <select id="cand-category">
+          <option value="UR">UR (General) — max 20% errors</option>
+          <option value="OBC">OBC — max 25% errors</option>
+          <option value="EWS">EWS — max 25% errors</option>
+          <option value="SC">SC — max 30% errors</option>
+          <option value="ST">ST — max 30% errors</option>
+          <option value="OTHER">Other categories — max 30% errors</option>
+        </select></label>
+    </div>
+
+    <ol class="rules">
+      <li>The duration of the test is <b id="ins-rule-duration">15 minutes</b>. The countdown timer at the top-right of the test screen shows the time remaining in HH:MM:SS. The timer starts the moment the test screen opens and there is <b>no pause</b>.</li>
+      <li>The master passage is displayed in the <b>upper window</b>. Type the same passage in the <b>lower window</b>. Scroll the passage yourself — nothing is highlighted and the passage does not scroll automatically in Exam Mode.</li>
+      <li>Type capitals, small letters, punctuation marks, numbers and figures <b>exactly</b> as shown in the passage. The passage is one paragraph: do not press Enter or Tab.</li>
+      <li><b>Backspace, Delete and the arrow keys work.</b> You may click in your typed text to place the cursor and correct mistakes within the time limit.</li>
+      <li>Copy, paste, cut, drag-and-drop and right-click are <b>disabled</b>. Spellcheck and autocorrect are off, as in the examination hall.</li>
+      <li>Only the key-depression and word counters are shown during the test. Your speed and errors are calculated after submission, by the SSC full-mistake and half-mistake method.</li>
+      <li>When the timer reaches <b>00:00:00</b>, the test is submitted automatically and the typing window is frozen. If you submit early, your official speed is still calculated over the full duration.</li>
+      <li>Use a computer with a physical keyboard for the real exam feel. You may switch to full screen from the test screen.</li>
+    </ol>
+
+    <p style="font-size:14.5px;margin:0 0 8px"><b>Screen mode:</b> Exam Mode is the real exam screen — no highlighting. Practice Mode highlights correct and wrong words while you type, for learning.</p>
+    <div class="seg" role="group" aria-label="Screen mode">
+      <button type="button" id="seg-exam" aria-pressed="true">Exam Mode</button>
+      <button type="button" id="seg-practice" aria-pressed="false">Practice Mode</button>
+    </div>
+
+    <label class="declare">
+      <input type="checkbox" id="declare" aria-label="I have read and understood all the instructions" />
+      <span>I have read and understood all the instructions. I understand that the timer will start as soon as the test screen opens, that it cannot be paused, and that the test will be submitted automatically when the time is over.</span>
+    </label>
+
+    <div class="actions">
+      <button type="button" class="btn secondary" id="ins-back">&larr; Back to passage list</button>
+      <button type="button" class="btn" id="ins-begin" disabled>I am ready to begin</button>
+    </div>
+  </div>
+</div>
+
+<!-- ================= TEST ================= -->
+<div id="screen-test" class="testscreen" hidden>
+  <div class="testhead">
+    <div class="examname"><span id="test-exam-name">SSC CGL — Data Entry Speed Test (DEST)</span>
+      <small id="test-section">Tier-II &middot; Paper-I &middot; Section-IV</small></div>
+    <div class="sp"></div>
+    <button type="button" class="fsbtn" id="btn-fullscreen">Full Screen</button>
+    <div class="timeleft" id="timerbox">Time Left : <span class="clock" id="clock">00:15:00</span></div>
+  </div>
+  <div class="sectionbar">
+    <span>Section :</span>
+    <span class="sectab" id="section-tab">Data Entry Speed Test</span>
+    <span class="qlabel" id="question-label">Question No. 1 &middot; Passage</span>
+  </div>
+  <div class="testsub">
+    <span>Passage: <b id="test-passage-name">—</b></span>
+    <span>Key Depressions: <b id="count-kd">0</b> / <b id="count-target">2,000</b></span>
+    <span>Words Typed: <b id="count-words">0</b></span>
+    <span style="flex:1"></span>
+    <span class="seg" role="group" aria-label="Screen mode during test">
+      <button type="button" id="tseg-exam" aria-pressed="true">Exam</button>
+      <button type="button" id="tseg-practice" aria-pressed="false">Practice</button>
+    </span>
+  </div>
+  <div class="testlayout">
+    <div class="testmain">
+      <div class="testbody">
+        <div class="pane master">
+          <p class="plabel">Master Passage :</p>
+          <div class="masterbox" id="masterbox" aria-label="Master passage"></div>
+        </div>
+        <div class="practicestrip" id="practicestrip" hidden></div>
+        <div class="pane typing">
+          <p class="plabel">Type the above passage here :</p>
+          <textarea id="typebox" aria-label="Type the passage here" spellcheck="false" autocomplete="off"
+            autocorrect="off" autocapitalize="off" wrap="soft"></textarea>
+        </div>
+      </div>
+    </div>
+    <aside class="candpanel" aria-label="Candidate details">
+      <div class="photo">Candidate<br/>Photo</div>
+      <table>
+        <tr><th>Candidate Name</th><td id="panel-name">Candidate</td></tr>
+        <tr><th>Roll Number</th><td id="panel-roll">—</td></tr>
+        <tr><th>Subject</th><td id="panel-subject">Data Entry Speed Test</td></tr>
+        <tr><th>Section</th><td id="panel-section">Section-IV</td></tr>
+      </table>
+    </aside>
+  </div>
+  <div class="testfoot">
+    <span class="note">Backspace, Delete and arrow keys work. Copy-paste is disabled. The test submits itself at 00:00:00.</span>
+    <button type="button" class="btn" id="btn-submit">Submit</button>
+  </div>
+</div>
+
+<div class="modalback" id="confirm-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="mhead" id="confirm-title">Submit Test</div>
+    <div class="mbody">
+      <p id="confirm-text">Are you sure you want to submit?</p>
+      <div class="row">
+        <button type="button" class="btn secondary" id="confirm-cancel">No</button>
+        <button type="button" class="btn" id="confirm-submit">Yes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= RESULT ================= -->
+<div id="screen-result" hidden>
+  <main class="wrap" id="result-wrap"></main>
+</div>
+
+<script>
+"use strict";
+var MODES = [
+  {id:"cgl", name:"SSC CGL DEST", tag:"Main test · default", minutes:15, targetKD:2000,
+   examName:"SSC CGL — Data Entry Speed Test (DEST)", section:"Tier-II · Paper-I · Section-IV",
+   desc:"15 minutes · about 2,000 key depressions · 8,000 KDPH. The real CGL test, exactly timed.",
+   standard:"8,000 key depressions per hour (about 27 WPM)"},
+  {id:"chsl", name:"SSC CHSL Typing", tag:"Extra mode", minutes:10, targetKD:1750,
+   examName:"SSC CHSL — Typing Test", section:"LDC / JSA · English typing",
+   desc:"10 minutes · about 1,750 key depressions · 35 WPM. Passage excerpt sized for CHSL.",
+   standard:"35 words per minute (10,500 key depressions per hour)"},
+  {id:"p10", name:"Practice — 10 minutes", tag:"Extra mode", minutes:10, targetKD:1400,
+   examName:"Typing Practice — 10 Minutes", section:"Practice mode · SSC scoring",
+   desc:"10 minutes on a shorter excerpt. Same SSC full/half mistake scoring.",
+   standard:"Practice pace — scored by the SSC method"},
+  {id:"p5", name:"Practice — 5 minutes", tag:"Extra mode", minutes:5, targetKD:750,
+   examName:"Typing Practice — 5 Minutes", section:"Practice mode · SSC scoring",
+   desc:"5 minutes on a short excerpt for daily speed drills. Same SSC scoring.",
+   standard:"Practice pace — scored by the SSC method"}
+];
+var CATEGORY_LIMITS = {UR:20, OBC:25, EWS:25, SC:30, ST:30, OTHER:30};
+var CATEGORY_NAMES = {UR:"UR (General)", OBC:"OBC", EWS:"EWS", SC:"SC", ST:"ST", OTHER:"Other categories"};
+</script>
+<script>
+var PASSAGES = [
+{title:"Digital Services Reach Every Village",topic:"Digital India",diff:"Medium",text:"The spread of digital services has quietly changed the way a common citizen deals with the Government. A farmer who once travelled 40 kilometres to a district office can now apply for a certificate, check the status of his application and receive the document on his mobile phone within a few days. Over the last ten years, more than 5 lakh common service centres have been opened in rural and remote areas, and nearly 90 per cent of villages now have some form of internet connectivity. The change is not only about technology, but also about trust. When a widow receives her pension directly in her bank account on the 1st of every month, she does not have to depend on any middleman. Similarly, a student in a small town can attend an online class, download study material and appear in a mock test without leaving his home. However, the task is far from complete. In many hilly and tribal areas, the network is still weak, and the cost of a smart phone remains high for poor families. Digital literacy is another challenge, because a device alone cannot help a person who cannot read the instructions on the screen. The Government has therefore started training programmes in 28 States, with a target of covering 6 crore rural households. Banks, post offices and panchayats are working together so that no citizen is left behind. If these efforts continue with honesty and patience, the distance between the citizen and the State will keep shrinking, and public services will become faster, cheaper and far more transparent for everyone."},
+{title:"The Indian Economy on a Steady Path",topic:"Economy",diff:"Hard",text:"India remains one of the fastest growing major economies in the world, even though global conditions have remained uncertain during the last three years. According to official estimates, the economy grew by 7.2 per cent in the financial year 2023-24, supported by strong investment in roads, railways and housing. The services sector, which contributes nearly 55 per cent of the total output, recorded healthy growth in information technology, banking and tourism. Agriculture, which still employs about 45 per cent of the work force, faced a difficult monsoon in some regions, yet food grain production crossed 330 million tonnes. Inflation, which had touched 7.8 per cent in April 2022, gradually came down to below 5 per cent, giving relief to common households. The Reserve Bank of India kept the policy rate unchanged for several meetings, balancing the need for growth with the duty to control prices. Exports of goods and services together crossed 770 billion dollars, while foreign exchange reserves stayed above 640 billion dollars for most of the year. Small and medium enterprises received special attention through credit guarantee schemes, because they create the largest number of jobs after agriculture. Experts believe that the real test lies in creating quality employment for the 1 crore young people who join the labour force every year. If reforms in land, labour and logistics continue, and if States compete to attract investment, India can sustain high growth for a long period and move steadily towards the goal of becoming a developed nation by the year 2047."},
+{title:"Protecting Our Rivers and Forests",topic:"Environment",diff:"Medium",text:"Rivers have shaped the history and culture of India for thousands of years. The Ganga, the Yamuna, the Godavari and the Kaveri are not merely sources of water; they are the lifelines of crores of people who depend on them for drinking, farming and industry. Yet today, many of these rivers carry untreated sewage, industrial waste and plastic that make the water unfit for use. In some stretches, the level of dissolved oxygen has fallen below 4 milligrams per litre, which is dangerous for fish and other aquatic life. Cleaning a river is not the work of the Government alone. Municipal bodies must build and maintain sewage treatment plants, industries must treat their waste before releasing it, and citizens must stop throwing garbage into the water. The experience of the last decade shows that where local communities were involved, the results were far better. Forests face a similar challenge. India has about 21 per cent of its land under forest cover, but dense forests are shrinking in several districts because of mining, encroachment and frequent fires. A single large tree can absorb nearly 21 kilograms of carbon dioxide in a year and can cool the air around it by 2 to 4 degrees. Plantation drives are useful only when the saplings are protected for at least 3 years. Schools, village panchayats and self help groups can play a major role in this task. Protecting rivers and forests is not an act of charity towards nature; it is an investment in our own health, our farms and the future of our children."},
+{title:"Health for All, Care for Every Citizen",topic:"Health",diff:"Medium",text:"Good health is the foundation on which education, employment and happiness are built. A country cannot progress if its people fall ill frequently and spend their savings on treatment. In India, a large share of health expenditure is still paid directly by families, and one serious illness can push a poor household into debt. This is why public health insurance and free treatment in Government hospitals have become so important. Under recent schemes, more than 55 crore people are now covered for hospital treatment up to 5 lakh rupees per family every year. At the same time, over 1.6 lakh health and wellness centres have been opened, where a patient can get basic tests, medicines and advice near his home. Prevention is always cheaper than cure. Clean drinking water, proper sanitation, balanced food and regular exercise can prevent nearly 40 per cent of common diseases. Vaccination has already helped India eliminate smallpox and polio, and the same approach is now being used against measles and tuberculosis. The target is to reduce the number of tuberculosis patients by 80 per cent before the year 2030. Doctors and nurses remain in short supply in rural areas, where one doctor often serves more than 10,000 people. New medical colleges in district towns, better pay for rural postings and telemedicine services can slowly correct this imbalance. Health is not only the duty of hospitals; it is a shared responsibility of families, schools, employers and the State working together with patience and discipline."},
+{title:"Education That Builds Character and Skill",topic:"Education",diff:"Easy",text:"Education is much more than passing an examination or obtaining a degree. Its true purpose is to build character, develop skill and prepare a young person for the challenges of life. In India, the number of children going to school has risen sharply, and enrolment at the primary level is now close to 100 per cent. Yet learning outcomes remain a matter of concern. Surveys show that many students in Class 5 cannot read a simple paragraph meant for Class 2, and a large number struggle with basic division. The new education policy tries to correct this by giving importance to early childhood care, teaching in the mother tongue and reducing the burden of heavy textbooks. It also allows a student to combine subjects freely, so that a boy who loves music can study it along with mathematics, and a girl interested in farming can learn science with agriculture. Skill based courses have been introduced from Class 6 itself, so that respect for manual work grows from an early age. Teachers are the heart of this system. A trained and motivated teacher can change the life of 40 children in a single year. Regular training, fair salaries and freedom from non teaching duties are therefore essential. Parents also have a role; a home where books are respected and questions are encouraged produces curious minds. If schools, families and society work together, education will create citizens who are not only employable, but also honest, compassionate and ready to serve the nation."},
+{title:"Farming in a Changing Climate",topic:"Agriculture",diff:"Hard",text:"Agriculture continues to be the backbone of rural India, providing livelihood to nearly half of the country's population. In the last crop year, food grain production was estimated at 332.3 million tonnes, including 135 million tonnes of rice and 112 million tonnes of wheat. These figures show the hard work of our farmers, but they also hide serious problems. The average size of a farm holding has fallen below 1.1 hectares, which makes modern machinery difficult to afford. Soil health is declining in many districts because of excessive use of urea, and the water table is falling by nearly 1 metre every year in some parts of Punjab, Haryana and Rajasthan. Climate change has added a new layer of risk. Rainfall is becoming more uncertain, with long dry spells followed by heavy showers that damage standing crops within a few hours. Scientists advise farmers to adopt drip irrigation, which can save up to 50 per cent of water, and to grow millets, pulses and oilseeds that need less water than paddy. Crop insurance, soil health cards and direct benefit transfer of fertiliser subsidy are steps in the right direction, but their success depends on timely payment and honest implementation at the village level. Farmer producer organisations, now numbering more than 10,000, help small farmers bargain better prices and buy inputs at lower cost. If research, credit and markets reach the smallest farmer on time, agriculture can once again become a profitable and respected profession for the youth of India."},
+{title:"India in Space, Pride on Earth",topic:"Science and Space",diff:"Medium",text:"When Chandrayaan-3 landed near the south pole of the Moon on 23 August 2023, millions of Indians watched the final 17 minutes of descent with held breath. With that soft landing, India became the fourth country to reach the lunar surface and the first to land in the difficult southern region. The success was not the result of one day or one team. It came after the hard lessons of Chandrayaan-2 in 2019, when the lander was lost in the final moments. Scientists at the Indian Space Research Organisation studied every failure, redesigned the landing legs, improved the sensors and conducted hundreds of simulations before trying again. The rover Pragyan travelled more than 100 metres on the surface and confirmed the presence of sulphur and other elements in the lunar soil. Space science is not a luxury for a developing country. The same satellites that study the Moon also warn our coastal villages about cyclones, help farmers judge soil moisture, guide fishermen to rich fishing zones and connect remote schools and hospitals. India has launched more than 400 satellites for over 30 countries, earning both revenue and respect. The next goals are even more ambitious: a space station by 2035, a human mission under the Gaganyaan programme, and a sample return mission from the Moon. Young students who watched the landing that evening now dream of becoming scientists themselves. That inspiration may be the greatest achievement of all, because a nation that looks at the stars with confidence also works harder to improve life on Earth."},
+{title:"Good Governance and the Common Citizen",topic:"Governance",diff:"Medium",text:"Good governance is measured not by the number of schemes announced, but by the experience of an ordinary citizen who visits a Government office. Does he get his work done in one visit, or is he sent from one table to another for several days? Does he pay only the official fee, or is he forced to pay something extra? These simple questions decide whether people trust the State. In recent years, many services have been brought online, and applications can now be tracked through a single reference number. Time bound delivery laws in several States promise that a certificate will be issued within 7, 15 or 30 days, failing which the officer must explain the delay. The Right to Information Act, passed in the year 2005, gave citizens a powerful tool to ask questions, and more than 60 lakh applications are filed under it every year. Yet challenges remain. Vacancies in courts have led to more than 4 crore pending cases, and a poor litigant often waits for years to get justice. Police stations in many districts still lack vehicles, computers and trained staff. Training of civil servants now includes field visits, data analysis and interaction with citizens, so that policy is not made only from files. Technology can help, but it cannot replace honesty and empathy. An officer who listens patiently to an old woman, explains the rule in simple language and solves her problem within the law does more for governance than a hundred circulars. Ultimately, good governance means that the weakest citizen receives the same respect as the most powerful one."},
+{title:"Banks, Savings and Financial Inclusion",topic:"Banking",diff:"Hard",text:"A bank account is the first step towards financial security for a poor family. It allows a worker to save small amounts safely, receive wages without depending on cash and borrow at a fair rate when an emergency arises. India has made remarkable progress in this direction. More than 52 crore accounts have been opened under the Jan Dhan programme since August 2014, and the total deposits in these accounts have crossed 2.3 lakh crore rupees. About 56 per cent of these accounts belong to women, which has strengthened their role in household decisions. The growth of digital payments has been equally dramatic. In a single month, the Unified Payments Interface now processes more than 1,400 crore transactions, from a vegetable seller accepting 20 rupees to a large company paying its suppliers. Small shopkeepers who once feared technology now display a printed code at their counter with pride. However, financial inclusion is not complete merely by opening an account. Many accounts remain inactive, credit to small farmers and tiny enterprises is still costly, and fraud through phone calls and fake messages is rising every year. Banks must therefore invest in customer education, simple language communication and quick grievance redressal. The Reserve Bank has directed that complaints should be resolved within 30 days, and banking correspondents in villages must be trained and monitored carefully. A strong and honest banking system protects the savings of the poor, finances the dreams of the young and gives the whole economy the stability it needs to grow."},
+{title:"Railways, the Lifeline of the Nation",topic:"Transport",diff:"Easy",text:"The Indian Railways is often called the lifeline of the nation, and for good reason. Every day, more than 2 crore passengers travel in about 13,000 trains that run across a network of nearly 68,000 kilometres. A student going to his examination, a worker returning to his village for a festival, a soldier joining his unit and a trader carrying goods to a distant market all depend on the same system. In recent years, the railways have changed rapidly. Almost the entire broad gauge network has been electrified, which reduces dependence on diesel and cuts carbon emissions. New trains with modern coaches, automatic doors and better seats have been introduced on busy routes, and the speed of many express trains has been raised from 110 to 130 kilometres per hour. Stations are being rebuilt with lifts, escalators, clean waiting halls and better lighting, so that elderly passengers and women travellers feel safe. Online booking, live train status on mobile phones and digital payment for tickets have removed much of the old struggle at reservation counters. Safety, however, must remain the first priority. Track renewal, signalling improvement and training of loco pilots require constant investment, because a single accident destroys many families. Freight traffic is equally important, since moving goods by rail is cheaper and cleaner than by road. If the railways continue to modernise while keeping fares affordable for the common man, they will remain the most loved and trusted mode of transport in India."},
+{title:"Water, the Most Precious Resource",topic:"Water",diff:"Medium",text:"Water is the most precious resource on Earth, yet it is often the most carelessly used. India receives a large amount of rainfall every year, but most of it falls within 3 to 4 months of the monsoon, and a major part flows into the sea without being stored. Per capita availability of water has fallen from about 5,000 cubic metres in the year 1950 to nearly 1,500 cubic metres today, which places the country in the water stressed category. In cities, leaking pipelines waste 30 to 40 per cent of the supply before it reaches homes. In villages, women still walk long distances in summer to fetch a few pots of drinking water. The Jal Jeevan Mission aims to provide a tap connection to every rural household, and more than 14 crore families have already received one. But a tap is useful only if the source is protected. Rain water harvesting, revival of ponds and check dams on small streams can recharge ground water at a low cost. In Rajasthan, traditional structures built centuries ago still serve villages during drought, proving that old wisdom and new science can work together. Agriculture consumes nearly 85 per cent of the water used in India, so drip and sprinkler irrigation must spread faster, especially in sugarcane and paddy growing areas. Every citizen has a role: repairing a leaking tap, reusing water for plants and refusing to waste water while washing vehicles are small acts with large collective effect. Saving water today is the surest way to secure life tomorrow."},
+{title:"Energy for a Growing Nation",topic:"Energy",diff:"Hard",text:"Energy powers every part of modern life, from the light in a student's room to the machines in a large factory. India's demand for electricity has been rising by 6 to 8 per cent every year, and the country must meet this demand without harming the environment. A decade ago, most power came from coal based plants. Today, renewable sources account for more than 43 per cent of the installed capacity, and solar power alone has crossed 85,000 megawatts. The cost of solar electricity has fallen sharply, making it cheaper than power from new coal plants in many regions. Large solar parks have come up in Rajasthan, Gujarat and Andhra Pradesh, while roof top panels are spreading on homes, schools and Government buildings. Wind energy, small hydro projects and biogas add further strength to this transition. Storage remains the biggest challenge, because the sun does not shine at night and the wind does not blow all day. Battery prices are falling, and pumped storage projects in the hills can store energy for hours when it is needed most. At the same time, energy efficiency must not be forgotten. LED bulbs, star rated fans and air conditioners and better building design can save thousands of megawatts at a fraction of the cost of new plants. The goal of reaching 500 gigawatts of non fossil fuel capacity by the year 2030 is ambitious but achievable. If India succeeds, it will show the world that a large developing nation can grow rapidly, reduce poverty and still protect the planet for future generations."},
+{title:"Tourism, Culture and Local Livelihoods",topic:"Tourism",diff:"Easy",text:"India is a land of extraordinary diversity, where a traveller can see snow covered mountains, vast deserts, green forests and long coastlines within a single journey. Every State has its own language, food, dress and festivals, and this variety is the greatest strength of Indian tourism. Before the pandemic, the sector supported nearly 8 per cent of total employment, giving work to hotel staff, guides, drivers, artisans and small shopkeepers. A single tourist who stays for 5 days spends money in at least 20 different hands, from the taxi driver at the airport to the woman selling flowers outside a temple. Heritage cities like Varanasi, Jaipur, Madurai and Kochi attract visitors from across the world, while lesser known destinations in the North East and the Himalayan region are slowly gaining attention. Good tourism, however, must respect local culture and nature. When plastic waste piles up in a hill town or a river bank is crowded beyond capacity, both residents and visitors suffer. Responsible travellers carry their waste back, respect religious customs and buy products made by local artisans instead of imported imitations. Governments must provide clean toilets, safe roads, trained guides and honest information, so that a family feels secure while travelling. Digital booking, homestays in villages and farm tourism have opened new income sources for rural youth who earlier migrated to cities. If tourism grows with discipline and pride in our heritage, it can create lakhs of jobs while teaching every Indian to value the richness of his own country."},
+{title:"The Constitution, Our Guiding Light",topic:"Constitution",diff:"Medium",text:"The Constitution of India, adopted on 26 November 1949 and brought into force on 26 January 1950, is the supreme law of the land. It was prepared by the Constituent Assembly after nearly 3 years of debate, in which leaders from every region, religion and community took part. Dr. Rajendra Prasad presided over the Assembly, while Dr. B. R. Ambedkar chaired the Drafting Committee and gave the document its final shape. The Constitution declares India to be a sovereign, socialist, secular and democratic republic, and promises justice, liberty, equality and fraternity to all citizens. Fundamental Rights protect the freedom of speech, the right to equality and the right to life and personal liberty under Article 21. At the same time, Fundamental Duties remind every citizen to respect the National Flag, protect public property and develop a scientific temper. The Directive Principles guide the State to reduce inequality, provide free education and protect the environment, even though they cannot be enforced by courts. India's Constitution is one of the longest in the world, with more than 470 articles, yet it has proved flexible enough to meet new challenges through amendments and judicial interpretation. The basic structure doctrine ensures that Parliament cannot destroy the core values of democracy, secularism and federalism. For a student preparing for competitive examinations, the Constitution is not merely a subject to memorise; it is a living promise that the weakest citizen of India stands equal before the law, and that power in this country flows from the people themselves."},
+{title:"Cities of Tomorrow, Homes for All",topic:"Urbanisation",diff:"Medium",text:"India is urbanising at a pace never seen before. About 36 per cent of the population now lives in cities, and by the year 2047 this share may cross 50 per cent. Young people move to urban areas in search of education, jobs and a better life, and cities respond by expanding in every direction. This growth brings opportunity, but also serious strain. Housing becomes costly, roads are crowded for hours, and air quality in several large cities remains poor for nearly 200 days in a year. Slums grow wherever affordable homes are not built, and families living there lack clean water, toilets and secure tenure. Planned urbanisation is therefore essential. A good city is not one with only tall buildings and wide flyovers; it is one where a child can walk safely to school, where buses and metro trains arrive on time, and where parks and lakes are protected from encroachment. Public transport must be given priority over private cars, because one bus can carry 50 passengers in the road space occupied by 10 cars. Waste management is another test of urban discipline. Cities that segregate wet and dry waste at home recycle a far larger share and spend less on landfills. Affordable rental housing near work places can reduce both migration stress and daily travel. Mayors, municipal officers and citizens must plan together, using data on water, traffic and pollution instead of guesswork. If India builds its cities with foresight and compassion, urbanisation will become a ladder of opportunity rather than a source of misery."},
+{title:"Employment and the Dreams of Youth",topic:"Employment",diff:"Hard",text:"Every year, more than 1 crore young Indians complete their education and begin searching for work. Their dreams are simple: a respectable job, a fair salary and the chance to support their families. The structure of employment, however, is changing rapidly. Traditional Government jobs attract lakhs of applicants for a few thousand posts, while private companies demand skills in data analysis, digital marketing, machine operation and customer service that many graduates have never been taught. This gap between degrees and skills is the central challenge of Indian employment. Short term training programmes, apprenticeships in factories and internships in offices can bridge the gap if they are linked to real vacancies. The gig economy has created new forms of work in delivery, transport and online services, but such workers often lack insurance, paid leave and job security. A balanced policy must encourage enterprise while protecting the dignity of labour. Small businesses, which employ more than 11 crore people, need easy credit, simple compliance and reliable electricity to expand. Women form nearly half of the population, yet their share in the work force remains below 40 per cent, largely because of safety concerns, lack of child care and social restrictions. Safe transport, hostels for working women and flexible hours can change this picture within a decade. Ultimately, employment is not only about income; it gives identity, confidence and a stake in the nation's progress. A country that uses the energy of its youth wisely will never lack the strength to solve its problems."},
+{title:"Trade, Exports and India in the World",topic:"Trade",diff:"Hard",text:"Trade connects a small producer in India with a buyer sitting thousands of kilometres away. When a farmer in Maharashtra exports grapes to Europe, a weaver in Tamil Nadu sells cloth to Japan, or a software engineer in Bengaluru serves a client in America, foreign exchange flows into the country and jobs are created at home. India's total exports of goods and services crossed 770 billion dollars in a recent year, with services contributing nearly 45 per cent of the total. Petroleum products, gems and jewellery, pharmaceuticals, engineering goods and electronics are among the leading items. Mobile phone exports have grown especially fast, rising from less than 1 billion dollars to more than 15 billion dollars within 5 years, as global companies set up factories in India. At the same time, the country imports crude oil, gold, fertilisers and electronic components worth a much larger amount, which creates a trade deficit. Reducing this deficit requires both higher exports and smarter imports, such as producing solar cells, semiconductors and defence equipment within the country. Free trade agreements with partner nations can open new markets, but they must protect sensitive sectors like dairy and small manufacturing. Exporters also need fast customs clearance, good ports and affordable logistics, because a delay of even 2 days can cause a buyer to shift to another country. Trade policy, therefore, is not only about tariffs; it is about roads, skills, quality standards and trust. A nation that produces goods the world wants, at prices the world accepts, will always command respect in global affairs."},
+{title:"Climate Change and Our Common Future",topic:"Climate",diff:"Medium",text:"Climate change is no longer a distant warning in a science book; it is visible in the lives of ordinary people. Heat waves that once lasted 2 or 3 days now stretch beyond a week, with temperatures crossing 45 degrees Celsius in several cities. Rainfall has become erratic, bringing floods to one district and drought to another within the same season. Glaciers in the Himalayas are retreating, sea levels along the coast are rising slowly, and farmers are forced to change sowing dates that their families followed for generations. India contributes a relatively small share of historical emissions, yet it faces some of the most severe impacts because of its large population and long coastline. The country has pledged to reduce the emission intensity of its economy by 45 per cent by the year 2030 and to achieve net zero emissions by 2070. Meeting these targets requires action in every sector: cleaner power, efficient buildings, public transport, climate resilient farming and protection of forests and wetlands. Cities must plant native trees, restore lakes and design drains for heavier rainfall. Farmers need weather forecasts in local languages, crop varieties that tolerate heat and insurance that pays quickly after a loss. Citizens also matter. Saving electricity, avoiding single use plastic, travelling by bus or metro and wasting less food are small choices that multiply across 140 crore people. Climate action is sometimes presented as a burden, but it is better understood as insurance for our health, our farms and our children's future on this planet."},
+{title:"Public Health, Prevention and Awareness",topic:"Public Health",diff:"Easy",text:"Public health is concerned not with one patient, but with the health of the whole community. Its tools are clean water, safe food, vaccination, sanitation and honest information. India has achieved remarkable victories through these simple methods. Smallpox was eliminated in the year 1977, polio in 2014, and maternal deaths have fallen steadily as more women deliver babies in hospitals with trained staff. The construction of more than 11 crore household toilets reduced open defecation sharply, protecting children from diarrhoea and other infections. Yet new challenges have appeared. Diabetes, high blood pressure and heart disease, once considered diseases of the rich, now affect farmers, drivers and office workers alike, because of changed food habits and lack of exercise. Air pollution in large cities damages the lungs of children who have never smoked a cigarette. Tobacco, in the form of cigarettes, bidis and gutkha, still kills nearly 13 lakh Indians every year, even though warnings are printed on every packet. Awareness campaigns work best when they speak the language of the people and involve schools, religious leaders and local heroes. A village that celebrates a tobacco free festival or a school that serves only healthy food in its canteen teaches more than a hundred posters. Health workers, especially the ASHA and anganwadi workers who visit homes in every village, are the silent heroes of this system. They track pregnancies, remind families about vaccination dates and notice illness early. Supporting them with fair pay, training and respect is one of the wisest investments a nation can make in its own future."},
+{title:"Artificial Intelligence and Human Skill",topic:"Technology",diff:"Hard",text:"Artificial intelligence has moved from research laboratories into daily life with remarkable speed. It helps doctors read medical scans, banks detect fraud within seconds, farmers predict pest attacks and students learn at their own pace through personalised lessons. In India, more than 1,500 start ups are working in this field, and large companies are investing heavily in data centres and skilled engineers. The technology can translate a Government notice into 22 languages almost instantly, bringing information closer to citizens who do not read English. At the same time, artificial intelligence raises serious questions. If a machine writes essays, prepares accounts and answers customer calls, what work will remain for young graduates? Experts believe that routine tasks will be automated first, while work requiring judgement, empathy and creativity will grow in value. A nurse comforting a patient, a teacher inspiring a class and an officer deciding a difficult case cannot be replaced by software. Data privacy is another concern, because these systems learn from enormous amounts of personal information. Strong laws, transparent algorithms and human oversight are therefore essential, especially when decisions affect jobs, loans or welfare benefits. India must also ensure that the benefits reach small towns and villages, not only metropolitan cities. Training in digital skills, affordable internet and content in Indian languages will decide whether this technology reduces inequality or widens it. Used wisely, artificial intelligence can become a tireless assistant to human effort; used carelessly, it can become a source of error and injustice. The choice, as always, lies with society."},
+{title:"Rural Development and Village Pride",topic:"Rural Development",diff:"Easy",text:"More than 65 per cent of India's population still lives in villages, and the progress of the nation will always be linked to the progress of rural areas. In the last two decades, village life has changed in visible ways. Pucca roads now connect most habitations, electricity reaches nearly every home, and mobile phones are common even among daily wage workers. Houses built under Government schemes have given lakhs of poor families a safe roof, a toilet and a gas connection for cooking. Self help groups of women, now numbering more than 90 lakh, save small amounts together, borrow from banks and run enterprises ranging from tailoring to food processing. Their confidence has changed family decisions on education, health and marriage. Yet rural India still faces hard realities. Many young people migrate to distant cities because local work is seasonal and poorly paid. Drinking water becomes scarce in summer, and a single crop failure can push a family into the hands of moneylenders. Strengthening panchayats is central to solving these problems, because a village knows its own needs better than any distant office. When funds, functions and functionaries are genuinely transferred, and when gram sabha meetings are held regularly with women present in large numbers, decisions improve noticeably. Rural development is not about turning villages into copies of cities. It is about ensuring that a child born in a village receives good schooling, health care, connectivity and opportunity without being forced to leave home. A confident and prosperous village is the strongest foundation of a confident nation."},
+{title:"Sports, Discipline and National Pride",topic:"Sports",diff:"Easy",text:"Sport teaches lessons that no classroom can fully provide: discipline, patience, teamwork and grace in defeat. When an Indian athlete wins a medal at the Olympic Games, the whole country celebrates, but behind that moment lie years of early mornings, strict diet and silent sacrifice. India has traditionally excelled in hockey, wrestling, shooting, badminton and athletics, and recent successes in javelin, weightlifting and table tennis show that talent is spread across every region. The Khelo India programme has identified thousands of young players and supported them with scholarships, coaching and equipment. Schools and universities are being encouraged to treat the playground as seriously as the library, because a healthy body supports a sharp mind. Yet challenges remain. Many districts lack a proper stadium, trained coaches are in short supply, and girls often drop out of sport after the age of 14 because of social pressure and lack of safe facilities. Parents, too, sometimes fear that sport will harm studies, forgetting that fitness improves concentration and confidence. The success of women cricketers, boxers and wrestlers has slowly changed these attitudes, inspiring parents in small towns to send their daughters for training. Sports science, nutrition and mental conditioning must reach grassroots athletes, not only national teams. A sporting nation is not built in one Olympic cycle; it is built when every school has a ground, every child plays for an hour a day and every talented youngster is noticed in time. Medals will then follow as a natural result of a healthy and confident society."},
+{title:"Heritage, Art and the Soul of India",topic:"Culture and Heritage",diff:"Medium",text:"India's heritage is visible everywhere: in the stone temples of Tamil Nadu, the forts of Rajasthan, the monasteries of Ladakh, the churches of Goa and the mosques and tombs of Delhi. Thirty nine Indian sites are inscribed on the World Heritage List, ranging from the Taj Mahal and the Ajanta Caves to the Western Ghats and the Great Himalayan National Park. These monuments are not dead stones; they are records of the skill, faith and imagination of generations who worked without modern machines. A carved pillar that has stood for 800 years teaches a young engineer humility, while a miniature painting teaches an artist patience. Heritage also lives in music, dance, weaving, pottery and festivals that are passed from parents to children. The handloom sector still employs more than 35 lakh weavers, many of them women working from home, and their cloth carries designs that no factory can truly copy. Protecting this inheritance requires more than fencing a monument. Encroachment, pollution, careless tourism and theft of artefacts threaten many sites, and local communities must gain from conservation if they are to support it. Museums need better display, trained guides and digital records so that students can learn history through objects, not only through textbooks. When a child visits a fort, a museum or a craft village and asks questions with wonder, heritage becomes alive again. A nation that respects its past draws strength from it, while still marching confidently towards the future."},
+{title:"Road Safety and the Value of Life",topic:"Road Safety",diff:"Medium",text:"Every year, more than 1.5 lakh people lose their lives in road accidents in India, and many times that number are injured or permanently disabled. Behind each figure is a family that loses a breadwinner, a parent or a child in a single careless moment. Studies show that over speeding, drunken driving, jumping red lights and not wearing helmets or seat belts are the leading causes of fatal crashes. A helmet reduces the risk of death for a two wheeler rider by nearly 40 per cent, yet in many cities more than half of pillion riders still travel without one. Road design also matters. Sharp curves without warning signs, poorly lit crossings, stray cattle on highways and footpaths occupied by parked vehicles force pedestrians into danger. The Motor Vehicles Act was amended in the year 2019 to increase penalties and protect good Samaritans who help accident victims, but laws work only when enforcement is fair and consistent. Trauma care is equally important, because the first hour after a serious injury, often called the golden hour, decides whether a victim survives. Ambulances, trained first responders and hospitals near highways can save thousands of lives every year. Schools must teach road safety from an early age, and driving licences should be issued only after a genuine test of skill. Roads are shared spaces where the strong must protect the weak. If every driver remembers that reaching home safely matters more than reaching five minutes early, India can cut this silent epidemic dramatically."}
+];
+</script>
+<script>
+/* Closing paragraphs that bring every passage to the DEST size of about 2,000 key depressions. */
+var PASSAGE_CLOSINGS = [
+" Local language content, simple design and reliable grievance systems will decide whether people truly trust these services. The experience of the last 10 years gives reason for hope, because even elderly citizens who once feared computers now use them with growing confidence. A digital nation must finally be judged by one test: whether the poorest citizen can obtain his rightful service quickly, honestly and without humiliation.",
+" At the same time, the quality of public expenditure matters as much as its size. Money spent on schools, hospitals, courts and clean cities raises the productivity of every worker, while wasteful subsidies weaken the finances of the State. With a median age of about 28 years, India has a demographic advantage that will last for roughly 3 decades. Using this period wisely can transform the lives of crores of families.",
+" Awareness among children is equally important, because habits formed at school often continue throughout life. A student who plants a tree, segregates waste at home and respects a river bank will grow into a responsible citizen. Voluntary organisations, resident welfare associations and religious institutions can support these efforts in every town. Nature gives generously to those who protect it, and punishes carelessness without discrimination or delay.",
+" Affordable medicines, honest billing and respectful behaviour in hospitals also build public trust. When a patient is explained his illness in simple words, he follows treatment more carefully and recovers faster. Community health workers who visit homes regularly can detect high blood pressure, diabetes and malnutrition before they become emergencies. A healthy population is not an expense on the nation; it is the nation's greatest productive asset.",
+" Digital tools can support teachers by providing quality lessons, question banks and training material in many languages, but they cannot replace the warmth of a good classroom. Libraries in every school, playgrounds for daily exercise and art and music periods keep children eager to learn. Examination reform must reward understanding rather than rote memory. The aim, finally, is to prepare young Indians who can think clearly, work skilfully and act with integrity in every walk of life.",
+" Storage, cold chains and food processing near the farm can raise incomes without raising prices for consumers. When a farmer can sell tomatoes as puree, milk as paneer and millets as ready to cook flour, a larger share of the final price stays in the village. Digital platforms that display mandi prices in local languages also reduce dependence on middlemen. Respect for the farmer must be shown in policy, in payment and in public life.",
+" The economic benefits of space technology are often underestimated. Weather forecasts from satellites save crops and lives every monsoon, while navigation systems support transport, defence and disaster relief. Private companies are now building rockets and satellites in India, creating high quality jobs for young engineers. The journey from a bicycle carried rocket part to a lunar landing shows what sustained public investment and scientific freedom can achieve.",
+" Digitisation of land records, police records and court files can reduce both delay and corruption, provided the data entered is accurate and citizens can correct errors easily. Feedback from users should be collected after every service, just as private companies do. Officers who perform well must be recognised publicly, and those who repeatedly fail citizens must face consequences. Trust in Government grows slowly through daily experience, and it can be lost very quickly.",
+" Financial literacy must begin in school, where children should learn the difference between saving, investing and gambling. Fraudsters succeed mainly because victims are rushed, frightened or promised unrealistic returns. A simple rule can protect most people: never share a one time password, and never act on an urgent call without verifying it independently. When citizens understand money, banks become partners in progress rather than distant institutions.",
+" Catering, cleanliness and punctuality decide whether passengers return to the railways or shift to road and air travel. A clean coach, honest billing for food and timely information during delays cost little but create lasting goodwill. Freight terminals near industrial areas can also reduce truck traffic on highways. The railways have served India for more than 170 years, and with modern management they can serve the next century with equal pride.",
+" Industries must recycle their process water, and large buildings should be required to harvest rain from their roofs. Pricing water fairly for commercial use can fund maintenance while protecting a basic free quantity for poor families. Every river, pond and well in a district should be mapped and monitored publicly. Water security is finally a question of discipline: a society that respects every drop will rarely face a crisis of scarcity.",
+" Rural households benefit when solar pumps replace diesel, when biogas from cattle waste cooks food cleanly and when efficient motors reduce the electricity bill of a small workshop. Training local youth to install and repair these systems creates jobs that stay in the village. International cooperation on technology and finance will also help, but the main effort must be domestic. Clean energy is both an environmental duty and an economic opportunity.",
+" Festivals, food trails and craft bazaars can spread tourist income beyond famous monuments to ordinary neighbourhoods. Guides who tell stories with accuracy and humour turn a visit into a memory that travellers carry home. Safety of women travellers, clean public toilets and honest taxi fares shape the image of a destination more than advertisements. With care and planning, tourism can become one of India's largest sources of dignified employment.",
+" Constitutional values must be practised in daily life, not merely recited on 26 January and 15 August. Respecting a person of another faith, accepting an election result peacefully and obeying a law even when no policeman is watching are true tests of citizenship. Schools should teach the Preamble with examples from real life. A Constitution survives because citizens believe in it and defend it through their conduct.",
+" Street vendors, domestic workers and daily wage earners keep cities running, yet they are often treated as encroachers. Giving them planned vending zones, rental rooms and social security is both just and practical. Urban forests, restored wetlands and shaded footpaths can lower summer temperatures noticeably. A city that plans for its poorest resident usually becomes comfortable for everyone else as well.",
+" Career guidance in schools can prevent years of wasted effort, because many students choose subjects without knowing the work they lead to. Alumni who return to speak about their professions, visits to factories and hospitals, and honest information about salaries and vacancies all help. Skill certificates must be trusted by employers, which requires rigorous testing. When effort, training and opportunity meet, unemployment falls and social confidence rises together.",
+" Quality testing laboratories, packaging standards and branding support help small exporters meet the strict rules of foreign markets. A consignment rejected for pesticide residue or poor labelling harms not only one firm but the reputation of the whole country. Trade fairs and digital marketplaces now allow even a small unit to find buyers abroad. Export success, in the end, rests on reliability: delivering the promised quality, at the promised price, on the promised date.",
+" Early warning systems for cyclones have already reduced deaths dramatically on India's east coast, proving that preparation saves lives. The same approach must now be applied to heat waves, urban floods and landslides, with local plans rehearsed before disaster strikes. Insurance, resilient housing and protected livelihoods help families recover faster. Facing climate change with science, solidarity and speed is the defining task of this generation.",
+" Clean air, safe water and nutritious food are the first medicines of any society. Mid day meals in schools, fortified rice and regular growth monitoring of children address malnutrition at its root. Mental health also deserves open discussion, because depression and anxiety affect crores of people who suffer silently. Seeking help must carry no stigma. A community that cares for body and mind together will raise healthier and happier citizens.",
+" Universities must train students to question the output of a machine, verify sources and understand the mathematics behind the tools they use. Indian language data sets, built with consent and care, will make these systems useful for farmers, patients and small traders. Start ups that solve local problems in health, education and agriculture deserve patient capital. Technology should widen human capability, never narrow human dignity.",
+" Connectivity through roads, broadband and banking turns a remote village into a place of opportunity. Young people who can study online, sell produce through digital platforms and consult a doctor by video need not migrate merely to survive. Cultural life in villages, from folk songs to traditional sports, also deserves support and documentation. Development that respects roots while opening doors to the world is the development rural India truly wants.",
+" Corporate sponsorship, broadcasting revenue and professional leagues have raised incomes in cricket, football, kabaddi and badminton, showing young players that sport can be a career. Transparent selection, anti doping education and protection from harassment are essential to keep trust in the system. Parents and teachers should celebrate effort and improvement, not only victory. A nation that plays together learns to work together, and that spirit strengthens every other field of life.",
+" Digital archives, virtual tours and school visits can connect young Indians with collections they may never physically see. Craftspeople need design support, fair prices and access to markets so that traditional skills survive as livelihoods, not only as exhibits. Festivals that welcome every community remind us that culture unites more deeply than politics divides. Preserving heritage is therefore an act of national self respect and of hope for the future.",
+" Employers who force drivers to work without rest, and parents who hand vehicle keys to underage children, share responsibility for tragedies on the road. Reflective stickers on trucks, proper lighting at crossings and strict action against drunken driving are simple measures with proven results. Data on accident prone spots must be published and acted upon within fixed time limits. Every life saved on the road is a family kept whole."
+];
+PASSAGES.forEach(function(p,i){ p.text = p.text + PASSAGE_CLOSINGS[i]; p.n = i+1; });
+</script>
+<script>
+/* ================= App ================= */
+var $ = function(id){ return document.getElementById(id); };
+var state = {
+  mode: MODES[0], passage: null, practice: false,
+  candidate: {name:"Candidate", roll:"", category:"UR"},
+  timerId: null, endAt: 0, startedAt: 0, submitted: true,
+  backspaces: 0, deletes: 0, snapshots: [], lastResult: null, history: []
+};
+function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
+function fmt(n,d){ return Number(n).toFixed(d===undefined?2:d); }
+function wordsOf(text){ var t=text.trim(); return t ? t.split(/\s+/) : []; }
+function excerptFor(mode, passage){
+  if(mode.id==="cgl") return passage.text;
+  var limit = mode.targetKD, text = passage.text;
+  if(text.length<=limit) return text;
+  var cut = text.slice(0,limit);
+  var lastSpace = cut.lastIndexOf(" ");
+  return cut.slice(0,lastSpace).trim();
+}
+function showScreen(name){
+  ["home","instructions","test","result"].forEach(function(n){
+    $("screen-"+n).hidden = (n!==name);
+  });
+  window.scrollTo(0,0);
+}
+
+/* ---- Home ---- */
+function renderModes(){
+  $("mode-cards").innerHTML = MODES.map(function(m){
+    return '<button type="button" class="mode" data-mode="'+m.id+'" aria-pressed="'+(state.mode.id===m.id)+'">'
+      +'<span class="tag">'+esc(m.tag)+'</span><b>'+esc(m.name)+'</b><span>'+esc(m.desc)+'</span></button>';
+  }).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-mode]"),function(btn){
+    btn.addEventListener("click",function(){
+      state.mode = MODES.filter(function(m){return m.id===btn.getAttribute("data-mode");})[0];
+      renderModes(); renderPassages();
+    });
+  });
+}
+function renderPassages(){
+  var q = $("f-search").value.trim().toLowerCase();
+  var topic = $("f-topic").value, diff = $("f-diff").value;
+  var list = PASSAGES.filter(function(p){
+    return (!q || (p.title+" "+p.topic).toLowerCase().indexOf(q)>-1)
+      && (!topic || p.topic===topic) && (!diff || p.diff===diff);
+  });
+  $("no-passages").hidden = list.length>0;
+  $("passage-grid").innerHTML = list.map(function(p){
+    var ex = excerptFor(state.mode,p);
+    var sizeNote = state.mode.id==="cgl" ? p.text.length.toLocaleString("en-IN")+" key depressions"
+      : ex.length.toLocaleString("en-IN")+" key depressions in this mode";
+    return '<article class="card"><div class="num">Passage '+p.n+' &middot; CGL pattern</div>'
+      +'<h3>'+esc(p.title)+'</h3>'
+      +'<div class="meta"><span>'+esc(p.topic)+'</span><span>'+wordsOf(p.text).length+' words</span>'
+      +'<span>'+sizeNote+'</span><span>'+esc(p.diff)+'</span><span>'+state.mode.minutes+' min</span></div>'
+      +'<p class="snippet">'+esc(p.text.slice(0,220))+'…</p><div class="spacer"></div>'
+      +'<button type="button" class="btn" data-start="'+p.n+'">Start Test</button></article>';
+  }).join("");
+  Array.prototype.forEach.call(document.querySelectorAll("[data-start]"),function(btn){
+    btn.addEventListener("click",function(){
+      var n = Number(btn.getAttribute("data-start"));
+      openInstructions(PASSAGES[n-1]);
+    });
+  });
+}
+function renderHistory(){
+  var box = $("history-box");
+  if(!state.history.length){
+    box.innerHTML = '<p class="empty" style="margin:0">No attempt yet. Pick a passage above and take your first test.</p>';
+    $("history-sub").textContent = "Attempts from this session appear here, with your best net speed.";
+    return;
+  }
+  var best = state.history.reduce(function(a,h){ return h.netWpm>a.netWpm?h:a; }, state.history[0]);
+  $("history-sub").textContent = "Best net speed this session: "+fmt(best.netWpm,1)+" WPM (Passage "+best.passageN+", "+best.modeName+").";
+  box.innerHTML = '<table class="plain"><tr><th>Date &amp; time</th><th>Test</th><th>Passage</th><th>Net WPM</th><th>Accuracy</th><th>Error %</th><th>Result</th></tr>'
+    + state.history.slice().reverse().map(function(h){
+      return '<tr><td>'+esc(h.when)+'</td><td>'+esc(h.modeName)+'</td><td>'+h.passageN+'. '+esc(h.passageTitle)+'</td>'
+        +'<td>'+fmt(h.netWpm,1)+'</td><td>'+fmt(h.accuracy,1)+'%</td><td>'+fmt(h.errorPct,1)+'%</td>'
+        +'<td>'+(h.qualified?'<span class="verdictcell-pass" style="font-size:14px">Qualified</span>':'<span class="verdictcell-fail" style="font-size:14px">Not Qualified</span>')+'</td></tr>';
+    }).join("") + '</table>';
+}
+
+/* ---- Instructions ---- */
+function setPractice(on){
+  state.practice = on;
+  $("seg-exam").setAttribute("aria-pressed", String(!on));
+  $("seg-practice").setAttribute("aria-pressed", String(on));
+  $("tseg-exam").setAttribute("aria-pressed", String(!on));
+  $("tseg-practice").setAttribute("aria-pressed", String(on));
+  if(!$("screen-test").hidden) applyPracticeStrip();
+}
+function openInstructions(passage){
+  state.passage = passage;
+  var m = state.mode, ex = excerptFor(m,passage);
+  $("ins-exam-name").textContent = m.examName;
+  $("ins-test").textContent = m.id==="cgl" ? "Data Entry Speed Test (DEST) — qualifying" : m.name;
+  $("ins-passage").textContent = "Passage "+passage.n+" — "+passage.title+" ("+passage.topic+", "+passage.diff+")";
+  $("ins-duration").textContent = m.minutes+" minutes (00:"+String(m.minutes).padStart(2,"0")+":00)";
+  $("ins-size").textContent = "About "+ex.length.toLocaleString("en-IN")+" key depressions, "+wordsOf(ex).length+" words";
+  $("ins-standard").textContent = m.standard;
+  $("ins-rule-duration").textContent = m.minutes+" minutes";
+  if(!$("cand-roll").value) $("cand-roll").value = "2026"+String(Math.floor(100000+Math.random()*900000));
+  $("declare").checked = false;
+  $("ins-begin").disabled = true;
+  showScreen("instructions");
+}
+</script>
+<script>
+/* ---- Test screen ---- */
+function clockText(ms){
+  var s = Math.max(0, Math.ceil(ms/1000));
+  var h = Math.floor(s/3600), m = Math.floor((s%3600)/60), sec = s%60;
+  return String(h).padStart(2,"0")+":"+String(m).padStart(2,"0")+":"+String(sec).padStart(2,"0");
+}
+function startTest(){
+  var m = state.mode, p = state.passage;
+  state.candidate = {
+    name: $("cand-name").value.trim() || "Candidate",
+    roll: $("cand-roll").value.trim() || "—",
+    category: $("cand-category").value
+  };
+  state.passageText = excerptFor(m,p);
+  state.backspaces = 0; state.deletes = 0; state.snapshots = []; state.submitted = false;
+  $("test-exam-name").textContent = m.examName;
+  $("test-section").textContent = m.section;
+  $("section-tab").textContent = m.id==="cgl" ? "Data Entry Speed Test" : m.name;
+  $("question-label").textContent = "Question No. 1 · Passage "+p.n;
+  $("test-passage-name").textContent = p.n+". "+p.title;
+  $("count-target").textContent = state.passageText.length.toLocaleString("en-IN");
+  $("panel-name").textContent = state.candidate.name;
+  $("panel-roll").textContent = state.candidate.roll;
+  $("panel-subject").textContent = m.id==="cgl" ? "Data Entry Speed Test" : m.name;
+  $("panel-section").textContent = m.id==="cgl" ? "Section-IV" : m.section;
+  /* Master passage as word spans (plain in Exam Mode; coloured only in Practice Mode) */
+  $("masterbox").innerHTML = wordsOf(state.passageText).map(function(w,i){
+    return '<span class="w" data-w="'+i+'">'+esc(w)+'</span>';
+  }).join(" ");
+  var tb = $("typebox");
+  tb.value = ""; tb.disabled = false;
+  updateCounters();
+  showScreen("test");
+  applyPracticeStrip();
+  /* Timer starts the moment the test screen opens. No pause. */
+  state.startedAt = Date.now();
+  state.endAt = state.startedAt + m.minutes*60*1000;
+  tickClock();
+  clearInterval(state.timerId);
+  state.timerId = setInterval(tickClock, 200);
+  setTimeout(function(){ tb.focus(); }, 60);
+}
+function tickClock(){
+  var left = state.endAt - Date.now();
+  $("clock").textContent = clockText(left);
+  $("timerbox").classList.toggle("low", left<=60000 && left>0);
+  var elapsedSec = Math.floor((Date.now()-state.startedAt)/1000);
+  if(state.snapshots.length===0 || state.snapshots[state.snapshots.length-1].sec!==elapsedSec){
+    state.snapshots.push({sec:elapsedSec, kd:$("typebox").value.length});
+  }
+  if(left<=0 && !state.submitted){
+    $("clock").textContent = "00:00:00";
+    submitTest(true);
+  }
+}
+function updateCounters(){
+  var v = $("typebox").value;
+  $("count-kd").textContent = v.length.toLocaleString("en-IN");
+  $("count-words").textContent = wordsOf(v).length.toLocaleString("en-IN");
+  if(state.practice) applyPracticeStrip();
+}
+function applyPracticeStrip(){
+  var strip = $("practicestrip");
+  var spans = $("masterbox").querySelectorAll(".w");
+  if(!state.practice){
+    strip.hidden = true;
+    Array.prototype.forEach.call(spans,function(s){ s.className = "w"; });
+    return;
+  }
+  strip.hidden = false;
+  var expected = wordsOf(state.passageText||"");
+  var typedRaw = $("typebox").value;
+  var typed = wordsOf(typedRaw);
+  var finishedCurrent = /\s$/.test(typedRaw) || typed.length===0;
+  var currentIdx = finishedCurrent ? typed.length : typed.length-1;
+  Array.prototype.forEach.call(spans,function(s,i){
+    var cls = "w";
+    if(i<typed.length && (finishedCurrent || i<typed.length-1)) cls += (typed[i]===expected[i] ? " ok" : " bad");
+    if(i===currentIdx) cls += " cur";
+    s.className = cls;
+  });
+  var cur = spans[Math.min(currentIdx, spans.length-1)];
+  if(cur){
+    var box = $("masterbox");
+    var top = cur.offsetTop - box.offsetTop;
+    if(top < box.scrollTop || top > box.scrollTop + box.clientHeight - 40) box.scrollTop = Math.max(0, top-40);
+  }
+  var done = typed.slice(0, finishedCurrent?typed.length:typed.length-1);
+  var correct = done.filter(function(w,i){ return w===expected[i]; }).length;
+  strip.innerHTML = "<b>Practice Mode:</b> "+correct+" of "+done.length+" completed words correct. "
+    + "Green = correct, red = wrong, yellow = current word. Exam Mode hides all of this.";
+}
+function openConfirm(){
+  if(state.submitted) return;
+  var left = Math.max(0, state.endAt-Date.now());
+  $("confirm-text").textContent = "Are you sure you want to submit? Time Left : "+clockText(left)
+    + ". The timer keeps running while this box is open. Once submitted, you cannot type further, and your official speed is calculated over the full "+state.mode.minutes+" minutes.";
+  $("confirm-modal").hidden = false;
+  $("confirm-cancel").focus();
+}
+function closeConfirm(){ $("confirm-modal").hidden = true; $("typebox").focus(); }
+</script>
+<script>
+/* ---- SSC scoring: word alignment, full & half mistakes ---- */
+function normWord(w){ return w.toLowerCase().replace(/[^a-z0-9]/g,""); }
+function editDistance(a,b){
+  var dp=[],i,j;
+  for(i=0;i<=a.length;i++){ dp[i]=[i]; }
+  for(j=0;j<=b.length;j++){ dp[0][j]=j; }
+  for(i=1;i<=a.length;i++) for(j=1;j<=b.length;j++){
+    dp[i][j]=Math.min(dp[i-1][j]+1, dp[i][j-1]+1, dp[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+  }
+  return dp[a.length][b.length];
+}
+function alignWords(expected, typed){
+  /* LCS alignment on normalised words, so one missed/extra word does not
+     throw every following word out of place. */
+  var n=expected.length, m=typed.length, i, j;
+  var E=expected.map(normWord), T=typed.map(normWord);
+  var dp=[];
+  for(i=0;i<=n;i++){ dp[i]=new Array(m+1).fill(0); }
+  for(i=n-1;i>=0;i--) for(j=m-1;j>=0;j--){
+    dp[i][j] = E[i]===T[j] && E[i]!=="" ? dp[i+1][j+1]+1 : Math.max(dp[i+1][j], dp[i][j+1]);
+  }
+  var ops=[]; i=0; j=0;
+  while(i<n && j<m){
+    if(E[i]===T[j] && E[i]!==""){ ops.push({type:"pair", ei:i, tj:j}); i++; j++; }
+    else if(dp[i+1][j] >= dp[i][j+1]){
+      /* Prefer pairing near-miss words (spelling) over omission+addition */
+      if(dp[i+1][j]===dp[i][j+1] && editDistance(E[i],T[j])<=Math.max(2,Math.floor(E[i].length/2))){
+        ops.push({type:"pair", ei:i, tj:j}); i++; j++;
+      } else { ops.push({type:"missed", ei:i}); i++; }
+    }
+    else { ops.push({type:"extra", tj:j}); j++; }
+  }
+  while(i<n){ ops.push({type:"missed", ei:i}); i++; }
+  while(j<m){ ops.push({type:"extra", tj:j}); j++; }
+  /* Merge a missed+extra pair sitting side by side into a substitution pair */
+  var merged=[];
+  for(var k=0;k<ops.length;k++){
+    if(ops[k].type==="missed" && k+1<ops.length && ops[k+1].type==="extra"){
+      merged.push({type:"pair", ei:ops[k].ei, tj:ops[k+1].tj}); k++;
+    } else if(ops[k].type==="extra" && k+1<ops.length && ops[k+1].type==="missed"){
+      merged.push({type:"pair", ei:ops[k+1].ei, tj:ops[k].tj}); k++;
+    } else merged.push(ops[k]);
+  }
+  return merged;
+}
+function scoreTest(){
+  var expectedText = state.passageText;
+  var typedText = $("typebox").value;
+  var expected = wordsOf(expectedText), typed = wordsOf(typedText);
+  var ops = alignWords(expected, typed);
+  var errors=[]; /* {expected, typed, kind:'full'|'half', label} */
+  var full={omission:0,substitution:0,addition:0,spelling:0,repetition:0,incomplete:0};
+  var half={spacing:0,punctuation:0,capitalisation:0,transposition:0,paragraph:0};
+  var correctWords=0, incorrectWords=0, missedWords=0, extraWords=0, correctKD=0;
+  var origMark={}, typedMark={}; /* index -> class for comparison view */
+  var mistypedWords={}, mistypedKeys={};
+
+  function addError(exp, typ, kind, label){
+    errors.push({expected:exp, typed:typ, kind:kind, label:label});
+    if(exp) mistypedWords[exp]=(mistypedWords[exp]||0)+1;
+  }
+  for(var k=0;k<ops.length;k++){
+    var op=ops[k];
+    /* Transposition: two neighbouring words swapped = one half mistake */
+    if(op.type==="pair" && k+1<ops.length && ops[k+1].type==="pair"
+       && ops[k+1].ei===op.ei+1 && ops[k+1].tj===op.tj+1
+       && normWord(expected[op.ei])===normWord(typed[ops[k+1].tj])
+       && normWord(expected[ops[k+1].ei])===normWord(typed[op.tj])
+       && normWord(expected[op.ei])!==normWord(typed[op.tj])){
+      half.transposition++;
+      addError(expected[op.ei]+" "+expected[ops[k+1].ei], typed[op.tj]+" "+typed[ops[k+1].tj], "half", "Transposition / word order");
+      origMark[op.ei]="wrong"; origMark[ops[k+1].ei]="wrong";
+      typedMark[op.tj]="wrong"; typedMark[ops[k+1].tj]="wrong";
+      incorrectWords+=2; k++; continue;
+    }
+    if(op.type==="missed"){
+      missedWords++; full.omission++;
+      addError(expected[op.ei], "— (not typed)", "full", "Omission of word");
+      origMark[op.ei]="missed";
+    } else if(op.type==="extra"){
+      extraWords++;
+      var prevTyped = op.tj>0 ? normWord(typed[op.tj-1]) : "";
+      if(normWord(typed[op.tj]) && normWord(typed[op.tj])===prevTyped){
+        full.repetition++;
+        addError("—", typed[op.tj], "full", "Repetition of word");
+      } else {
+        full.addition++;
+        addError("—", typed[op.tj], "full", "Addition of extra word");
+      }
+      typedMark[op.tj]="extra";
+    } else {
+      var e=expected[op.ei], t=typed[op.tj];
+      if(e===t){
+        correctWords++; correctKD += e.length+1;
+      } else if(e.toLowerCase()===t.toLowerCase()){
+        half.capitalisation++; incorrectWords++;
+        addError(e,t,"half","Capitalisation");
+        origMark[op.ei]="wrong"; typedMark[op.tj]="wrong";
+      } else if(normWord(e)===normWord(t) && normWord(e)!==""){
+        half.punctuation++; incorrectWords++;
+        addError(e,t,"half","Punctuation");
+        origMark[op.ei]="wrong"; typedMark[op.tj]="wrong";
+      } else if(op.tj===typed.length-1 && normWord(e).indexOf(normWord(t))===0 && normWord(t).length>0 && normWord(t).length<normWord(e).length){
+        full.incomplete++; incorrectWords++;
+        addError(e,t,"full","Incomplete word");
+        origMark[op.ei]="wrong"; typedMark[op.tj]="wrong";
+      } else {
+        incorrectWords++;
+        var d=editDistance(normWord(e),normWord(t));
+        if(d<=2){ full.spelling++; addError(e,t,"full","Spelling error"); }
+        else { full.substitution++; addError(e,t,"full","Substitution of word"); }
+        origMark[op.ei]="wrong"; typedMark[op.tj]="wrong";
+        /* most-mistyped keys: characters expected but typed differently */
+        var en=normWord(e), tn=normWord(t);
+        for(var c=0;c<Math.min(en.length,tn.length);c++){
+          if(en[c]!==tn[c]) mistypedKeys[en[c].toUpperCase()]=(mistypedKeys[en[c].toUpperCase()]||0)+1;
+        }
+      }
+    }
+  }
+  /* Spacing & paragraph half mistakes from the raw typed text */
+  var doubleSpaces=(typedText.match(/ {2,}/g)||[]).length;
+  var spaceBeforePunct=(typedText.match(/ +[.,;:!?]/g)||[]).length;
+  half.spacing += doubleSpaces + spaceBeforePunct;
+  for(var s1=0;s1<doubleSpaces;s1++) addError("single space","double space","half","Spacing");
+  for(var s2=0;s2<spaceBeforePunct;s2++) addError("no space before punctuation","space before punctuation","half","Spacing");
+  var lineBreaks=(typedText.match(/[\n\t]/g)||[]).length;
+  half.paragraph += lineBreaks;
+  for(var s3=0;s3<lineBreaks;s3++) addError("one paragraph","extra line break / tab","half","Paragraph");
+
+  var fullTotal=Object.values(full).reduce(function(a,b){return a+b;},0);
+  var halfTotal=Object.values(half).reduce(function(a,b){return a+b;},0);
+  var weighted=fullTotal+halfTotal/2;
+  var totalWords=expected.length;
+  var kdTyped=typedText.length;
+  var minutes=state.mode.minutes; /* official speed over the full duration */
+  var timeTakenSec=Math.min(minutes*60, Math.max(1,Math.round((state.submittedAt-state.startedAt)/1000)));
+  var grossWpm=(kdTyped/5)/minutes;
+  var netWpm=Math.max(0, grossWpm - weighted/minutes);
+  var errorPct=totalWords? weighted/totalWords*100 : 0;
+  var accuracy=Math.max(0,100-errorPct);
+  var actualPace=(kdTyped/5)/(timeTakenSec/60);
+  /* Per-minute gross WPM from length snapshots */
+  var perMinute=[];
+  var totalMin=Math.max(1,Math.ceil(timeTakenSec/60));
+  for(var mm=0;mm<totalMin;mm++){
+    var startKd=kdAtSecond(mm*60), endKd=(mm===totalMin-1)?kdTyped:kdAtSecond((mm+1)*60);
+    perMinute.push(Math.max(0,(endKd-startKd)/5));
+  }
+  return {
+    expected:expected, typed:typed, errors:errors, full:full, half:half,
+    fullTotal:fullTotal, halfTotal:halfTotal, weighted:weighted,
+    totalWords:totalWords, kdTyped:kdTyped, correctKD:Math.min(correctKD,kdTyped),
+    correctWords:correctWords, incorrectWords:incorrectWords,
+    missedWords:missedWords, extraWords:extraWords,
+    grossWpm:grossWpm, netWpm:netWpm, grossKdph:grossWpm*5*60, netKdph:netWpm*5*60,
+    errorPct:errorPct, accuracy:accuracy, actualPace:actualPace,
+    timeTakenSec:timeTakenSec, perMinute:perMinute,
+    completion: expectedText.length? Math.min(100,kdTyped/expectedText.length*100):0,
+    origMark:origMark, typedMark:typedMark,
+    mistypedWords:mistypedWords, mistypedKeys:mistypedKeys,
+    typedText:typedText
+  };
+}
+function kdAtSecond(sec){
+  var best=0;
+  for(var i=0;i<state.snapshots.length;i++){
+    if(state.snapshots[i].sec<=sec) best=state.snapshots[i].kd; else break;
+  }
+  return best;
+}
+function submitTest(auto){
+  if(state.submitted) return;
+  state.submitted=true;
+  state.submittedAt=Date.now();
+  clearInterval(state.timerId);
+  $("confirm-modal").hidden=true;
+  $("typebox").disabled=true; /* input frozen */
+  if(auto) $("clock").textContent="00:00:00";
+  var r=scoreTest();
+  r.auto=!!auto;
+  state.lastResult=r;
+  var limit=CATEGORY_LIMITS[state.candidate.category];
+  state.history.push({
+    when:new Date().toLocaleString("en-IN",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}),
+    modeName:state.mode.name, passageN:state.passage.n, passageTitle:state.passage.title,
+    netWpm:r.netWpm, accuracy:r.accuracy, errorPct:r.errorPct,
+    qualified:r.errorPct<=limit
+  });
+  renderResult();
+  showScreen("result");
+}
+</script>
+<script>
+/* ---- Result & analysis (official summary table first, analysis below) ---- */
+function topEntries(obj,n){
+  return Object.keys(obj).map(function(k){return [k,obj[k]];})
+    .sort(function(a,b){return b[1]-a[1];}).slice(0,n);
+}
+function dominantTip(r){
+  var cats=[
+    ["spelling",r.full.spelling,"Spelling errors are costing you the most. Slow down slightly on long words, read the full word before typing it, and practise passages with figures and proper names."],
+    ["omission",r.full.omission,"You are missing words. Keep your eyes one word ahead of your fingers and do not skip small words like 'the', 'of' and 'in' — each one is a full mistake."],
+    ["addition/repetition",r.full.addition+r.full.repetition,"Extra and repeated words are your biggest loss. Stop at the last word of the passage and avoid re-typing a word while correcting."],
+    ["substitution",r.full.substitution,"Wrong words are being substituted. Read each word completely before typing; guessing from the first two letters causes most substitutions."],
+    ["capitalisation/punctuation",r.half.capitalisation+r.half.punctuation,"Half mistakes on capitals and punctuation are adding up. Watch sentence starts, proper names, commas and full stops — two half mistakes equal one full mistake."],
+    ["spacing/paragraph",r.half.spacing+r.half.paragraph,"Spacing and paragraph errors are your main loss. Press the space bar once between words and never press Enter or Tab in a one-paragraph passage."]
+  ].sort(function(a,b){return b[1]-a[1];});
+  if(!cats[0][1]) return "A clean attempt with no dominant error type. Raise your speed gradually while keeping accuracy above 95% to stay safe for higher-standard posts.";
+  return cats[0][2];
+}
+function consistencyNote(r){
+  var pm=r.perMinute.filter(function(v){return v>0;});
+  if(pm.length<2) return "Type for at least 2 minutes to measure consistency across minutes.";
+  var mean=pm.reduce(function(a,b){return a+b;},0)/pm.length;
+  var sd=Math.sqrt(pm.reduce(function(a,b){return a+(b-mean)*(b-mean);},0)/pm.length);
+  var cv=mean?sd/mean*100:0;
+  var label=cv<12?"Very consistent":cv<25?"Fairly consistent":"Uneven — speed rises and falls a lot";
+  return label+" (minute speeds vary by about "+fmt(cv,0)+"% around your average of "+fmt(mean,1)+" WPM). Steady speed with few corrections beats fast bursts followed by long pauses.";
+}
+function chartSvg(perMinute){
+  var max=Math.max.apply(null,perMinute.concat([10]));
+  var w=Math.max(320,perMinute.length*54), h=190, base=155;
+  var bars=perMinute.map(function(v,i){
+    var bh=Math.round(v/max*120), x=34+i*54;
+    return '<rect x="'+x+'" y="'+(base-bh)+'" width="36" height="'+bh+'" fill="#0b4f9c"></rect>'
+      +'<text x="'+(x+18)+'" y="'+(base-bh-6)+'" text-anchor="middle" font-size="12" fill="#17233b">'+fmt(v,0)+'</text>'
+      +'<text x="'+(x+18)+'" y="'+(base+18)+'" text-anchor="middle" font-size="11" fill="#5b6a84">Min '+(i+1)+'</text>';
+  }).join("");
+  return '<svg viewBox="0 0 '+w+' '+h+'" width="100%" style="max-width:'+w+'px" role="img" aria-label="Gross words per minute by minute">'
+    +'<line x1="24" y1="'+base+'" x2="'+(w-8)+'" y2="'+base+'" stroke="#8fa3bd"></line>'+bars+'</svg>';
+}
+function markedWords(words, marks, extraClass){
+  if(!words.length) return '<span class="empty">(nothing typed)</span>';
+  return words.map(function(w,i){
+    var cls=marks[i];
+    if(!cls) return esc(w);
+    return '<span class="cw-'+cls+'">'+esc(w)+'</span>';
+  }).join(" ");
+}
+function renderResult(){
+  var r=state.lastResult, m=state.mode, p=state.passage;
+  var cat=state.candidate.category, limit=CATEGORY_LIMITS[cat];
+  var qualified=r.errorPct<=limit;
+  var timeTaken=Math.floor(r.timeTakenSec/60)+" min "+String(r.timeTakenSec%60).padStart(2,"0")+" sec";
+  var rows=[
+    ["Candidate Name", esc(state.candidate.name)],
+    ["Roll Number", esc(state.candidate.roll)],
+    ["Test", esc(m.examName)],
+    ["Passage", p.n+". "+esc(p.title)+" ("+esc(p.topic)+")"],
+    ["Category", CATEGORY_NAMES[cat]+" — maximum "+limit+"% errors allowed"],
+    ["Result", qualified
+      ? '<span class="verdictcell-pass">QUALIFIED</span>'
+      : '<span class="verdictcell-fail">NOT QUALIFIED</span>'],
+    ["Time Taken", timeTaken+" of "+m.minutes+" minutes"+(r.auto?" (auto-submitted at 00:00:00)":" (submitted early; official speed over full "+m.minutes+" minutes)")],
+    ["Passage Completion", fmt(r.completion,1)+"%"],
+    ["Total Key Depressions Typed", r.kdTyped.toLocaleString("en-IN")],
+    ["Correct Key Depressions", r.correctKD.toLocaleString("en-IN")],
+    ["Gross Speed", fmt(r.grossWpm,2)+" WPM &nbsp;|&nbsp; "+Math.round(r.grossKdph).toLocaleString("en-IN")+" KDPH"],
+    ["Net Speed (after mistakes)", "<b>"+fmt(r.netWpm,2)+" WPM</b> &nbsp;|&nbsp; <b>"+Math.round(r.netKdph).toLocaleString("en-IN")+" KDPH</b>"],
+    ["Actual Typing Pace", fmt(r.actualPace,1)+" WPM for the time you typed"],
+    ["Accuracy", fmt(r.accuracy,2)+"%"],
+    ["Error Percentage", "<b>"+fmt(r.errorPct,2)+"%</b> (limit for "+CATEGORY_NAMES[cat]+": "+limit+"%)"],
+    ["Words Typed / Correct / Incorrect", r.typed.length+" / "+r.correctWords+" / "+r.incorrectWords],
+    ["Missed Words / Extra Words", r.missedWords+" / "+r.extraWords],
+    ["Full Mistakes", r.fullTotal],
+    ["Half Mistakes", r.halfTotal],
+    ["Weighted Errors", fmt(r.weighted,1)+"  (full + half ÷ 2)"],
+    ["Backspace Presses", state.backspaces+" (Delete: "+state.deletes+")"]
+  ];
+  var fullRows=[["Omission of word",r.full.omission],["Substitution of word",r.full.substitution],
+    ["Addition of extra word",r.full.addition],["Spelling error",r.full.spelling],
+    ["Repetition of word",r.full.repetition],["Incomplete word",r.full.incomplete]];
+  var halfRows=[["Spacing",r.half.spacing],["Punctuation",r.half.punctuation],
+    ["Capitalisation",r.half.capitalisation],["Transposition / word order",r.half.transposition],
+    ["Paragraph (line break / tab)",r.half.paragraph]];
+  function mistakeTable(title,rows2,total){
+    return '<div class="panel" style="padding:0;border:0"><h3>'+title+' — '+total+'</h3>'
+      +'<table class="plain">'+rows2.map(function(x){
+        return '<tr><td>'+x[0]+'</td><td style="text-align:right;width:70px"><b>'+x[1]+'</b></td></tr>';
+      }).join("")+'</table></div>';
+  }
+  var errRows = r.errors.length ? r.errors.map(function(e,i){
+      return '<div class="errrow"><span>'+(i+1)+'</span><span>'+esc(e.expected)+'</span><span>'+esc(e.typed)+'</span>'
+        +'<span class="etype"><span class="pill '+e.kind+'">'+(e.kind==="full"?"Full · 1":"Half · 0.5")+'</span> '+esc(e.label)+'</span></div>';
+    }).join("")
+    : '<div class="errrow"><span>—</span><span>No mistakes. Perfect passage.</span><span></span><span class="etype"></span></div>';
+  var topWords=topEntries(r.mistypedWords,8), topKeys=topEntries(r.mistypedKeys,8);
+  $("result-wrap").innerHTML =
+    '<div class="resultbar"><h2>Result — '+esc(m.name)+'</h2>'
+    +'<p>'+esc(m.examName)+' &middot; Passage '+p.n+' &middot; '+new Date().toLocaleString("en-IN")+'</p></div>'
+    +'<table class="summarytable">'+rows.map(function(x){
+        return '<tr><th>'+x[0]+'</th><td>'+x[1]+'</td></tr>';
+      }).join("")+'</table>'
+    +'<div class="catrow"><label for="result-category"><b>Check verdict for another category:</b></label>'
+    +'<select id="result-category">'+Object.keys(CATEGORY_LIMITS).map(function(c){
+        return '<option value="'+c+'"'+(c===cat?" selected":"")+'>'+CATEGORY_NAMES[c]+' — max '+CATEGORY_LIMITS[c]+'% errors</option>';
+      }).join("")+'</select>'
+    +'<span>With '+fmt(r.errorPct,2)+'% errors you are <b>'+(qualified?"within":"above")+'</b> the '+limit+'% limit for '+CATEGORY_NAMES[cat]+'.</span></div>'
+
+    +'<div class="greybar">SSC Scoring Method &amp; Formulas</div>'
+    +'<div class="panel" style="border-top:0"><p class="formula">5 key depressions = 1 word<br/>'
+    +'Gross WPM = ('+r.kdTyped+' ÷ 5) ÷ '+m.minutes+' = '+fmt(r.grossWpm,2)+' WPM<br/>'
+    +'Weighted errors = '+r.fullTotal+' full + ('+r.halfTotal+' half ÷ 2) = '+fmt(r.weighted,1)+'<br/>'
+    +'Error % = '+fmt(r.weighted,1)+' ÷ '+r.totalWords+' passage words × 100 = '+fmt(r.errorPct,2)+'%<br/>'
+    +'Net WPM = '+fmt(r.grossWpm,2)+' − ('+fmt(r.weighted,1)+' ÷ '+m.minutes+') = '+fmt(r.netWpm,2)+' WPM<br/>'
+    +'Net KDPH = '+fmt(r.netWpm,2)+' × 5 × 60 = '+Math.round(r.netKdph).toLocaleString("en-IN")+' (standard: 8,000 KDPH)</p></div>'
+
+    +'<div class="greybar">Mistake Classification (SSC Method)</div>'
+    +'<div class="panel" style="border-top:0"><div class="twocol">'
+    + mistakeTable("Full mistakes (1 each)",fullRows,r.fullTotal)
+    + mistakeTable("Half mistakes (0.5 each)",halfRows,r.halfTotal)
+    +'</div></div>'
+
+    +'<div class="greybar">Speed Analysis</div>'
+    +'<div class="chartbox"><h3 style="margin:0 0 8px;font-size:15px">Gross WPM by minute</h3>'
+    + chartSvg(r.perMinute)
+    +'<p class="sub" style="margin:8px 0 0"><b>Consistency:</b> '+esc(consistencyNote(r))+'</p>'
+    +'<p class="sub" style="margin:6px 0 0"><b>Improvement tip:</b> '+esc(dominantTip(r))+'</p>'
+    +'<h3 style="margin:16px 0 8px;font-size:15px">Most mistyped words</h3>'
+    +(topWords.length?'<div class="chips">'+topWords.map(function(x){return '<span>'+esc(x[0])+' × '+x[1]+'</span>';}).join("")+'</div>':'<p class="empty">None.</p>')
+    +'<h3 style="margin:16px 0 8px;font-size:15px">Most mistyped keys</h3>'
+    +(topKeys.length?'<div class="chips">'+topKeys.map(function(x){return '<span>'+esc(x[0])+' × '+x[1]+'</span>';}).join("")+'</div>':'<p class="empty">None.</p>')
+    +'</div>'
+
+    +'<div class="greybar">Word-by-Word Comparison</div>'
+    +'<div class="legend"><span><span class="cw-wrong">word</span> wrong</span>'
+    +'<span><span class="cw-missed">word</span> missed (in passage, not typed)</span>'
+    +'<span><span class="cw-extra">word</span> extra (typed, not in passage)</span>'
+    +'<span>plain = correct</span></div>'
+    +'<div class="compare">'
+    +'<div class="box"><h3>Original Passage</h3>'+markedWords(r.expected,r.origMark)+'</div>'
+    +'<div class="box"><h3>Your Typed Text</h3>'+markedWords(r.typed,r.typedMark)+'</div>'
+    +'</div>'
+
+    +'<div class="greybar">Mistake Table ('+r.errors.length+')</div>'
+    +'<div class="errlist"><div class="errrow head"><span>#</span><span>Expected</span><span>You typed</span><span class="etype">Type</span></div>'
+    + errRows + '</div>'
+
+    +'<div class="actions">'
+    +'<button type="button" class="btn" id="res-retake">Retake Same Passage</button>'
+    +'<button type="button" class="btn secondary" id="res-next">Next Passage</button>'
+    +'<button type="button" class="btn secondary" id="res-list">Back to Passage List</button>'
+    +'<button type="button" class="btn secondary" id="res-download">Download Result</button>'
+    +'</div>';
+  $("result-category").addEventListener("change",function(){
+    state.candidate.category=this.value;
+    renderResult();
+  });
+  $("res-retake").addEventListener("click",function(){ openInstructions(state.passage); });
+  $("res-next").addEventListener("click",function(){
+    openInstructions(PASSAGES[state.passage.n % PASSAGES.length]);
+  });
+  $("res-list").addEventListener("click",function(){
+    renderHistory(); renderPassages(); showScreen("home");
+  });
+  $("res-download").addEventListener("click",downloadResult);
+}
+function downloadResult(){
+  var r=state.lastResult, m=state.mode, p=state.passage;
+  var limit=CATEGORY_LIMITS[state.candidate.category];
+  var lines=[
+    "SSC CGL Typing Test — Result","=============================",
+    "Test: "+m.examName,
+    "Candidate: "+state.candidate.name+"  Roll: "+state.candidate.roll+"  Category: "+CATEGORY_NAMES[state.candidate.category],
+    "Passage: "+p.n+". "+p.title,
+    "Result: "+(r.errorPct<=limit?"QUALIFIED":"NOT QUALIFIED")+" (error limit "+limit+"%)",
+    "Gross speed: "+fmt(r.grossWpm,2)+" WPM ("+Math.round(r.grossKdph)+" KDPH)",
+    "Net speed: "+fmt(r.netWpm,2)+" WPM ("+Math.round(r.netKdph)+" KDPH)",
+    "Accuracy: "+fmt(r.accuracy,2)+"%   Error: "+fmt(r.errorPct,2)+"%",
+    "Key depressions typed: "+r.kdTyped+"   Correct: "+r.correctKD,
+    "Words typed/correct/incorrect/missed/extra: "+r.typed.length+"/"+r.correctWords+"/"+r.incorrectWords+"/"+r.missedWords+"/"+r.extraWords,
+    "Full mistakes: "+r.fullTotal+"   Half mistakes: "+r.halfTotal+"   Weighted errors: "+fmt(r.weighted,1),
+    "Backspace presses: "+state.backspaces,
+    "","Mistakes:",
+  ].concat(r.errors.map(function(e,i){
+    return (i+1)+". Expected ["+e.expected+"] typed ["+e.typed+"] — "+e.label+" ("+e.kind+")";
+  })).join("\n");
+  var blob=new Blob([lines],{type:"text/plain"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="ssc-cgl-typing-result-passage-"+p.n+".txt";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); },2000);
+}
+</script>
+<script>
+/* ---- Wiring ---- */
+(function init(){
+  var topics=[];
+  PASSAGES.forEach(function(p){ if(topics.indexOf(p.topic)<0) topics.push(p.topic); });
+  $("f-topic").innerHTML='<option value="">All topics</option>'+topics.map(function(t){
+    return '<option>'+esc(t)+'</option>';
+  }).join("");
+  ["f-search","f-topic","f-diff"].forEach(function(id){
+    $(id).addEventListener("input",renderPassages);
+    $(id).addEventListener("change",renderPassages);
+  });
+  renderModes(); renderPassages(); renderHistory();
+
+  $("declare").addEventListener("change",function(){
+    $("ins-begin").disabled=!this.checked;
+  });
+  $("ins-back").addEventListener("click",function(){ showScreen("home"); });
+  $("ins-begin").addEventListener("click",startTest);
+  $("seg-exam").addEventListener("click",function(){ setPractice(false); });
+  $("seg-practice").addEventListener("click",function(){ setPractice(true); });
+  $("tseg-exam").addEventListener("click",function(){ setPractice(false); $("typebox").focus(); });
+  $("tseg-practice").addEventListener("click",function(){ setPractice(true); $("typebox").focus(); });
+
+  var tb=$("typebox");
+  tb.addEventListener("input",updateCounters);
+  tb.addEventListener("keydown",function(e){
+    if(e.key==="Backspace") state.backspaces++;
+    if(e.key==="Delete") state.deletes++;
+    if((e.ctrlKey||e.metaKey) && ["a","c","v","x","z","y"].indexOf(e.key.toLowerCase())>-1){
+      e.preventDefault();
+    }
+  });
+  ["paste","copy","cut","drop","dragstart","contextmenu"].forEach(function(ev){
+    tb.addEventListener(ev,function(e){ e.preventDefault(); });
+    $("masterbox").addEventListener(ev,function(e){ e.preventDefault(); });
+  });
+  $("btn-submit").addEventListener("click",openConfirm);
+  $("confirm-cancel").addEventListener("click",closeConfirm);
+  $("confirm-submit").addEventListener("click",function(){ submitTest(false); });
+  $("btn-fullscreen").addEventListener("click",function(){
+    var el=document.documentElement;
+    if(document.fullscreenElement){ document.exitFullscreen().catch(function(){}); }
+    else if(el.requestFullscreen){ el.requestFullscreen().catch(function(){}); }
+    $("typebox").focus();
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape" && !$("confirm-modal").hidden) closeConfirm();
+  });
+})();
+</script>
+</body>
+</html>
