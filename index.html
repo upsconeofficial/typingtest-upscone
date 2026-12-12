@@ -6,18 +6,18 @@
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>SSC CGL Typing Test — DEST</title>
-<meta name="description" content="Free SSC CGL DEST typing test in the exact exam interface: 15 minutes, 2,000 key depressions, full and half mistake analysis, gross and net speed, accuracy and error percentage." />
+<meta name="description" content="Free SSC CGL DEST typing test in the exact exam interface: 15 minutes, 2,000 key depressions, email-OTP login, full and half mistake analysis with charts, gross and net speed, accuracy and error percentage." />
 <link rel="canonical" href="https://pyqpulse.in/" />
-<meta property="og:title" content="SSC CGL Typing Test — DEST" />
-<meta property="og:description" content="Exact SSC CGL DEST interface replica: 15-minute typing test with SSC full/half mistake result and analysis." />
+<meta property="og:title" content="SSC CGL Typing Test — DEST | PYQPulse" />
+<meta property="og:description" content="Exact SSC CGL DEST interface replica: 15-minute typing test with SSC full/half mistake result, charts and analysis." />
 <meta property="og:url" content="https://pyqpulse.in/" />
 <meta property="og:type" content="website" />
 
 <style>
   :root{
-    --bg:#e8eef5; --surface:#ffffff; --surface2:#f4f6fa; --ink:#17233b; --muted:#5b6a84;
-    --line:#d7dee9; --blue:#0b4f9c; --blue2:#083a75; --sky:#e8f1fc; --green:#137333; --green-bg:#e6f4ea;
-    --red:#b3261e; --red-bg:#fce8e6; --amber:#8a5a00; --amber-bg:#fef3d8; --purple:#6b21a8; --purple-bg:#f3e8fd;
+    --bg:#e8eef5; --surface:#ffffff; --surface2:#e8eef5; --ink:#000000; --muted:#3d4c63;
+    --line:#b8c4d2; --blue:#337ab7; --blue2:#1a3a5f; --sky:#e8eef5; --green:#137333; --green-bg:#e8eef5;
+    --red:#b3261e; --red-bg:#e8eef5;
     --shadow:none;
   }
     *{box-sizing:border-box}
@@ -30,187 +30,280 @@
   .wrap{max-width:1120px;margin:0 auto;padding:0 16px 48px}
 
   /* ---------- Home ---------- */
-  .topband{background:#083a75;color:#fff;margin:0 0 20px}
+  .topband{background:#1a3a5f;color:#fff;margin:0 0 20px}
   .topband .wrap{padding-top:26px;padding-bottom:22px}
   .topband h1{margin:0;font-size:clamp(26px,4.5vw,38px);line-height:1.15;font-weight:700}
-  .topband p{margin:6px 0 0;color:#cfe2f7;font-size:15px}
-  .statstrip{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-  .statstrip div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:2px;padding:8px 14px}
-  .statstrip b{display:block;font-size:19px;line-height:1.2}
-  .statstrip span{font-size:12px;color:#cfe2f7;text-transform:uppercase;letter-spacing:.04em}
+  .topband p{margin:6px 0 0;color:#d9e2ec;font-size:15px}
   h2.section{font-size:20px;margin:28px 0 4px}
   .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
   .modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-  .mode{background:var(--surface);border:2px solid var(--line);border-radius:2px;padding:16px;text-align:left;box-shadow:var(--shadow);width:100%}
+  .mode{background:var(--surface);border:2px solid var(--line);border-radius:0;padding:16px;text-align:left;box-shadow:var(--shadow);width:100%}
   .mode b{font-size:16px;display:block}
   .mode span{color:var(--muted);font-size:13.5px;display:block;margin-top:3px}
   .mode .tag{display:inline-block;background:var(--sky);color:var(--blue);font-weight:700;font-size:12px;
-    border-radius:2px;padding:2px 10px;margin-bottom:8px}
+    border-radius:0;padding:2px 10px;margin-bottom:8px}
   .mode[aria-pressed="true"]{border-color:var(--blue);background:var(--sky)}
   .filters{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 16px}
-  .filters input[type="search"],.filters select{min-height:44px;border:1px solid var(--line);border-radius:2px;
+  .filters input[type="search"],.filters select{min-height:44px;border:1px solid var(--line);border-radius:0;
     background:var(--surface);padding:8px 12px;font-size:15px}
   .filters input[type="search"]{flex:1 1 220px}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(262px,1fr));gap:14px}
-  .card{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:16px;box-shadow:var(--shadow);
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:0;padding:16px;box-shadow:var(--shadow);
     display:flex;flex-direction:column;gap:8px}
   .card .num{font-size:12px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.05em}
   .card h3{margin:0;font-size:17px;line-height:1.3}
   .card .meta{display:flex;flex-wrap:wrap;gap:6px;font-size:12.5px;color:var(--muted)}
-  .card .meta span{background:var(--surface2);border:1px solid var(--line);border-radius:2px;padding:2px 9px}
+  .card .meta span{background:var(--surface2);border:1px solid var(--line);border-radius:0;padding:2px 9px}
   .card .snippet{color:var(--muted);font-size:13.5px;margin:0;display:-webkit-box;-webkit-line-clamp:3;
     -webkit-box-orient:vertical;overflow:hidden}
   .card .spacer{flex:1}
-  .btn{background:#0b4f9c;color:#fff;border:1px solid #083a75;border-radius:2px;padding:10px 20px;font-weight:700}
-  .btn:hover{background:#083a75}
+  .btn{background:#337ab7;color:#fff;border:1px solid #1a3a5f;border-radius:0;padding:10px 20px;font-weight:700}
+  .btn:hover{background:#1a3a5f}
   .btn:disabled{opacity:.45;cursor:not-allowed}
-  .btn.secondary{background:#f0f0f0;color:#1a1a1a;border:1px solid #8fa3bd}
-  .btn.secondary:hover{background:#e2e8f2}
-  .btn.danger{background:#0b4f9c;border-color:#083a75;color:#fff}
-  .panel{background:var(--surface);border:1px solid var(--line);border-radius:2px;padding:18px 20px}
+  .btn.secondary{background:#f0f0f0;color:#1a1a1a;border:1px solid #8a9bb0}
+  .btn.secondary:hover{background:#d9e2ec}
+  .btn.danger{background:#337ab7;border-color:#1a3a5f;color:#fff}
+  .panel{background:var(--surface);border:1px solid var(--line);border-radius:0;padding:18px 20px}
   .panel h3{margin:0 0 8px;font-size:16px}
   .twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}
   @media(max-width:720px){.twocol{grid-template-columns:1fr}}
   table.plain{width:100%;border-collapse:collapse;font-size:14.5px}
   table.plain th,table.plain td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-  table.plain th{background:#eef3fa}
+  table.plain th{background:#e8eef5}
   .formula{font-family:ui-monospace,Consolas,monospace;background:var(--surface2);border:1px solid var(--line);
-    border-radius:2px;padding:10px 14px;font-size:13.5px;overflow-wrap:anywhere}
+    border-radius:0;padding:10px 14px;font-size:13.5px;overflow-wrap:anywhere}
   .histwrap{overflow-x:auto}
   .empty{color:var(--muted);font-size:14.5px}
   .foot{color:var(--muted);font-size:13px;margin-top:34px}
   .foot a{color:var(--blue);display:inline-block;padding:6px 0}
 
   /* ---------- Instruction screen (exam style) ---------- */
-  .exam{--e-ink:#1a1a1a;--e-muted:#555;--e-line:#b9c4d4;--e-blue:#0b4f9c;background:#e8eef5;color:var(--e-ink);
+  .exam{--e-ink:#1a1a1a;--e-muted:#555;--e-line:#b8c4d2;--e-blue:#337ab7;background:#e8eef5;color:var(--e-ink);
     min-height:100dvh;font-family:Arial,Tahoma,Helvetica,sans-serif}
-  .exam .bar{background:#083a75;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;
+  .exam .bar{background:#1a3a5f;color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;
     align-items:center;justify-content:space-between}
   .exam .bar .t{font-weight:700;font-size:16px}
-  .exam .bar .s{font-size:13px;color:#cfe2f7}
+  .exam .bar .s{font-size:13px;color:#d9e2ec}
   .exam .sheet{max-width:920px;margin:18px auto;background:#fff;border:1px solid var(--e-line);padding:22px 26px 26px}
   @media(max-width:640px){.exam .sheet{margin:10px;padding:16px}}
   .exam h2{margin:0 0 4px;font-size:20px;text-align:center}
   .exam .centre{text-align:center;color:var(--e-muted);font-size:13.5px;margin:0 0 16px}
   .exam table.info{width:100%;border-collapse:collapse;font-size:14.5px;margin-bottom:18px}
   .exam table.info th,.exam table.info td{border:1px solid var(--e-line);padding:8px 10px;text-align:left}
-  .exam table.info th{background:#eef3fa;width:38%;font-weight:700}
+  .exam table.info th{background:#e8eef5;width:38%;font-weight:700}
   .candform{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:18px}
   @media(max-width:720px){.candform{grid-template-columns:1fr}}
   .candform label{font-size:13.5px;font-weight:700;display:block}
-  .candform input,.candform select{width:100%;min-height:44px;border:1px solid #8fa3bd;border-radius:2px;
+  .candform input,.candform select{width:100%;min-height:44px;border:1px solid #8a9bb0;border-radius:0;
     padding:8px 10px;margin-top:4px;font-size:15px;background:#fff;color:#1a1a1a}
   .exam ol.rules{margin:0 0 16px;padding-left:22px;font-size:14.5px}
   .exam ol.rules li{margin:7px 0}
-  .seg{display:inline-flex;border:1px solid #8fa3bd;border-radius:2px;overflow:hidden;max-width:100%}
-  .seg button{background:#f0f0f0;border:0;padding:10px 18px;font-weight:700;color:#33475f;min-height:44px}
-  .seg button[aria-pressed="true"]{background:#0b4f9c;color:#fff}
-  .declare{display:flex;gap:12px;align-items:flex-start;background:#eef3fa;border:1px solid var(--e-line);
+  .seg{display:inline-flex;border:1px solid #8a9bb0;border-radius:0;overflow:hidden;max-width:100%}
+  .seg button{background:#f0f0f0;border:0;padding:10px 18px;font-weight:700;color:#20406e;min-height:44px}
+  .seg button[aria-pressed="true"]{background:#337ab7;color:#fff}
+  .declare{display:flex;gap:12px;align-items:flex-start;background:#e8eef5;border:1px solid var(--e-line);
     padding:14px 16px;font-size:14.5px;cursor:pointer;margin:18px 0}
-  .declare input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:#0b4f9c}
+  .declare input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:#337ab7}
   .exam .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 
   /* ---------- Test screen (TCS iON-style exam screen) ---------- */
   .testscreen{position:fixed;inset:0;background:#e8eef5;color:#1a1a1a;font-family:Arial,Tahoma,Helvetica,sans-serif;
     display:flex;flex-direction:column;z-index:20;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  .testhead{background:#083a75;color:#fff;padding:8px 14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .testhead{background:#1a3a5f;color:#fff;padding:8px 14px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   .testhead .examname{font-weight:700;font-size:15px;line-height:1.25}
-  .testhead .examname small{display:block;font-weight:400;color:#cfe2f7;font-size:12px}
+  .testhead .examname small{display:block;font-weight:400;color:#d9e2ec;font-size:12px}
   .testhead .sp{flex:1}
   .timeleft{color:#fff;font-size:16px;font-weight:700;white-space:nowrap}
   .timeleft .clock{font-family:ui-monospace,Consolas,monospace;font-size:20px}
   .timeleft.low .clock{color:#ffb3ae}
-  .fsbtn{background:#f0f0f0;border:1px solid #8fa3bd;color:#1a1a1a;border-radius:2px;padding:8px 12px;font-size:13px;font-weight:700}
-  .sectionbar{background:#c9d6e8;border-bottom:1px solid #8fa3bd;padding:6px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
-  .sectionbar .sectab{background:#fff;border:1px solid #8fa3bd;border-bottom:3px solid #083a75;padding:5px 16px;font-weight:700;color:#083a75}
-  .sectionbar .qlabel{margin-left:auto;font-weight:700;color:#33475f}
-  .testsub{background:#eef3fa;border-bottom:1px solid #b9c4d4;padding:6px 14px;display:flex;flex-wrap:wrap;
+  .fsbtn{background:#f0f0f0;border:1px solid #8a9bb0;color:#1a1a1a;border-radius:0;padding:8px 12px;font-size:13px;font-weight:700}
+  .sectionbar{background:#d9e2ec;border-bottom:1px solid #8a9bb0;padding:6px 14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+  .sectionbar .sectab{background:#fff;border:1px solid #8a9bb0;border-bottom:3px solid #1a3a5f;padding:5px 16px;font-weight:700;color:#1a3a5f}
+  .sectionbar .qlabel{margin-left:auto;font-weight:700;color:#20406e}
+  .testsub{background:#e8eef5;border-bottom:1px solid #b8c4d2;padding:6px 14px;display:flex;flex-wrap:wrap;
     gap:4px 22px;font-size:13.5px;align-items:center}
   .testsub b{font-variant-numeric:tabular-nums}
   .testsub .seg button{padding:5px 12px;min-height:36px;font-size:13px}
   .testlayout{flex:1;display:flex;min-height:0}
   .testmain{flex:1;display:flex;flex-direction:column;min-width:0}
   .testbody{flex:1;display:flex;flex-direction:column;gap:10px;padding:12px 14px;min-height:0;width:100%}
-  .candpanel{width:212px;flex:none;background:#e8eef5;border-left:1px solid #b9c4d4;padding:14px;font-size:13px;overflow-y:auto}
-  .candpanel .photo{width:110px;height:130px;background:#cfd8e4;border:1px solid #8fa3bd;margin:0 auto 12px;
-    display:flex;align-items:center;justify-content:center;color:#5b6a84;font-size:12px;text-align:center}
+  .candpanel{width:212px;flex:none;background:#e8eef5;border-left:1px solid #b8c4d2;padding:14px;font-size:13px;overflow-y:auto}
+  .candpanel .photo{width:110px;height:130px;background:#d9e2ec;border:1px solid #8a9bb0;margin:0 auto 12px;
+    display:flex;align-items:center;justify-content:center;color:#3d4c63;font-size:12px;text-align:center}
   .candpanel table{width:100%;border-collapse:collapse}
-  .candpanel th,.candpanel td{border:1px solid #b9c4d4;padding:6px 8px;text-align:left;vertical-align:top;background:#fff;overflow-wrap:anywhere}
-  .candpanel th{background:#eef3fa;width:42%}
+  .candpanel th,.candpanel td{border:1px solid #b8c4d2;padding:6px 8px;text-align:left;vertical-align:top;background:#fff;overflow-wrap:anywhere}
+  .candpanel th{background:#e8eef5;width:42%}
   @media(max-width:820px){
     .testlayout{flex-direction:column}
-    .candpanel{width:100%;border-left:0;border-top:1px solid #b9c4d4;padding:8px 14px;display:flex;gap:14px;align-items:center;order:2}
+    .candpanel{width:100%;border-left:0;border-top:1px solid #b8c4d2;padding:8px 14px;display:flex;gap:14px;align-items:center;order:2}
     .candpanel .photo{width:58px;height:62px;margin:0;flex:none;font-size:10px}
     .candpanel table{flex:1}
     .testmain{order:1;min-height:0}
   }
   .pane{display:flex;flex-direction:column;min-height:0}
   .pane.master{flex:1.05}.pane.typing{flex:1}
-  .pane .plabel{font-size:12.5px;font-weight:700;color:#33475f;margin:0 0 5px}
-  .masterbox{flex:1;overflow-y:auto;background:#fff;border:1px solid #8fa3bd;border-radius:2px;
+  .pane .plabel{font-size:12.5px;font-weight:700;color:#20406e;margin:0 0 5px}
+  .masterbox{flex:1;overflow-y:auto;background:#fff;border:1px solid #8a9bb0;border-radius:0;
     padding:14px 16px;font-size:17px;line-height:1.7;user-select:none;-webkit-user-select:none;min-height:80px;color:#000}
-  .masterbox .w.cur{background:#ffe082}
-  .masterbox .w.ok{color:#137333}
-  .masterbox .w.bad{color:#b3261e;text-decoration:underline}
-  #typebox{flex:1;width:100%;resize:none;background:#fff;border:1px solid #8fa3bd;border-radius:2px;
+  .masterbox .w.cur{background:#d9e2ec}
+  .masterbox .w.ok{color:#20406e;font-weight:700}
+  .masterbox .w.bad{color:#000;background:#d9e2ec;text-decoration:underline;font-weight:700}
+  #typebox{flex:1;width:100%;resize:none;background:#fff;border:1px solid #8a9bb0;border-radius:0;
     padding:14px 16px;font-size:17px;line-height:1.7;font-family:Arial,Tahoma,Helvetica,sans-serif;color:#000;min-height:80px}
-  #typebox:focus{outline:2px solid #0b4f9c;outline-offset:0}
+  #typebox:focus{outline:2px solid #337ab7;outline-offset:0}
   #typebox:disabled{background:#f0f0f0;color:#666}
-  .practicestrip{background:#fff8e1;border:1px solid #e3c878;border-radius:2px;padding:8px 12px;font-size:14px;
+  .practicestrip{background:#ffffff;border:1px solid #b8c4d2;border-radius:0;padding:8px 12px;font-size:14px;
     max-height:70px;overflow-y:auto}
-  .practicestrip .ok{color:#137333}.practicestrip .bad{color:#b3261e;font-weight:700}
-  .testfoot{background:#dbe5f1;border-top:1px solid #8fa3bd;padding:10px 14px;display:flex;flex-wrap:wrap;
+  .practicestrip .ok{color:#20406e;font-weight:700}.practicestrip .bad{color:#000;background:#d9e2ec;font-weight:700}
+  .testfoot{background:#d9e2ec;border-top:1px solid #8a9bb0;padding:10px 14px;display:flex;flex-wrap:wrap;
     gap:10px;align-items:center;justify-content:space-between}
-  .testfoot .note{font-size:13px;color:#33475f}
+  .testfoot .note{font-size:13px;color:#20406e}
   .modalback{position:fixed;inset:0;background:rgba(8,25,50,.55);z-index:40;display:flex;align-items:center;
     justify-content:center;padding:18px}
-  .modal{background:#fff;color:#1a1a1a;border:1px solid #8fa3bd;border-radius:2px;max-width:440px;width:100%;padding:0;
+  .modal{background:#fff;color:#1a1a1a;border:1px solid #8a9bb0;border-radius:0;max-width:440px;width:100%;padding:0;
     font-family:Arial,Tahoma,Helvetica,sans-serif}
-  .modal .mhead{background:#083a75;color:#fff;font-weight:700;padding:10px 16px;font-size:15px}
+  .modal .mhead{background:#1a3a5f;color:#fff;font-weight:700;padding:10px 16px;font-size:15px}
   .modal .mbody{padding:16px}
   .modal p{margin:0 0 18px;font-size:14.5px}
   .modal .row{display:flex;gap:12px;justify-content:flex-end;flex-wrap:wrap}
 
   /* ---------- Result (official summary table + analysis, same palette) ---------- */
-  .resultbar{background:#083a75;color:#fff;padding:10px 16px;margin:18px 0 0}
+  .resultbar{background:#1a3a5f;color:#fff;padding:10px 16px;margin:18px 0 0}
   .resultbar h2{margin:0;font-size:18px}
-  .resultbar p{margin:2px 0 0;color:#cfe2f7;font-size:13px}
-  .greybar{background:#dbe5f1;border:1px solid #b9c4d4;color:#083a75;font-weight:700;padding:8px 14px;margin:22px 0 0;font-size:15px}
+  .resultbar p{margin:2px 0 0;color:#d9e2ec;font-size:13px}
+  .greybar{background:#d9e2ec;border:1px solid #b8c4d2;color:#1a3a5f;font-weight:700;padding:8px 14px;margin:22px 0 0;font-size:15px}
   .summarytable{width:100%;border-collapse:collapse;background:#fff;font-size:14.5px}
-  .summarytable th,.summarytable td{border:1px solid #b9c4d4;padding:8px 12px;text-align:left}
-  .summarytable th{background:#eef3fa;width:36%}
+  .summarytable th,.summarytable td{border:1px solid #b8c4d2;padding:8px 12px;text-align:left}
+  .summarytable th{background:#e8eef5;width:36%}
   .summarytable td{font-variant-numeric:tabular-nums}
   .verdictcell-pass{color:#137333;font-weight:700;font-size:17px}
   .verdictcell-fail{color:#b3261e;font-weight:700;font-size:17px}
-  .catrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#eef3fa;border:1px solid #b9c4d4;
+  .catrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#e8eef5;border:1px solid #b8c4d2;
     border-top:0;padding:10px 14px;font-size:14.5px}
-  .catrow select{min-height:44px;border:1px solid #8fa3bd;border-radius:2px;background:#fff;padding:8px 10px}
+  .catrow select{min-height:44px;border:1px solid #8a9bb0;border-radius:0;background:#fff;padding:8px 10px}
   .compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
   @media(max-width:760px){.compare{grid-template-columns:1fr}}
-  .compare .box{background:#fff;border:1px solid #b9c4d4;border-radius:2px;padding:14px 16px;
+  .compare .box{background:#fff;border:1px solid #b8c4d2;border-radius:0;padding:14px 16px;
     font-size:15px;line-height:1.8;max-height:420px;overflow-y:auto}
-  .compare h3{margin:0 0 6px;font-size:13px;color:#33475f}
-  .cw-wrong{background:#fef3d8;color:#8a5a00;padding:0 2px;font-weight:700}
-  .cw-missed{background:#fce8e6;color:#b3261e;padding:0 2px;text-decoration:line-through}
-  .cw-extra{background:#f3e8fd;color:#6b21a8;padding:0 2px;font-weight:700}
+  .compare h3{margin:0 0 6px;font-size:13px;color:#20406e}
+  .cw-wrong{background:#e8eef5;color:#1a3a5f;padding:0 2px;font-weight:700}
+  .cw-missed{background:#e8eef5;color:#000;padding:0 2px;text-decoration:line-through}
+  .cw-extra{background:#d9e2ec;color:#1a3a5f;padding:0 2px;font-weight:700}
   .legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--muted);margin:10px 0}
-  .errlist{max-height:380px;overflow-y:auto;border:1px solid #b9c4d4;background:#fff;margin-top:14px}
-  .errrow{display:grid;grid-template-columns:44px 1fr 1fr 1.3fr;gap:10px;padding:9px 14px;border-bottom:1px solid #d7dee9;
+  .errlist{max-height:380px;overflow-y:auto;border:1px solid #b8c4d2;background:#fff;margin-top:14px}
+  .errrow{display:grid;grid-template-columns:44px 1fr 1fr 1.3fr;gap:10px;padding:9px 14px;border-bottom:1px solid #c3cedb;
     font-size:14.5px;align-items:center}
-  .errrow.head{font-weight:700;color:#33475f;font-size:12.5px;position:sticky;top:0;background:#eef3fa}
+  .errrow.head{font-weight:700;color:#20406e;font-size:12.5px;position:sticky;top:0;background:#e8eef5}
   @media(max-width:640px){.errrow{grid-template-columns:30px 1fr 1fr}.errrow .etype{grid-column:2/4}}
   .pill{display:inline-block;border:1px solid;padding:1px 10px;font-size:12px;font-weight:700}
-  .pill.full{background:#fce8e6;color:#b3261e;border-color:#e5a49f}
-  .pill.half{background:#fef3d8;color:#8a5a00;border-color:#e3c878}
+  .pill.full{background:#d9e2ec;color:#1a3a5f;border-color:#8a9bb0}
+  .pill.half{background:#e8eef5;color:#1a3a5f;border-color:#b8c4d2}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chips span{background:#eef3fa;border:1px solid #b9c4d4;padding:5px 12px;font-size:14px}
+  .chips span{background:#e8eef5;border:1px solid #b8c4d2;padding:5px 12px;font-size:14px}
   .actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
-  .chartbox{background:#fff;border:1px solid #b9c4d4;padding:16px;margin-top:14px}
+  .chartbox{background:#fff;border:1px solid #b8c4d2;padding:16px;margin-top:14px}
   @media print{
     .topband,.actions,.filters,.modes,.testscreen,.modalback{display:none!important}
     body{background:#fff;color:#000}
   }
+
+  /* ---------- SSC unified style: navy / steel-blue / grey-blue / white only ---------- */
+  .topband{background:#1a3a5f;margin:0 0 16px}
+  .topband .wrap{padding-top:14px;padding-bottom:14px}
+  .topband h1{font-size:22px}
+  .topband p{font-size:13.5px;color:#d9e2ec}
+  .topband .infoline{margin-top:8px;color:#ffffff;font-size:13.5px}
+  h2.section{background:#d9e2ec;border:1px solid #b8c4d2;color:#1a3a5f;font-size:16px;
+    padding:8px 12px;margin:24px 0 10px}
+  .modes{grid-template-columns:1fr 1fr}
+  @media(max-width:640px){.modes{grid-template-columns:1fr}}
+  .mode{border:1px solid #8a9bb0;padding:12px 14px}
+  .mode[aria-pressed="true"]{background:#e8eef5;border-color:#1a3a5f;box-shadow:inset 0 0 0 1px #1a3a5f}
+  .mode .tag{background:#d9e2ec;color:#1a3a5f;border:1px solid #b8c4d2}
+  .btn{background:#337ab7;border:1px solid #2e6da4;color:#ffffff}
+  .btn:hover{background:#2e6da4}
+  .btn.secondary{background:#f0f0f0;color:#000000;border:1px solid #8a9bb0}
+  .btn.secondary:hover{background:#d9e2ec}
+  .passagetable{width:100%;border-collapse:collapse;background:#ffffff;font-size:14.5px}
+  .passagetable th,.passagetable td{border:1px solid #b8c4d2;padding:9px 11px;text-align:left;vertical-align:top}
+  .passagetable th{background:#20406e;color:#ffffff;font-size:13px}
+  .passagetable tbody tr:nth-child(even){background:#e8eef5}
+  .passagetable .ptitle{font-weight:700;color:#1a3a5f}
+  .passagetable .psnip{color:#3d4c63;font-size:13px;margin-top:2px}
+  .passagetable .btn{padding:8px 16px;white-space:nowrap}
+  @media(max-width:760px){
+    .passagetable thead{display:none}
+    .passagetable,.passagetable tbody,.passagetable tr,.passagetable td{display:block;width:100%}
+    .passagetable tr{border:1px solid #8a9bb0;margin-bottom:12px;background:#ffffff}
+    .passagetable td{border:0;border-bottom:1px solid #c3cedb;display:flex;gap:12px;justify-content:space-between}
+    .passagetable td:last-child{border-bottom:0}
+    .passagetable td::before{content:attr(data-label);font-weight:700;color:#20406e;flex:none}
+    .passagetable td.ptitlecell{display:block}
+    .passagetable td.ptitlecell::before{display:none}
+    .passagetable td .btn{width:100%}
+  }
+  /* Login (Step 1) */
+  .loginwrap{max-width:500px;margin:26px auto;background:#ffffff;border:1px solid #8a9bb0}
+  @media(max-width:560px){.loginwrap{margin:14px}}
+  .loginhead{background:#20406e;color:#ffffff;font-weight:700;padding:10px 16px;font-size:15px}
+  .loginbody{padding:20px}
+  .loginbody label{font-size:13.5px;font-weight:700;display:block;margin-bottom:14px}
+  .loginbody input,.loginbody select{width:100%;min-height:44px;border:1px solid #8a9bb0;border-radius:0;
+    padding:8px 10px;margin-top:4px;font-size:15px;background:#ffffff;color:#000000;font-weight:400}
+  .captcharow{display:flex;gap:10px;align-items:stretch;flex-wrap:wrap}
+  .captchacode{font-family:Consolas,'Courier New',monospace;font-size:24px;font-weight:700;letter-spacing:7px;
+    background:#e8eef5;border:1px solid #8a9bb0;color:#1a3a5f;padding:6px 10px 6px 16px;
+    user-select:none;-webkit-user-select:none;display:flex;align-items:center}
+  .loginerror{background:#e8eef5;border:1px solid #1a3a5f;color:#000000;font-weight:700;
+    padding:10px 12px;font-size:14px;margin-bottom:14px}
+  .loginnote{font-size:13px;color:#3d4c63;margin:0 0 16px}
+  .loginbody .actions{margin:0}
+  /* Instructions candidate panel */
+  .exam h3.subhead{background:#d9e2ec;border:1px solid #b8c4d2;color:#1a3a5f;font-size:15px;
+    padding:8px 12px;margin:18px 0 12px}
+  .canddisplay{display:flex;gap:16px;border:1px solid #b8c4d2;background:#e8eef5;padding:14px;margin-bottom:18px}
+  .canddisplay .photo{width:100px;height:120px;background:#d9e2ec;border:1px solid #8a9bb0;flex:none;
+    display:flex;align-items:center;justify-content:center;color:#3d4c63;font-size:12px;text-align:center}
+  .canddisplay table{flex:1;border-collapse:collapse;font-size:14.5px;background:#ffffff}
+  .canddisplay th,.canddisplay td{border:1px solid #b8c4d2;padding:8px 10px;text-align:left;overflow-wrap:anywhere}
+  .canddisplay th{background:#e8eef5;width:38%}
+  @media(max-width:560px){.canddisplay{flex-direction:column}.canddisplay .photo{margin:0 auto}}
+  .modal table.summary{width:100%;border-collapse:collapse;font-size:14.5px;margin-bottom:14px}
+  .modal table.summary th,.modal table.summary td{border:1px solid #b8c4d2;padding:7px 10px;text-align:left}
+  .modal table.summary th{background:#e8eef5;width:55%}
+  .sectionbar{background:#d9e2ec}
+  .greybar{background:#d9e2ec;color:#1a3a5f}
+  .resultbar{background:#1a3a5f}
+  a{color:#2e6da4}
+  .linkbtn{background:none;border:0;color:#2e6da4;text-decoration:underline;font-weight:700;
+    padding:8px 4px;min-height:44px}
+  .linkbtn:disabled{color:#3d4c63;text-decoration:none;cursor:not-allowed}
+  #otp-input{letter-spacing:8px;font-size:20px;text-align:center;font-weight:700}
+  #account-bar .fsbtn{margin-left:12px}
+  #ins-category{min-height:40px;border:1px solid #8a9bb0;border-radius:0;background:#ffffff;
+    padding:6px 8px;font-size:14.5px;width:100%}
+  .savestatus{font-size:14px;color:#1a3a5f;font-weight:700;margin:0 0 14px}
+  .chartlegend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13.5px;margin:0 0 8px;color:#000000}
+  .chartlegend .sw{display:inline-block;width:22px;height:4px;vertical-align:middle;margin-right:6px}
+  .chartnote{font-size:13px;color:#3d4c63;margin:8px 0 0}
+  .donutwrap{display:flex;flex-wrap:wrap;gap:22px;align-items:center}
+  .donutwrap svg{flex:none}
+  .donutwrap table{flex:1;min-width:240px}
+  .hbars{margin:4px 0}
+  .hbar{display:grid;grid-template-columns:190px 1fr 44px;gap:12px;align-items:center;
+    padding:5px 0;font-size:14px;border-bottom:1px solid #e8eef5}
+  .hbar:last-child{border-bottom:0}
+  .hbar .track{background:#e8eef5;border:1px solid #c3cedb;height:16px;position:relative}
+  .hbar .fill{height:100%;background:#1a3a5f}
+  .hbar .fill.steel{background:#337ab7}
+  .hbar .fill.grey{background:#8a9bb0}
+  .hbar .count{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+  .hbar .limitmark{position:absolute;top:-3px;bottom:-3px;width:3px;background:#000000}
+  @media(max-width:560px){.hbar{grid-template-columns:128px 1fr 36px;gap:8px;font-size:13px}}
+  .tiplist{margin:8px 0 0;padding-left:22px;font-size:14.5px}
+  .tiplist li{margin:6px 0}
+  @media print{.chartbox,.greybar{break-inside:avoid}svg{max-width:100%}}
   </style>
 </head>
 <body>
@@ -220,14 +313,9 @@
   <header class="topband">
     <div class="wrap">
       <h1>SSC CGL Typing Test</h1>
-      <p>Data Entry Speed Test (DEST) &middot; Tier-II, Paper-I, Section-IV &middot; exam-screen replica for practice</p>
-      <div class="statstrip">
-        <div><b>15 minutes</b><span>Duration</span></div>
-        <div><b>~2,000</b><span>Key depressions</span></div>
-        <div><b>8,000 KDPH</b><span>Speed standard</span></div>
-        <div><b>~27 WPM</b><span>Equivalent speed</span></div>
-        <div><b>Qualifying</b><span>Nature of test</span></div>
-      </div>
+      <p>Combined Graduate Level Examination &middot; Tier-II, Session-II, Section-IV : Data Entry Speed Test (DEST)</p>
+      <p class="infoline" id="account-bar" hidden><span id="account-name"></span><button type="button" class="fsbtn" id="btn-logout">Logout</button></p>
+      <p class="infoline">Duration: 15 Minutes &nbsp;|&nbsp; Passage: About 2,000 Key Depressions &nbsp;|&nbsp; Speed Standard: 8,000 KDPH (about 27 WPM) &nbsp;|&nbsp; Qualifying in Nature</p>
     </div>
   </header>
 
@@ -237,7 +325,7 @@
     <div class="modes" id="mode-cards" role="group" aria-label="Test mode"></div>
 
     <h2 class="section">2. Choose a passage</h2>
-    <p class="sub">CGL-pattern practice passages in the style of the real DEST — general awareness, governance, economy, environment and technology prose with capitals, punctuation, dates and figures. These are practice passages written to the CGL pattern, not official SSC passages.</p>
+    <p class="sub">CGL-pattern practice passages in the style of the real DEST. These are practice passages written to the CGL pattern, not official SSC passages. After you select a passage, the steps are exactly like the exam hall: <b>Candidate Login &rarr; General Instructions &rarr; Test &rarr; Submit &rarr; Result</b>.</p>
     <div class="filters">
       <input type="search" id="f-search" placeholder="Search passages by title or topic…" aria-label="Search passages" />
       <select id="f-topic" aria-label="Filter by topic"><option value="">All topics</option></select>
@@ -245,7 +333,7 @@
         <option value="">All difficulties</option><option>Easy</option><option>Medium</option><option>Hard</option>
       </select>
     </div>
-    <div class="grid" id="passage-grid"></div>
+    <div id="passage-grid"></div>
     <p class="empty" id="no-passages" hidden>No passage matches that search. Clear the filters to see all passages.</p>
 
     <h2 class="section">How the SSC scoring works</h2>
@@ -279,8 +367,8 @@
     </div>
 
     <h2 class="section">Your attempts</h2>
-    <p class="sub" id="history-sub">Attempts from this session appear here, with your best net speed.</p>
-    <div class="panel histwrap" id="history-box"><p class="empty" style="margin:0">No attempt yet. Pick a passage above and take your first test.</p></div>
+    <p class="sub" id="history-sub">Login with your email to see your saved attempts and best net speed.</p>
+    <div class="panel histwrap" id="history-box"><p class="empty" style="margin:0">Login to view your saved attempts.</p></div>
 
     <p class="foot">Practice replica built to the SSC CGL DEST pattern: 15 minutes, about 2,000 key depressions, 8,000 key depressions per hour. Always confirm the rules for your exam year in the official SSC notification at
       <a href="https://ssc.gov.in" target="_blank" rel="noopener">ssc.gov.in</a>.
@@ -292,7 +380,45 @@
   </main>
 </div>
 
-<!-- ================= INSTRUCTIONS ================= -->
+
+<!-- ================= STEP 1 : CANDIDATE LOGIN ================= -->
+<div id="screen-login" class="exam" hidden>
+  <div class="bar">
+    <div><span class="t" id="login-exam-name">Combined Graduate Level Examination — Tier-II, Session-II, Section-IV : Data Entry Speed Test (DEST)</span><br/>
+    <span class="s" id="login-section">Staff Selection Commission &middot; Computer Based Examination</span></div>
+    <div class="s" id="login-passage-note">Candidate Login</div>
+  </div>
+  <div class="loginwrap">
+    <div class="loginhead">Candidate Login</div>
+    <form class="loginbody" id="login-form" novalidate>
+      <p class="loginnote">Login with your email to start the test. Your name and email appear on the instructions, test and result screens, and your attempts are saved to your account.</p>
+      <div class="loginerror" id="login-error" hidden></div>
+      <div id="otp-step-email">
+        <label>Full Name
+          <input id="login-name" type="text" placeholder="Your full name (needed first time only)" autocomplete="name" /></label>
+        <label>Email
+          <input id="login-email" type="email" placeholder="Enter your email" autocomplete="email" /></label>
+        <div class="actions">
+          <button type="button" class="btn secondary" id="login-back">&larr; Back to Passage List</button>
+          <button type="button" class="btn" id="btn-send-otp">Send OTP</button>
+        </div>
+      </div>
+      <div id="otp-step-code" hidden>
+        <p class="loginnote" id="otp-sent-note">A 6-digit OTP has been sent to your email.</p>
+        <label>Enter OTP
+          <input id="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code"
+            maxlength="6" placeholder="------" aria-label="6-digit OTP" /></label>
+        <div class="actions">
+          <button type="button" class="linkbtn" id="btn-change-email">Change Email</button>
+          <button type="button" class="btn" id="btn-verify-otp">Verify &amp; Login</button>
+        </div>
+        <p style="margin:6px 0 0"><button type="button" class="linkbtn" id="btn-resend-otp">Resend OTP</button></p>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- ================= STEP 2 : INSTRUCTIONS ================= -->
 <div id="screen-instructions" class="exam" hidden>
   <div class="bar">
     <div><span class="t" id="ins-exam-name">SSC CGL — Data Entry Speed Test (DEST)</span><br/>
@@ -300,30 +426,34 @@
     <div class="s" id="ins-clock-note">Timer starts when the test screen opens</div>
   </div>
   <div class="sheet">
-    <h2>Instructions to the Candidates</h2>
+    <h2>General Instructions</h2>
     <p class="centre">Read all instructions carefully before you begin. The test will not pause once it starts.</p>
+    <h3 class="subhead">Instructions to the Candidates — Data Entry Speed Test (DEST)</h3>
     <table class="info">
       <tr><th>Test</th><td id="ins-test">Data Entry Speed Test (DEST)</td></tr>
       <tr><th>Passage</th><td id="ins-passage">—</td></tr>
       <tr><th>Duration</th><td id="ins-duration">15 minutes (00:15:00)</td></tr>
       <tr><th>Passage size</th><td id="ins-size">About 2,000 key depressions</td></tr>
       <tr><th>Speed standard</th><td id="ins-standard">8,000 key depressions per hour (about 27 WPM)</td></tr>
+      <tr><th>Medium / Language</th><td>English</td></tr>
+      <tr><th>Screen Mode</th><td id="ins-mode-display">Exam Mode (no highlighting, as in the exam hall)</td></tr>
     </table>
 
-    <div class="candform">
-      <label>Candidate name
-        <input id="cand-name" type="text" placeholder="Your name" autocomplete="off" /></label>
-      <label>Roll number
-        <input id="cand-roll" type="text" placeholder="Practice roll number" autocomplete="off" /></label>
-      <label>Category
-        <select id="cand-category">
+    <div class="canddisplay">
+      <div class="photo">Candidate<br/>Photo</div>
+      <table>
+        <tr><th>Candidate Name</th><td id="ins-cand-name">Candidate</td></tr>
+        <tr><th>Email</th><td id="ins-cand-email">—</td></tr>
+        <tr><th>Category</th><td><select id="ins-category" aria-label="Category">
           <option value="UR">UR (General) — max 20% errors</option>
           <option value="OBC">OBC — max 25% errors</option>
           <option value="EWS">EWS — max 25% errors</option>
           <option value="SC">SC — max 30% errors</option>
           <option value="ST">ST — max 30% errors</option>
           <option value="OTHER">Other categories — max 30% errors</option>
-        </select></label>
+        </select></td></tr>
+        <tr><th>Subject</th><td id="ins-cand-subject">Data Entry Speed Test (DEST)</td></tr>
+      </table>
     </div>
 
     <ol class="rules">
@@ -345,17 +475,17 @@
 
     <label class="declare">
       <input type="checkbox" id="declare" aria-label="I have read and understood all the instructions" />
-      <span>I have read and understood all the instructions. I understand that the timer will start as soon as the test screen opens, that it cannot be paused, and that the test will be submitted automatically when the time is over.</span>
+      <span>I have read and understood all the instructions given above. I understand that the timer will start as soon as the test screen opens, that it cannot be paused, and that the test will be submitted automatically when the time is over. I agree that I will type the passage myself, without copying or pasting, and that my result will be calculated by the SSC full-mistake and half-mistake method.</span>
     </label>
 
     <div class="actions">
-      <button type="button" class="btn secondary" id="ins-back">&larr; Back to passage list</button>
+      <button type="button" class="btn secondary" id="ins-back">&larr; Back to Login</button>
       <button type="button" class="btn" id="ins-begin" disabled>I am ready to begin</button>
     </div>
   </div>
 </div>
 
-<!-- ================= TEST ================= -->
+<!-- ================= STEP 3 : TEST ================= -->
 <div id="screen-test" class="testscreen" hidden>
   <div class="testhead">
     <div class="examname"><span id="test-exam-name">SSC CGL — Data Entry Speed Test (DEST)</span>
@@ -366,7 +496,7 @@
   </div>
   <div class="sectionbar">
     <span>Section :</span>
-    <span class="sectab" id="section-tab">Data Entry Speed Test</span>
+    <span class="sectab" id="section-tab">Section-IV : Data Entry Speed Test</span>
     <span class="qlabel" id="question-label">Question No. 1 &middot; Passage</span>
   </div>
   <div class="testsub">
@@ -398,7 +528,7 @@
       <div class="photo">Candidate<br/>Photo</div>
       <table>
         <tr><th>Candidate Name</th><td id="panel-name">Candidate</td></tr>
-        <tr><th>Roll Number</th><td id="panel-roll">—</td></tr>
+        <tr><th>Email</th><td id="panel-roll">—</td></tr>
         <tr><th>Subject</th><td id="panel-subject">Data Entry Speed Test</td></tr>
         <tr><th>Section</th><td id="panel-section">Section-IV</td></tr>
       </table>
@@ -414,6 +544,7 @@
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
     <div class="mhead" id="confirm-title">Submit Test</div>
     <div class="mbody">
+      <table class="summary"><tr><th>Words Typed</th><td id="confirm-words">0</td></tr><tr><th>Key Depressions Typed</th><td id="confirm-kd">0</td></tr><tr><th>Time Left</th><td id="confirm-time">00:15:00</td></tr></table>
       <p id="confirm-text">Are you sure you want to submit?</p>
       <div class="row">
         <button type="button" class="btn secondary" id="confirm-cancel">No</button>
@@ -423,7 +554,7 @@
   </div>
 </div>
 
-<!-- ================= RESULT ================= -->
+<!-- ================= STEP 5 : RESULT ================= -->
 <div id="screen-result" hidden>
   <main class="wrap" id="result-wrap"></main>
 </div>
@@ -514,9 +645,9 @@ PASSAGES.forEach(function(p,i){ p.text = p.text + PASSAGE_CLOSINGS[i]; p.n = i+1
 var $ = function(id){ return document.getElementById(id); };
 var state = {
   mode: MODES[0], passage: null, practice: false,
-  candidate: {name:"Candidate", roll:"", category:"UR"},
+  candidate: {name:"Candidate", roll:"", email:"", category:"UR"}, user:null, savedAttempts:[],
   timerId: null, endAt: 0, startedAt: 0, submitted: true,
-  backspaces: 0, deletes: 0, snapshots: [], lastResult: null, history: []
+  backspaces: 0, deletes: 0, snapshots: [], lastResult: null
 };
 function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];}); }
 function fmt(n,d){ return Number(n).toFixed(d===undefined?2:d); }
@@ -530,7 +661,7 @@ function excerptFor(mode, passage){
   return cut.slice(0,lastSpace).trim();
 }
 function showScreen(name){
-  ["home","instructions","test","result"].forEach(function(n){
+  ["home","login","instructions","test","result"].forEach(function(n){
     $("screen-"+n).hidden = (n!==name);
   });
   window.scrollTo(0,0);
@@ -557,38 +688,58 @@ function renderPassages(){
       && (!topic || p.topic===topic) && (!diff || p.diff===diff);
   });
   $("no-passages").hidden = list.length>0;
-  $("passage-grid").innerHTML = list.map(function(p){
-    var ex = excerptFor(state.mode,p);
-    var sizeNote = state.mode.id==="cgl" ? p.text.length.toLocaleString("en-IN")+" key depressions"
-      : ex.length.toLocaleString("en-IN")+" key depressions in this mode";
-    return '<article class="card"><div class="num">Passage '+p.n+' &middot; CGL pattern</div>'
-      +'<h3>'+esc(p.title)+'</h3>'
-      +'<div class="meta"><span>'+esc(p.topic)+'</span><span>'+wordsOf(p.text).length+' words</span>'
-      +'<span>'+sizeNote+'</span><span>'+esc(p.diff)+'</span><span>'+state.mode.minutes+' min</span></div>'
-      +'<p class="snippet">'+esc(p.text.slice(0,220))+'…</p><div class="spacer"></div>'
-      +'<button type="button" class="btn" data-start="'+p.n+'">Start Test</button></article>';
-  }).join("");
+  $("passage-grid").innerHTML = '<table class="passagetable"><thead><tr>'
+    + '<th>No.</th><th>Passage</th><th>Topic</th><th>Words</th><th>Key Depressions</th>'
+    + '<th>Difficulty</th><th>Duration</th><th>Action</th></tr></thead><tbody>'
+    + list.map(function(p){
+      var ex = excerptFor(state.mode,p);
+      return '<tr><td data-label="No.">'+p.n+'</td>'
+        + '<td class="ptitlecell"><span class="ptitle">'+esc(p.title)+'</span>'
+        + '<div class="psnip">'+esc(p.text.slice(0,150))+'…</div></td>'
+        + '<td data-label="Topic">'+esc(p.topic)+'</td>'
+        + '<td data-label="Words">'+wordsOf(ex).length+'</td>'
+        + '<td data-label="Key Depressions">'+ex.length.toLocaleString("en-IN")+'</td>'
+        + '<td data-label="Difficulty">'+esc(p.diff)+'</td>'
+        + '<td data-label="Duration">'+state.mode.minutes+' min</td>'
+        + '<td data-label="Action"><button type="button" class="btn" data-start="'+p.n+'">Start Test</button></td></tr>';
+    }).join("") + '</tbody></table>';
   Array.prototype.forEach.call(document.querySelectorAll("[data-start]"),function(btn){
     btn.addEventListener("click",function(){
       var n = Number(btn.getAttribute("data-start"));
-      openInstructions(PASSAGES[n-1]);
+      if(state.user) openInstructions(PASSAGES[n-1]); else openLogin(PASSAGES[n-1]);
     });
   });
 }
 function renderHistory(){
   var box = $("history-box");
-  if(!state.history.length){
-    box.innerHTML = '<p class="empty" style="margin:0">No attempt yet. Pick a passage above and take your first test.</p>';
-    $("history-sub").textContent = "Attempts from this session appear here, with your best net speed.";
+  if(!state.user){
+    $("history-sub").textContent = "Login with your email to see your saved attempts and best net speed.";
+    box.innerHTML = '<p class="empty" style="margin:0">Login to view your saved attempts. Your results are saved to your account after every test.</p>';
     return;
   }
-  var best = state.history.reduce(function(a,h){ return h.netWpm>a.netWpm?h:a; }, state.history[0]);
-  $("history-sub").textContent = "Best net speed this session: "+fmt(best.netWpm,1)+" WPM (Passage "+best.passageN+", "+best.modeName+").";
-  box.innerHTML = '<table class="plain"><tr><th>Date &amp; time</th><th>Test</th><th>Passage</th><th>Net WPM</th><th>Accuracy</th><th>Error %</th><th>Result</th></tr>'
-    + state.history.slice().reverse().map(function(h){
-      return '<tr><td>'+esc(h.when)+'</td><td>'+esc(h.modeName)+'</td><td>'+h.passageN+'. '+esc(h.passageTitle)+'</td>'
-        +'<td>'+fmt(h.netWpm,1)+'</td><td>'+fmt(h.accuracy,1)+'%</td><td>'+fmt(h.errorPct,1)+'%</td>'
-        +'<td>'+(h.qualified?'<span class="verdictcell-pass" style="font-size:14px">Qualified</span>':'<span class="verdictcell-fail" style="font-size:14px">Not Qualified</span>')+'</td></tr>';
+  var list = state.savedAttempts || [];
+  if(!list.length){
+    $("history-sub").textContent = "No saved attempt yet for " + state.user.email + ".";
+    box.innerHTML = '<p class="empty" style="margin:0">No attempt yet. Pick a passage above and take your first test.</p>';
+    return;
+  }
+  var best = list.reduce(function(a,h){ return Number(h.netWpm)>Number(a.netWpm)?h:a; }, list[0]);
+  $("history-sub").textContent = "Best net speed: " + fmt(best.netWpm,1) + " WPM ("
+    + esc(best.passageTitle||"Passage") + "). " + list.length + " saved attempt"
+    + (list.length===1?"":"s") + " for " + state.user.email + ".";
+  box.innerHTML = '<table class="plain"><tr><th>Date &amp; time</th><th>Test</th><th>Passage</th>'
+    + '<th>Net WPM</th><th>Accuracy</th><th>Error %</th><th>Result</th></tr>'
+    + list.map(function(h){
+      var when = h.createdAt || h.date || h.when || "";
+      var d = when ? new Date(when) : null;
+      var whenText = (d && !isNaN(d)) ? d.toLocaleString("en-IN",
+        {day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}) : String(when);
+      var err = (h.errorPercent!==undefined ? h.errorPercent : h.errorPct);
+      return '<tr><td>'+esc(whenText)+'</td><td>'+esc(h.mode||"cgl")+'</td>'
+        + '<td>'+esc(h.passageTitle||("Passage "+(h.passageId||"")))+'</td>'
+        + '<td>'+fmt(h.netWpm,1)+'</td><td>'+fmt(h.accuracy,1)+'%</td><td>'+fmt(err,1)+'%</td>'
+        + '<td>'+(h.qualified?'<span class="verdictcell-pass" style="font-size:14px">Qualified</span>'
+                             :'<span class="verdictcell-fail" style="font-size:14px">Not Qualified</span>')+'</td></tr>';
     }).join("") + '</table>';
 }
 
@@ -599,6 +750,9 @@ function setPractice(on){
   $("seg-practice").setAttribute("aria-pressed", String(on));
   $("tseg-exam").setAttribute("aria-pressed", String(!on));
   $("tseg-practice").setAttribute("aria-pressed", String(on));
+  var md = $("ins-mode-display");
+  if(md) md.textContent = on ? "Practice Mode (highlighting on, for learning)"
+                             : "Exam Mode (no highlighting, as in the exam hall)";
   if(!$("screen-test").hidden) applyPracticeStrip();
 }
 function openInstructions(passage){
@@ -611,14 +765,218 @@ function openInstructions(passage){
   $("ins-size").textContent = "About "+ex.length.toLocaleString("en-IN")+" key depressions, "+wordsOf(ex).length+" words";
   $("ins-standard").textContent = m.standard;
   $("ins-rule-duration").textContent = m.minutes+" minutes";
-  if(!$("cand-roll").value) $("cand-roll").value = "2026"+String(Math.floor(100000+Math.random()*900000));
+  $("ins-cand-name").textContent = state.candidate.name;
+  $("ins-cand-email").textContent = state.candidate.email || "—";
+  $("ins-category").value = state.candidate.category || "UR";
+  $("ins-back").innerHTML = state.user ? "&larr; Back to Passage List" : "&larr; Back to Login";
+  $("ins-cand-subject").textContent = m.id==="cgl" ? "Data Entry Speed Test (DEST)" : m.name;
   $("declare").checked = false;
   $("ins-begin").disabled = true;
   showScreen("instructions");
 }
+/* ---- Step 1: Candidate Login with email OTP ---- */
+function apiCall(path, options){
+  options = options || {};
+  options.credentials = "include";
+  if(options.body){
+    options.headers = {"Content-Type":"application/json"};
+    options.body = JSON.stringify(options.body);
+  }
+  return fetch(path, options).then(function(res){
+    return res.json().catch(function(){ return {}; }).then(function(data){
+      return {ok: res.ok, status: res.status, data: data || {}};
+    });
+  });
+}
+function loginError(msg){
+  var box = $("login-error");
+  box.textContent = msg;
+  box.hidden = !msg;
+}
+function updateAccountUI(){
+  var bar = $("account-bar");
+  if(state.user){
+    bar.hidden = false;
+    $("account-name").textContent = "Candidate: " + state.user.name + " (" + state.user.email + ")";
+  } else {
+    bar.hidden = true;
+    $("account-name").textContent = "";
+  }
+}
+function setUser(user){
+  state.user = user || null;
+  if(user){
+    state.candidate.name = user.name || state.candidate.name;
+    state.candidate.email = user.email || "";
+    state.candidate.roll = user.email || "";
+  }
+  updateAccountUI();
+}
+function openLogin(passage){
+  state.passage = passage;
+  var m = state.mode;
+  $("login-exam-name").textContent = m.id==="cgl"
+    ? "Combined Graduate Level Examination — Tier-II, Session-II, Section-IV : Data Entry Speed Test (DEST)"
+    : m.examName;
+  $("login-section").textContent = m.id==="cgl"
+    ? "Staff Selection Commission · Computer Based Examination" : m.section;
+  $("login-passage-note").textContent = "Passage " + passage.n + " — " + passage.title
+    + " · " + m.minutes + " minutes";
+  if(state.candidate.name && state.candidate.name!=="Candidate") $("login-name").value = state.candidate.name;
+  if(state.candidate.email) $("login-email").value = state.candidate.email;
+  $("otp-step-email").hidden = false;
+  $("otp-step-code").hidden = true;
+  $("otp-input").value = "";
+  loginError("");
+  showScreen("login");
+  setTimeout(function(){ ($("login-name").value ? $("login-email") : $("login-name")).focus(); }, 60);
+}
+function startResendCooldown(){
+  var btn = $("btn-resend-otp"), left = 60;
+  clearInterval(state.resendTimer);
+  btn.disabled = true;
+  btn.textContent = "Resend OTP (" + left + "s)";
+  state.resendTimer = setInterval(function(){
+    left--;
+    if(left<=0){
+      clearInterval(state.resendTimer);
+      btn.disabled = false;
+      btn.textContent = "Resend OTP";
+    } else {
+      btn.textContent = "Resend OTP (" + left + "s)";
+    }
+  }, 1000);
+}
+function sendOtp(){
+  var name = $("login-name").value.trim();
+  var email = $("login-email").value.trim();
+  if(!email || email.indexOf("@")<1){
+    loginError("Please enter a valid email address.");
+    $("login-email").focus();
+    return;
+  }
+  loginError("");
+  $("btn-send-otp").disabled = true;
+  $("btn-resend-otp").disabled = true;
+  apiCall("/api/auth/request-otp", {method:"POST", body:{email:email, name:name}})
+  .then(function(r){
+    $("btn-send-otp").disabled = false;
+    if(r.ok && r.data.ok){
+      $("otp-step-email").hidden = true;
+      $("otp-step-code").hidden = false;
+      $("otp-sent-note").textContent = "A 6-digit OTP has been sent to " + email + ". Enter it below to login.";
+      $("otp-input").value = "";
+      startResendCooldown();
+      $("otp-input").focus();
+    } else {
+      $("btn-resend-otp").disabled = false;
+      loginError(r.data.error || r.data.message || "Could not send OTP. Please check your email and try again.");
+    }
+  })
+  .catch(function(){
+    $("btn-send-otp").disabled = false;
+    $("btn-resend-otp").disabled = false;
+    loginError("Login service unavailable — please try again");
+  });
+}
+function verifyOtp(){
+  var name = $("login-name").value.trim();
+  var email = $("login-email").value.trim();
+  var otp = $("otp-input").value.trim();
+  if(!/^\d{6}$/.test(otp)){
+    loginError("Please enter the 6-digit OTP sent to your email.");
+    $("otp-input").focus();
+    return;
+  }
+  loginError("");
+  $("btn-verify-otp").disabled = true;
+  apiCall("/api/auth/verify-otp", {method:"POST", body:{email:email, otp:otp, name:name}})
+  .then(function(r){
+    $("btn-verify-otp").disabled = false;
+    if(r.ok && r.data.ok && r.data.user){
+      setUser(r.data.user);
+      loadAttempts();
+      if(state.passage) openInstructions(state.passage);
+      else { renderHistory(); showScreen("home"); }
+    } else {
+      loginError(r.data.error || r.data.message || "Wrong or expired OTP. Please try again.");
+    }
+  })
+  .catch(function(){
+    $("btn-verify-otp").disabled = false;
+    loginError("Login service unavailable — please try again");
+  });
+}
+function checkSession(){
+  apiCall("/api/auth/me", {method:"GET"})
+  .then(function(r){
+    if(r.ok && r.data.user){
+      setUser(r.data.user);
+      loadAttempts();
+    } else {
+      setUser(null);
+      renderHistory();
+    }
+  })
+  .catch(function(){
+    /* Preview / API unreachable: passage list stays visible, login shows the message. */
+    setUser(null);
+    renderHistory();
+  });
+}
+function doLogout(){
+  apiCall("/api/auth/logout", {method:"POST", body:{}})
+  .catch(function(){ return null; })
+  .then(function(){
+    setUser(null);
+    state.savedAttempts = [];
+    state.candidate.email = "";
+    state.candidate.roll = "";
+    renderHistory();
+    showScreen("home");
+  });
+}
+function loadAttempts(){
+  if(!state.user){ renderHistory(); return; }
+  apiCall("/api/attempts", {method:"GET"})
+  .then(function(r){
+    if(r.ok && r.data.attempts) state.savedAttempts = r.data.attempts;
+    renderHistory();
+    var pc = $("progress-chart");
+    if(pc) pc.innerHTML = progressChartHtml();
+  })
+  .catch(function(){ renderHistory(); });
+}
+function saveAttempt(r){
+  var m = state.mode, p = state.passage;
+  var limit = CATEGORY_LIMITS[state.candidate.category];
+  var payload = {
+    passageId: p.n, passageTitle: p.title, mode: m.id,
+    durationSec: m.minutes*60, keyDepressions: r.kdTyped,
+    grossWpm: r.grossWpm, netWpm: r.netWpm, kdph: r.netKdph,
+    accuracy: r.accuracy, errorPercent: r.errorPct,
+    fullMistakes: r.fullTotal, halfMistakes: r.halfTotal,
+    qualified: r.errorPct<=limit, category: state.candidate.category,
+    perMinute: perMinuteData(r)
+  };
+  apiCall("/api/attempts", {method:"POST", body:payload})
+  .then(function(res){
+    var el = $("save-status");
+    if(res.ok){
+      if(el) el.textContent = "Attempt saved to your account.";
+      loadAttempts();
+    } else if(el){
+      el.textContent = "Attempt could not be saved. Please login again and retake the test to save it.";
+    }
+  })
+  .catch(function(){
+    var el = $("save-status");
+    if(el) el.textContent = "Login service unavailable — please try again. This attempt could not be saved.";
+  });
+}
 </script>
 <script>
-/* ---- Test screen ---- */
+/* ---- Step 3: Test screen ---- */
 function clockText(ms){
   var s = Math.max(0, Math.ceil(ms/1000));
   var h = Math.floor(s/3600), m = Math.floor((s%3600)/60), sec = s%60;
@@ -626,21 +984,17 @@ function clockText(ms){
 }
 function startTest(){
   var m = state.mode, p = state.passage;
-  state.candidate = {
-    name: $("cand-name").value.trim() || "Candidate",
-    roll: $("cand-roll").value.trim() || "—",
-    category: $("cand-category").value
-  };
+  state.candidate.category = $("ins-category").value || state.candidate.category;
   state.passageText = excerptFor(m,p);
   state.backspaces = 0; state.deletes = 0; state.snapshots = []; state.submitted = false;
   $("test-exam-name").textContent = m.examName;
   $("test-section").textContent = m.section;
-  $("section-tab").textContent = m.id==="cgl" ? "Data Entry Speed Test" : m.name;
+  $("section-tab").textContent = m.id==="cgl" ? "Section-IV : Data Entry Speed Test" : m.name;
   $("question-label").textContent = "Question No. 1 · Passage "+p.n;
   $("test-passage-name").textContent = p.n+". "+p.title;
   $("count-target").textContent = state.passageText.length.toLocaleString("en-IN");
   $("panel-name").textContent = state.candidate.name;
-  $("panel-roll").textContent = state.candidate.roll;
+  $("panel-roll").textContent = state.candidate.email || state.candidate.roll;
   $("panel-subject").textContent = m.id==="cgl" ? "Data Entry Speed Test" : m.name;
   $("panel-section").textContent = m.id==="cgl" ? "Section-IV" : m.section;
   /* Master passage as word spans (plain in Exam Mode; coloured only in Practice Mode) */
@@ -708,13 +1062,17 @@ function applyPracticeStrip(){
   var done = typed.slice(0, finishedCurrent?typed.length:typed.length-1);
   var correct = done.filter(function(w,i){ return w===expected[i]; }).length;
   strip.innerHTML = "<b>Practice Mode:</b> "+correct+" of "+done.length+" completed words correct. "
-    + "Green = correct, red = wrong, yellow = current word. Exam Mode hides all of this.";
+    + "Bold navy = correct, shaded and underlined = wrong, shaded = current word. Exam Mode hides all of this.";
 }
 function openConfirm(){
   if(state.submitted) return;
   var left = Math.max(0, state.endAt-Date.now());
-  $("confirm-text").textContent = "Are you sure you want to submit? Time Left : "+clockText(left)
-    + ". The timer keeps running while this box is open. Once submitted, you cannot type further, and your official speed is calculated over the full "+state.mode.minutes+" minutes.";
+  $("confirm-words").textContent = wordsOf($("typebox").value).length.toLocaleString("en-IN");
+  $("confirm-kd").textContent = $("typebox").value.length.toLocaleString("en-IN");
+  $("confirm-time").textContent = clockText(left);
+  $("confirm-text").textContent = "Are you sure you want to submit? The timer keeps running while this box is open. "
+    + "Once submitted, you cannot type further, and your official speed is calculated over the full "
+    + state.mode.minutes + " minutes.";
   $("confirm-modal").hidden = false;
   $("confirm-cancel").focus();
 }
@@ -903,15 +1261,9 @@ function submitTest(auto){
   var r=scoreTest();
   r.auto=!!auto;
   state.lastResult=r;
-  var limit=CATEGORY_LIMITS[state.candidate.category];
-  state.history.push({
-    when:new Date().toLocaleString("en-IN",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}),
-    modeName:state.mode.name, passageN:state.passage.n, passageTitle:state.passage.title,
-    netWpm:r.netWpm, accuracy:r.accuracy, errorPct:r.errorPct,
-    qualified:r.errorPct<=limit
-  });
   renderResult();
   showScreen("result");
+  saveAttempt(r);
 }
 </script>
 <script>
@@ -946,12 +1298,12 @@ function chartSvg(perMinute){
   var w=Math.max(320,perMinute.length*54), h=190, base=155;
   var bars=perMinute.map(function(v,i){
     var bh=Math.round(v/max*120), x=34+i*54;
-    return '<rect x="'+x+'" y="'+(base-bh)+'" width="36" height="'+bh+'" fill="#0b4f9c"></rect>'
-      +'<text x="'+(x+18)+'" y="'+(base-bh-6)+'" text-anchor="middle" font-size="12" fill="#17233b">'+fmt(v,0)+'</text>'
-      +'<text x="'+(x+18)+'" y="'+(base+18)+'" text-anchor="middle" font-size="11" fill="#5b6a84">Min '+(i+1)+'</text>';
+    return '<rect x="'+x+'" y="'+(base-bh)+'" width="36" height="'+bh+'" fill="#337ab7"></rect>'
+      +'<text x="'+(x+18)+'" y="'+(base-bh-6)+'" text-anchor="middle" font-size="12" fill="#1a1a1a">'+fmt(v,0)+'</text>'
+      +'<text x="'+(x+18)+'" y="'+(base+18)+'" text-anchor="middle" font-size="11" fill="#3d4c63">Min '+(i+1)+'</text>';
   }).join("");
   return '<svg viewBox="0 0 '+w+' '+h+'" width="100%" style="max-width:'+w+'px" role="img" aria-label="Gross words per minute by minute">'
-    +'<line x1="24" y1="'+base+'" x2="'+(w-8)+'" y2="'+base+'" stroke="#8fa3bd"></line>'+bars+'</svg>';
+    +'<line x1="24" y1="'+base+'" x2="'+(w-8)+'" y2="'+base+'" stroke="#8a9bb0"></line>'+bars+'</svg>';
 }
 function markedWords(words, marks, extraClass){
   if(!words.length) return '<span class="empty">(nothing typed)</span>';
@@ -961,6 +1313,268 @@ function markedWords(words, marks, extraClass){
     return '<span class="cw-'+cls+'">'+esc(w)+'</span>';
   }).join(" ");
 }
+
+/* ---- Analysis charts (hand-drawn SVG, SSC palette, real attempt data) ---- */
+function perMinuteData(r){
+  var ratio = r.grossWpm>0 ? Math.max(0, r.netWpm/r.grossWpm) : 0;
+  return r.perMinute.map(function(g,i){
+    var kd = kdAtSecond((i+1)*60) - kdAtSecond(i*60);
+    if(kd<0) kd = 0;
+    return {minute:i+1, grossWpm:Number(fmt(g,2)),
+            netWpm:Number(fmt(g*ratio,2)), keyDepressions:kd};
+  });
+}
+function lineChart(series, opts){
+  opts = opts || {};
+  var W=720, H=270, L=52, R=16, T=16, B=42;
+  var xs=[], ys=[];
+  series.forEach(function(sr){ sr.points.forEach(function(pt){ xs.push(pt.x); ys.push(pt.y); }); });
+  if(opts.target!==undefined) ys.push(opts.target);
+  var xMin = opts.xMin!==undefined?opts.xMin:Math.min.apply(null,xs.concat([0]));
+  var xMax = opts.xMax!==undefined?opts.xMax:Math.max.apply(null,xs.concat([1]));
+  var yMax = Math.max.apply(null,ys.concat([1]))*1.15;
+  if(opts.yMax) yMax = Math.max(yMax, opts.yMax);
+  function X(x){ return L + (x-xMin)/((xMax-xMin)||1)*(W-L-R); }
+  function Y(y){ return T + (1-y/yMax)*(H-T-B); }
+  var out = '<svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="'+esc(opts.label||"Line chart")+'">';
+  for(var i=0;i<=4;i++){
+    var yv=yMax*i/4, yy=Y(yv);
+    out += '<line x1="'+L+'" y1="'+yy+'" x2="'+(W-R)+'" y2="'+yy+'" stroke="#c3cedb" stroke-width="1"></line>'
+      + '<text x="'+(L-8)+'" y="'+(yy+4)+'" text-anchor="end" font-size="12" fill="#3d4c63">'
+      + (opts.yFmt?opts.yFmt(yv):fmt(yv,0)) + '</text>';
+  }
+  var xStep = (xMax-xMin)>16 ? 5 : 1;
+  for(var x=Math.ceil(xMin); x<=xMax; x+=xStep){
+    out += '<text x="'+X(x)+'" y="'+(H-B+20)+'" text-anchor="middle" font-size="12" fill="#3d4c63">'
+      + (opts.xFmt?opts.xFmt(x):x) + '</text>';
+  }
+  out += '<line x1="'+L+'" y1="'+Y(0)+'" x2="'+(W-R)+'" y2="'+Y(0)+'" stroke="#8a9bb0"></line>'
+    + '<line x1="'+L+'" y1="'+T+'" x2="'+L+'" y2="'+Y(0)+'" stroke="#8a9bb0"></line>'
+    + '<text x="'+((L+W-R)/2)+'" y="'+(H-4)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#1a3a5f">'
+    + esc(opts.xLabel||"") + '</text>'
+    + '<text x="14" y="'+((T+H-B)/2)+'" text-anchor="middle" font-size="13" font-weight="700" fill="#1a3a5f" '
+    + 'transform="rotate(-90 14 '+((T+H-B)/2)+')">' + esc(opts.yLabel||"") + '</text>';
+  if(opts.target!==undefined){
+    out += '<line x1="'+L+'" y1="'+Y(opts.target)+'" x2="'+(W-R)+'" y2="'+Y(opts.target)
+      + '" stroke="#000000" stroke-width="1.5" stroke-dasharray="7 5"></line>'
+      + '<text x="'+(W-R-4)+'" y="'+(Y(opts.target)-7)+'" text-anchor="end" font-size="12.5" font-weight="700" fill="#000000">'
+      + esc(opts.targetLabel||"Target") + '</text>';
+  }
+  series.forEach(function(sr){
+    if(sr.points.length>1){
+      out += '<polyline fill="none" stroke="'+sr.color+'" stroke-width="2.5"'
+        + (sr.dash?' stroke-dasharray="7 5"':'')
+        + ' points="'+sr.points.map(function(pt){return X(pt.x)+","+Y(pt.y);}).join(" ")+'"></polyline>';
+    }
+    sr.points.forEach(function(pt){
+      out += '<circle cx="'+X(pt.x)+'" cy="'+Y(pt.y)+'" r="4.5" fill="#ffffff" stroke="'+sr.color+'" stroke-width="2.5">'
+        + '<title>'+esc(pt.title||(sr.label+": "+fmt(pt.y,1)))+'</title></circle>';
+    });
+  });
+  return out + '</svg>';
+}
+function legendHtml(items){
+  return '<div class="chartlegend">'+items.map(function(it){
+    return '<span><span class="sw" style="background:'+it[1]+'"></span>'+esc(it[0])+'</span>';
+  }).join("")+'</div>';
+}
+function donutChart(parts){
+  var total = parts.reduce(function(a,x){return a+x.value;},0);
+  var R=78, C=2*Math.PI*R, offset=0;
+  var out = '<svg viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Correct, incorrect, missed and extra words">';
+  if(!total){
+    out += '<circle cx="100" cy="100" r="'+R+'" fill="none" stroke="#d9e2ec" stroke-width="30"></circle>';
+  }
+  parts.forEach(function(part){
+    if(!part.value) return;
+    var len = part.value/total*C;
+    out += '<circle cx="100" cy="100" r="'+R+'" fill="none" stroke="'+part.color+'" stroke-width="30"'
+      + ' stroke-dasharray="'+len+' '+(C-len)+'" stroke-dashoffset="'+(-offset)+'"'
+      + ' transform="rotate(-90 100 100)"><title>'+esc(part.label)+': '+part.value
+      + ' ('+fmt(part.value/total*100,1)+'%)</title></circle>';
+    offset += len;
+  });
+  out += '<text x="100" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#1a3a5f">'+total+'</text>'
+    + '<text x="100" y="116" text-anchor="middle" font-size="12" fill="#3d4c63">words</text></svg>';
+  var rows = parts.map(function(part){
+    return '<tr><td><span class="sw" style="display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:8px;background:'
+      + part.color+'"></span>'+esc(part.label)+'</td><td><b>'+part.value+'</b></td><td>'
+      + (total?fmt(part.value/total*100,1):"0.0")+'%</td></tr>';
+  }).join("");
+  return '<div class="donutwrap">'+out
+    + '<table class="plain"><tr><th>Word type</th><th>Count</th><th>Share</th></tr>'+rows+'</table></div>';
+}
+function hBars(rows, maxVal){
+  var max = maxVal || Math.max.apply(null, rows.map(function(x){return x.value;}).concat([1]));
+  return '<div class="hbars">'+rows.map(function(x){
+    var pct = Math.min(100, x.value/max*100);
+    return '<div class="hbar"><span>'+esc(x.label)+'</span>'
+      + '<span class="track"><span class="fill '+(x.cls||"")+'" style="display:block;width:'+pct+'%"></span>'
+      + (x.limit!==undefined?'<span class="limitmark" style="left:'+Math.min(100,x.limit/max*100)+'%" title="Limit '+x.limit+'%"></span>':'')
+      + '</span><span class="count">'+esc(x.display!==undefined?x.display:x.value)+'</span></div>';
+  }).join("")+'</div>';
+}
+function progressChartHtml(){
+  if(!state.user)
+    return '<p class="empty">Login to see your progress across attempts. Your Net WPM and Accuracy from every saved attempt will appear here.</p>';
+  var list = (state.savedAttempts||[]).slice();
+  list.sort(function(a,b){
+    return new Date(a.createdAt||a.date||0) - new Date(b.createdAt||b.date||0);
+  });
+  if(list.length<2)
+    return '<p class="empty">You have '+list.length+' saved attempt'+(list.length===1?"":"s")
+      + '. Take more tests — the Net WPM and Accuracy progress lines appear here from your second saved attempt.</p>';
+  function pts(key, unit){
+    return list.map(function(h,i){
+      var d = h.createdAt||h.date ? new Date(h.createdAt||h.date) : null;
+      var when = (d && !isNaN(d)) ? d.toLocaleDateString("en-IN",{day:"2-digit",month:"short"}) : "Attempt "+(i+1);
+      return {x:i+1, y:Number(h[key])||0,
+              title:when+" · "+(h.passageTitle||"Passage")+": "+fmt(h[key],1)+unit};
+    });
+  }
+  return '<div class="twocol"><div><h3 style="margin:0 0 6px;font-size:15px">Net WPM over attempts</h3>'
+    + lineChart([{label:"Net WPM",color:"#1a3a5f",points:pts("netWpm"," WPM")}],
+        {xLabel:"Attempt",yLabel:"Net WPM",label:"Net WPM over attempts",xMin:1})
+    + '</div><div><h3 style="margin:0 0 6px;font-size:15px">Accuracy over attempts</h3>'
+    + lineChart([{label:"Accuracy",color:"#337ab7",points:pts("accuracy","%")}],
+        {xLabel:"Attempt",yLabel:"Accuracy %",label:"Accuracy over attempts",xMin:1,yMax:100,
+         yFmt:function(v){return fmt(v,0)+"%";}})
+    + '</div></div><p class="chartnote">Each point is one saved attempt, oldest to latest. Hover or tap a point for its date and value.</p>';
+}
+function analysisHtml(r){
+  var m = state.mode;
+  var pm = perMinuteData(r);
+  var targetWpm = m.id==="chsl" ? 35 : 26.7;
+  var targetLabel = m.id==="chsl" ? "CHSL standard 35 WPM"
+    : "CGL standard 26.7 WPM (8,000 KDPH)";
+  var html = "";
+  /* 1. Speed graph */
+  html += '<div class="greybar">Analysis — Speed Graph (WPM per Minute)</div>'
+    + '<div class="chartbox">'
+    + legendHtml([["Gross WPM","#1a3a5f"],["Net WPM","#337ab7"],["Target","#000000"]])
+    + lineChart([
+        {label:"Gross WPM",color:"#1a3a5f",points:pm.map(function(x){
+          return {x:x.minute,y:x.grossWpm,title:"Minute "+x.minute+" · Gross "+fmt(x.grossWpm,1)+" WPM"};})},
+        {label:"Net WPM",color:"#337ab7",points:pm.map(function(x){
+          return {x:x.minute,y:x.netWpm,title:"Minute "+x.minute+" · Net "+fmt(x.netWpm,1)+" WPM"};})}
+      ],{xLabel:"Minute",yLabel:"WPM",label:"Gross and Net WPM per minute",
+         target:targetWpm,targetLabel:targetLabel,xMin:1,xMax:Math.max(m.minutes,pm.length)})
+    + '<p class="chartnote">Net WPM per minute applies your overall error rate to each minute. '
+    + 'Hover or tap a point for its value. Minutes above the dashed line are at or above the standard.</p></div>';
+  /* 2. Accuracy & error donut */
+  html += '<div class="greybar">Analysis — Accuracy &amp; Errors (Words)</div>'
+    + '<div class="chartbox">'
+    + donutChart([
+        {label:"Correct words",value:r.correctWords,color:"#1a3a5f"},
+        {label:"Incorrect words",value:r.incorrectWords,color:"#337ab7"},
+        {label:"Missed words",value:r.missedWords,color:"#8a9bb0"},
+        {label:"Extra words",value:r.extraWords,color:"#d9e2ec"}
+      ])
+    + '<p class="chartnote">Accuracy '+fmt(r.accuracy,2)+'% · Error '+fmt(r.errorPct,2)
+    + '% · '+r.typed.length+' words typed of '+r.totalWords+' passage words.</p></div>';
+  /* 3. Mistake breakdown */
+  var full = [["Omission",r.full.omission],["Substitution",r.full.substitution],
+    ["Addition",r.full.addition],["Spelling",r.full.spelling],
+    ["Repetition",r.full.repetition],["Incomplete word",r.full.incomplete]];
+  var half = [["Spacing",r.half.spacing],["Punctuation",r.half.punctuation],
+    ["Capitalisation",r.half.capitalisation],["Transposition",r.half.transposition],
+    ["Paragraph",r.half.paragraph]];
+  var maxMistake = Math.max.apply(null, full.concat(half).map(function(x){return x[1];}).concat([1]));
+  html += '<div class="greybar">Analysis — Mistake Breakdown (SSC Types)</div>'
+    + '<div class="chartbox"><h3 style="margin:0 0 6px;font-size:15px">Full mistakes — 1 mark each (total '+r.fullTotal+')</h3>'
+    + hBars(full.map(function(x){return {label:x[0],value:x[1]};}), maxMistake)
+    + '<h3 style="margin:16px 0 6px;font-size:15px">Half mistakes — 0.5 mark each (total '+r.halfTotal+')</h3>'
+    + hBars(half.map(function(x){return {label:x[0],value:x[1],cls:"steel"};}), maxMistake)
+    + '<p class="chartnote">Weighted errors: '+fmt(r.weighted,1)+' = '+r.fullTotal+' full + ('
+    + r.halfTotal+' half ÷ 2). The longest bar is where you lose the most marks.</p></div>';
+  /* 4. Key-depression progress */
+  var typedMinutes = Math.max(1, Math.ceil(r.timeTakenSec/60));
+  var cum = [{x:0,y:0,title:"Start · 0 key depressions"}];
+  for(var i=1;i<=typedMinutes;i++){
+    var kd = i>=typedMinutes ? r.kdTyped : kdAtSecond(i*60);
+    cum.push({x:i,y:kd,title:"Minute "+i+" · "+kd.toLocaleString("en-IN")+" key depressions"});
+  }
+  var targetPts = [{x:0,y:0,title:"Target pace · 0"},
+    {x:m.minutes,y:state.passageText.length,
+     title:"Target · "+state.passageText.length.toLocaleString("en-IN")+" key depressions in "+m.minutes+" minutes"}];
+  var paceAtStop = Math.round(state.passageText.length * r.timeTakenSec/(m.minutes*60));
+  var paceDiff = r.kdTyped - paceAtStop;
+  html += '<div class="greybar">Analysis — Key-Depression Progress vs Target</div>'
+    + '<div class="chartbox">'
+    + legendHtml([["Your key depressions","#1a3a5f"],["Target pace","#8a9bb0"]])
+    + lineChart([
+        {label:"Your key depressions",color:"#1a3a5f",points:cum},
+        {label:"Target pace",color:"#8a9bb0",dash:true,points:targetPts}
+      ],{xLabel:"Minute",yLabel:"Key Depressions",label:"Cumulative key depressions against target pace",
+         xMin:0,xMax:m.minutes,yFmt:function(v){return Math.round(v).toLocaleString("en-IN");}})
+    + '<p class="chartnote">You typed '+r.kdTyped.toLocaleString("en-IN")+' of '
+    + state.passageText.length.toLocaleString("en-IN")+' key depressions. At the time you stopped, '
+    + 'target pace was '+paceAtStop.toLocaleString("en-IN")+' — you were '
+    + Math.abs(paceDiff).toLocaleString("en-IN")+' key depressions '
+    + (paceDiff>=0?"<b>ahead of</b>":"<b>behind</b>")+' pace.</p></div>';
+  /* 5. Category verdict */
+  var cats = [["UR (General)",20],["OBC / EWS",25],["SC / ST / Others",30]];
+  html += '<div class="greybar">Analysis — Category Verdict (Error % vs Limit)</div>'
+    + '<div class="chartbox">'
+    + hBars(cats.map(function(c){
+        var pass = r.errorPct<=c[1];
+        return {label:c[0]+" — limit "+c[1]+"%", value:r.errorPct, limit:c[1],
+          cls: pass?"":"grey",
+          display: fmt(r.errorPct,1)+"% "};
+      }), 35)
+    + cats.map(function(c){
+        var pass = r.errorPct<=c[1];
+        return '<p class="chartnote" style="margin-top:4px">'+esc(c[0])+': <b style="color:'
+          + (pass?"#137333":"#b3261e")+'">'+(pass?"PASS":"FAIL")+'</b> — your error '
+          + fmt(r.errorPct,2)+'% against the '+c[1]+'% limit.</p>';
+      }).join("")
+    + '<p class="chartnote">The black mark on each bar is that category limit. A bar ending before its mark passes.</p></div>';
+  /* 6. Consistency & weak areas */
+  var slowest = pm.slice().sort(function(a,b){return a.grossWpm-b.grossWpm;}).slice(0,3)
+    .sort(function(a,b){return a.minute-b.minute;});
+  var topWords = topEntries(r.mistypedWords,8), topKeys = topEntries(r.mistypedKeys,8);
+  var halfN = Math.max(1, Math.floor(pm.length/2));
+  var firstAvg = pm.slice(0,halfN).reduce(function(a,x){return a+x.grossWpm;},0)/halfN;
+  var secondAvg = pm.length>halfN
+    ? pm.slice(halfN).reduce(function(a,x){return a+x.grossWpm;},0)/(pm.length-halfN) : firstAvg;
+  var tips = [dominantTip(r)];
+  if(pm.length>=4 && secondAvg < firstAvg*0.9)
+    tips.push("Your pace dropped from "+fmt(firstAvg,1)+" WPM in the first half to "+fmt(secondAvg,1)
+      +" WPM in the second half. Practise full 15-minute tests without stopping, and keep your eyes on the passage, not the keyboard, when you tire.");
+  else if(pm.length>=4 && secondAvg > firstAvg*1.1)
+    tips.push("You started slowly ("+fmt(firstAvg,1)+" WPM) and finished faster ("+fmt(secondAvg,1)
+      +" WPM). A 2-minute warm-up passage before the test will bring your opening minutes up to speed.");
+  if(state.backspaces > r.kdTyped*0.08 && r.kdTyped>0)
+    tips.push("You pressed Backspace "+state.backspaces+" times — over 8% of your key depressions. Correcting every small error costs more time than the half mistake itself; fix only errors you catch instantly.");
+  else
+    tips.push("Keep accuracy above 95% while raising speed: at your current error rate of "
+      + fmt(r.errorPct,1)+"%, every 1 WPM of gross speed you add is worth about "
+      + fmt(r.grossWpm?r.netWpm/r.grossWpm:1,2)+" WPM net.");
+  html += '<div class="greybar">Analysis — Consistency &amp; Weak Areas</div>'
+    + '<div class="chartbox">'
+    + '<p class="sub" style="margin:0"><b>Consistency:</b> '+esc(consistencyNote(r))+'</p>'
+    + '<p class="sub" style="margin:6px 0 0"><b>Slowest minutes:</b> '
+    + (slowest.length?slowest.map(function(x){
+        return "Minute "+x.minute+" ("+fmt(x.grossWpm,1)+" WPM)";}).join(" · "):"—")
+    + ' &nbsp;|&nbsp; <b>Backspace presses:</b> '+state.backspaces
+    + ' &nbsp;|&nbsp; <b>Delete presses:</b> '+state.deletes+'</p>'
+    + '<div class="twocol" style="margin-top:14px"><div>'
+    + '<h3 style="margin:0 0 6px;font-size:15px">Most mistyped words</h3>'
+    + (topWords.length?hBars(topWords.map(function(x){return {label:x[0],value:x[1]};}))
+                      :'<p class="empty">None.</p>')
+    + '</div><div><h3 style="margin:0 0 6px;font-size:15px">Most mistyped keys</h3>'
+    + (topKeys.length?hBars(topKeys.map(function(x){return {label:x[0],value:x[1],cls:"steel"};}))
+                     :'<p class="empty">None.</p>')
+    + '</div></div>'
+    + '<h3 style="margin:16px 0 4px;font-size:15px">Improvement tips</h3>'
+    + '<ol class="tiplist">'+tips.slice(0,3).map(function(t){return "<li>"+esc(t)+"</li>";}).join("")+'</ol>'
+    + '</div>';
+  /* 7. Progress over attempts */
+  html += '<div class="greybar">Analysis — Progress Over Attempts</div>'
+    + '<div class="chartbox" id="progress-chart">'+progressChartHtml()+'</div>';
+  return html;
+}
+
 function renderResult(){
   var r=state.lastResult, m=state.mode, p=state.passage;
   var cat=state.candidate.category, limit=CATEGORY_LIMITS[cat];
@@ -968,9 +1582,10 @@ function renderResult(){
   var timeTaken=Math.floor(r.timeTakenSec/60)+" min "+String(r.timeTakenSec%60).padStart(2,"0")+" sec";
   var rows=[
     ["Candidate Name", esc(state.candidate.name)],
-    ["Roll Number", esc(state.candidate.roll)],
+    ["Email", esc(state.candidate.email || state.candidate.roll)],
     ["Test", esc(m.examName)],
     ["Passage", p.n+". "+esc(p.title)+" ("+esc(p.topic)+")"],
+    ["Duration", m.minutes+" minutes (00:"+String(m.minutes).padStart(2,"0")+":00)"],
     ["Category", CATEGORY_NAMES[cat]+" — maximum "+limit+"% errors allowed"],
     ["Result", qualified
       ? '<span class="verdictcell-pass">QUALIFIED</span>'
@@ -1035,16 +1650,7 @@ function renderResult(){
     + mistakeTable("Half mistakes (0.5 each)",halfRows,r.halfTotal)
     +'</div></div>'
 
-    +'<div class="greybar">Speed Analysis</div>'
-    +'<div class="chartbox"><h3 style="margin:0 0 8px;font-size:15px">Gross WPM by minute</h3>'
-    + chartSvg(r.perMinute)
-    +'<p class="sub" style="margin:8px 0 0"><b>Consistency:</b> '+esc(consistencyNote(r))+'</p>'
-    +'<p class="sub" style="margin:6px 0 0"><b>Improvement tip:</b> '+esc(dominantTip(r))+'</p>'
-    +'<h3 style="margin:16px 0 8px;font-size:15px">Most mistyped words</h3>'
-    +(topWords.length?'<div class="chips">'+topWords.map(function(x){return '<span>'+esc(x[0])+' × '+x[1]+'</span>';}).join("")+'</div>':'<p class="empty">None.</p>')
-    +'<h3 style="margin:16px 0 8px;font-size:15px">Most mistyped keys</h3>'
-    +(topKeys.length?'<div class="chips">'+topKeys.map(function(x){return '<span>'+esc(x[0])+' × '+x[1]+'</span>';}).join("")+'</div>':'<p class="empty">None.</p>')
-    +'</div>'
+    + analysisHtml(r)
 
     +'<div class="greybar">Word-by-Word Comparison</div>'
     +'<div class="legend"><span><span class="cw-wrong">word</span> wrong</span>'
@@ -1060,6 +1666,7 @@ function renderResult(){
     +'<div class="errlist"><div class="errrow head"><span>#</span><span>Expected</span><span>You typed</span><span class="etype">Type</span></div>'
     + errRows + '</div>'
 
+    +'<p class="savestatus" id="save-status">Saving attempt to your account…</p>'
     +'<div class="actions">'
     +'<button type="button" class="btn" id="res-retake">Retake Same Passage</button>'
     +'<button type="button" class="btn secondary" id="res-next">Next Passage</button>'
@@ -1085,7 +1692,7 @@ function downloadResult(){
   var lines=[
     "SSC CGL Typing Test — Result","=============================",
     "Test: "+m.examName,
-    "Candidate: "+state.candidate.name+"  Roll: "+state.candidate.roll+"  Category: "+CATEGORY_NAMES[state.candidate.category],
+    "Candidate: "+state.candidate.name+"  Email: "+(state.candidate.email||state.candidate.roll)+"  Category: "+CATEGORY_NAMES[state.candidate.category],
     "Passage: "+p.n+". "+p.title,
     "Result: "+(r.errorPct<=limit?"QUALIFIED":"NOT QUALIFIED")+" (error limit "+limit+"%)",
     "Gross speed: "+fmt(r.grossWpm,2)+" WPM ("+Math.round(r.grossKdph)+" KDPH)",
@@ -1124,7 +1731,26 @@ function downloadResult(){
   $("declare").addEventListener("change",function(){
     $("ins-begin").disabled=!this.checked;
   });
-  $("ins-back").addEventListener("click",function(){ showScreen("home"); });
+  $("ins-back").addEventListener("click",function(){
+    if(state.user) showScreen("home"); else openLogin(state.passage);
+  });
+  $("ins-category").addEventListener("change",function(){ state.candidate.category = this.value; });
+  $("login-back").addEventListener("click",function(){ showScreen("home"); });
+  $("btn-send-otp").addEventListener("click",sendOtp);
+  $("btn-verify-otp").addEventListener("click",verifyOtp);
+  $("btn-resend-otp").addEventListener("click",function(){ if(!this.disabled) sendOtp(); });
+  $("btn-change-email").addEventListener("click",function(){
+    $("otp-step-code").hidden = true;
+    $("otp-step-email").hidden = false;
+    loginError("");
+    $("login-email").focus();
+  });
+  $("btn-logout").addEventListener("click",doLogout);
+  $("login-form").addEventListener("submit",function(e){
+    e.preventDefault();
+    if($("otp-step-code").hidden) sendOtp(); else verifyOtp();
+  });
+  checkSession();
   $("ins-begin").addEventListener("click",startTest);
   $("seg-exam").addEventListener("click",function(){ setPractice(false); });
   $("seg-practice").addEventListener("click",function(){ setPractice(true); });

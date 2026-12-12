@@ -2,7 +2,9 @@
 set -euo pipefail
 cd /opt/apps/typingtest
 git pull --ff-only
-sudo nginx -t
-sudo systemctl reload nginx
-curl -fsS -H "Host: pyqpulse.in" http://127.0.0.1/ >/dev/null
+npm install --omit=dev --no-audit --no-fund
+sudo systemctl restart pyqpulse
+sleep 2
+curl -fsS http://127.0.0.1:3010/api/health
+echo
 echo "pyqpulse.in deployed: $(git rev-parse --short HEAD)"
