@@ -111,13 +111,13 @@ async function requestOtp(req, res) {
   await mailer.sendMail({
     from: `PYQPulse <${MAIL_FROM}>`,
     to: email,
-    subject: `${otp} is your PYQPulse login OTP`,
-    text: `Hello${displayName ? " " + displayName : ""},\n\nYour PYQPulse login OTP is ${otp}. It is valid for 10 minutes.\n\nIf you did not request this, please ignore this email.\n\nPYQPulse — SSC CGL Typing Test\nhttps://pyqpulse.in`,
+    subject: `${otp} is your PYQPulse OTP`,
+    text: `Hello${displayName ? " " + displayName : ""},\n\nYour PYQPulse OTP is ${otp}. It is valid for 10 minutes.\n\nIf you did not request this, please ignore this email.\n\nPYQPulse — SSC CGL Typing Test\nhttps://pyqpulse.in`,
     html: `<div style="font-family:Arial,sans-serif;color:#17233b">
       <div style="background:#1a3a5f;color:#fff;padding:14px 18px;font-size:18px;font-weight:bold">PYQPulse — SSC CGL Typing Test</div>
       <div style="padding:18px;border:1px solid #d7dee9">
         <p>Hello${displayName ? " " + displayName : ""},</p>
-        <p>Your login OTP is:</p>
+        <p>Your OTP is:</p>
         <p style="font-size:32px;font-weight:bold;letter-spacing:6px;color:#1a3a5f">${otp}</p>
         <p>Valid for 10 minutes. If you did not request this, please ignore this email.</p>
         <p><a href="https://pyqpulse.in">pyqpulse.in</a></p>
@@ -126,39 +126,102 @@ async function requestOtp(req, res) {
   return sendJson(res, 200, { ok: true });
 }
 
-async function verifyOtp(req, res) {
-  const { email: rawEmail, otp, name } = await readBody(req);
-  const email = normEmail(rawEmail);
-  const code = String(otp || "").trim();
-  if (!EMAIL_RE.test(email) || !/^\d{6}$/.test(code))
-    return sendJson(res, 400, { ok: false, error: "Enter the 6-digit OTP sent to your email." });
+/* ---- password auth: OTP only for registration + reset ---- */
+function hashPassword(password) {
+  const salt = crypto.randomBytes(16).toString("hex");
+  const hash = crypto.scryptSync(password, salt, 64).toString("hex");
+  return `scrypt:${salt}:${hash}`;
+}
+function checkPassword(password, stored) {
+  if (!stored || !stored.startsWith("scrypt:")) return false;
+  const [, salt, hash] = stored.split(":");
+  const calc = crypto.scryptSync(password, salt, 64);
+  return crypto.timingSafeEqual(calc, Buffer.from(hash, "hex"));
+}
+async function checkOtp(email, code) {
+  if (!/^\d{6}$/.test(code)) return "Enter the 6-digit OTP sent to your email.";
   const rec = await db.collection("otps").findOne({ email });
-  if (!rec || rec.expiresAt < new Date())
-    return sendJson(res, 400, { ok: false, error: "OTP expired. Please request a new OTP." });
-  if (rec.attempts >= 5)
-    return sendJson(res, 429, { ok: false, error: "Too many wrong attempts. Please request a new OTP." });
+  if (!rec || rec.expiresAt < new Date()) return "OTP expired. Please request a new OTP.";
+  if (rec.attempts >= 5) return "Too many wrong attempts. Please request a new OTP.";
   if (rec.hash !== sha(email + ":" + code)) {
     await db.collection("otps").updateOne({ email }, { $inc: { attempts: 1 } });
-    return sendJson(res, 400, { ok: false, error: "Wrong OTP. Please check and try again." });
+    return "Wrong OTP. Please check and try again.";
   }
   await db.collection("otps").deleteOne({ email });
-  const displayName = String(name || "").trim().slice(0, 80);
-  const now = new Date();
-  await db.collection("users").updateOne(
-    { email },
-    { $set: { lastLoginAt: now, ...(displayName ? { name: displayName } : {}) },
-      $setOnInsert: { email, createdAt: now, ...(displayName ? {} : { name: "" }) } },
-    { upsert: true }
-  );
-  const user = await db.collection("users").findOne({ email });
+  return null;
+}
+async function startSession(res, user) {
   const token = crypto.randomBytes(32).toString("hex");
   await db.collection("sessions").insertOne({
     tokenHash: sha(token), userId: user._id,
-    expiresAt: new Date(Date.now() + 30 * 24 * 3600 * 1000), createdAt: now,
+    expiresAt: new Date(Date.now() + 30 * 24 * 3600 * 1000), createdAt: new Date(),
   });
   return sendJson(res, 200, { ok: true, user: publicUser(user) }, {
     "Set-Cookie": `pyq_session=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${30 * 24 * 3600}`,
   });
+}
+function validPassword(res, password) {
+  if (typeof password !== "string" || password.length < 8) {
+    sendJson(res, 400, { ok: false, error: "Password must be at least 8 characters." });
+    return false;
+  }
+  return true;
+}
+
+async function register(req, res) {
+  const { email: rawEmail, otp, name, password } = await readBody(req);
+  const email = normEmail(rawEmail);
+  if (!EMAIL_RE.test(email)) return sendJson(res, 400, { ok: false, error: "Enter a valid email address." });
+  if (!validPassword(res, password)) return;
+  const existing = await db.collection("users").findOne({ email });
+  if (existing && existing.passwordHash)
+    return sendJson(res, 400, { ok: false, error: "Account already exists. Please login with your password." });
+  const otpError = await checkOtp(email, String(otp || "").trim());
+  if (otpError) return sendJson(res, 400, { ok: false, error: otpError });
+  const displayName = String(name || "").trim().slice(0, 80);
+  const now = new Date();
+  await db.collection("users").updateOne(
+    { email },
+    { $set: { passwordHash: hashPassword(password), lastLoginAt: now,
+              ...(displayName ? { name: displayName } : {}) },
+      $setOnInsert: { email, createdAt: now, ...(displayName ? {} : { name: "" }) } },
+    { upsert: true }
+  );
+  const user = await db.collection("users").findOne({ email });
+  return startSession(res, user);
+}
+
+async function login(req, res) {
+  const { email: rawEmail, password } = await readBody(req);
+  const email = normEmail(rawEmail);
+  const ip = req.headers["x-real-ip"] || req.socket.remoteAddress || "";
+  if (rateLimited("login:" + email) || rateLimited("login-ip:" + ip))
+    return sendJson(res, 429, { ok: false, error: "Too many login attempts. Please wait a few minutes." });
+  const user = EMAIL_RE.test(email) ? await db.collection("users").findOne({ email }) : null;
+  if (!user) return sendJson(res, 400, { ok: false, error: "No account with this email. Please register first." });
+  if (!user.passwordHash)
+    return sendJson(res, 400, { ok: false, error: "No password set for this account. Use Forgot Password to set one." });
+  if (!checkPassword(String(password || ""), user.passwordHash))
+    return sendJson(res, 400, { ok: false, error: "Wrong password. Please try again." });
+  await db.collection("users").updateOne({ _id: user._id }, { $set: { lastLoginAt: new Date() } });
+  return startSession(res, user);
+}
+
+async function resetPassword(req, res) {
+  const { email: rawEmail, otp, password } = await readBody(req);
+  const email = normEmail(rawEmail);
+  if (!EMAIL_RE.test(email)) return sendJson(res, 400, { ok: false, error: "Enter a valid email address." });
+  if (!validPassword(res, password)) return;
+  const user = await db.collection("users").findOne({ email });
+  if (!user) return sendJson(res, 400, { ok: false, error: "No account with this email. Please register first." });
+  const otpError = await checkOtp(email, String(otp || "").trim());
+  if (otpError) return sendJson(res, 400, { ok: false, error: otpError });
+  await db.collection("users").updateOne(
+    { _id: user._id },
+    { $set: { passwordHash: hashPassword(password), lastLoginAt: new Date() } }
+  );
+  await db.collection("sessions").deleteMany({ userId: user._id });
+  return startSession(res, user);
 }
 
 async function saveAttempt(req, res) {
@@ -208,7 +271,9 @@ const server = http.createServer(async (req, res) => {
     const p = url.pathname;
     if (p === "/api/health") return sendJson(res, 200, { ok: true, db: Boolean(db) });
     if (p === "/api/auth/request-otp" && req.method === "POST") return await requestOtp(req, res);
-    if (p === "/api/auth/verify-otp" && req.method === "POST") return await verifyOtp(req, res);
+    if (p === "/api/auth/register" && req.method === "POST") return await register(req, res);
+    if (p === "/api/auth/login" && req.method === "POST") return await login(req, res);
+    if (p === "/api/auth/reset-password" && req.method === "POST") return await resetPassword(req, res);
     if (p === "/api/auth/me" && req.method === "GET") {
       const user = await currentUser(req);
       return user ? sendJson(res, 200, { ok: true, user: publicUser(user) })

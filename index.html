@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
 <title>SSC CGL Typing Test — DEST</title>
-<meta name="description" content="Free SSC CGL DEST typing test in the exact exam interface: 15 minutes, 2,000 key depressions, email-OTP login, full and half mistake analysis with charts, gross and net speed, accuracy and error percentage." />
+<meta name="description" content="Free SSC CGL DEST typing test in the exact exam interface: 15 minutes, 2,000 key depressions, password account, full and half mistake analysis with charts, gross and net speed, accuracy and error percentage." />
 <link rel="canonical" href="https://pyqpulse.in/" />
 <meta property="og:title" content="SSC CGL Typing Test — DEST | PYQPulse" />
 <meta property="og:description" content="Exact SSC CGL DEST interface replica: 15-minute typing test with SSC full/half mistake result, charts and analysis." />
@@ -279,7 +279,14 @@
   .linkbtn{background:none;border:0;color:#2e6da4;text-decoration:underline;font-weight:700;
     padding:8px 4px;min-height:44px}
   .linkbtn:disabled{color:#3d4c63;text-decoration:none;cursor:not-allowed}
-  #otp-input{letter-spacing:8px;font-size:20px;text-align:center;font-weight:700}
+  .otpinput{letter-spacing:8px;font-size:20px;text-align:center;font-weight:700}
+  .authtabs{display:flex;background:#d9e2ec;border-bottom:1px solid #8a9bb0}
+  .authtabs button{flex:1;background:#d9e2ec;border:0;border-right:1px solid #8a9bb0;
+    padding:11px 10px;font-weight:700;color:#1a3a5f;min-height:44px}
+  .authtabs button:last-child{border-right:0}
+  .authtabs button[aria-selected="true"]{background:#ffffff;color:#000000;box-shadow:inset 0 -3px 0 #1a3a5f}
+  .authlinks{display:flex;flex-wrap:wrap;gap:4px 22px;justify-content:space-between;margin-top:8px}
+  .fieldhint{display:block;font-size:12.5px;font-weight:400;color:#3d4c63;margin-top:4px}
   #account-bar .fsbtn{margin-left:12px}
   #ins-category{min-height:40px;border:1px solid #8a9bb0;border-radius:0;background:#ffffff;
     padding:6px 8px;font-size:14.5px;width:100%}
@@ -389,30 +396,92 @@
     <div class="s" id="login-passage-note">Candidate Login</div>
   </div>
   <div class="loginwrap">
-    <div class="loginhead">Candidate Login</div>
+    <div class="loginhead" id="login-head">Candidate Login</div>
+    <div class="authtabs" role="tablist" aria-label="Login or Register">
+      <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="view-login">Login</button>
+      <button type="button" role="tab" id="tab-register" aria-selected="false" aria-controls="view-register">Register</button>
+    </div>
     <form class="loginbody" id="login-form" novalidate>
-      <p class="loginnote">Login with your email to start the test. Your name and email appear on the instructions, test and result screens, and your attempts are saved to your account.</p>
       <div class="loginerror" id="login-error" hidden></div>
-      <div id="otp-step-email">
-        <label>Full Name
-          <input id="login-name" type="text" placeholder="Your full name (needed first time only)" autocomplete="name" /></label>
+
+      <!-- LOGIN : email + password, no OTP -->
+      <div id="view-login" role="tabpanel" aria-labelledby="tab-login">
+        <p class="loginnote">Login with your email and password to start the test. Your name and email appear on the instructions, test and result screens, and your attempts are saved to your account.</p>
         <label>Email
           <input id="login-email" type="email" placeholder="Enter your email" autocomplete="email" /></label>
+        <label>Password
+          <input id="login-password" type="password" placeholder="Enter your password" autocomplete="current-password" /></label>
         <div class="actions">
           <button type="button" class="btn secondary" id="login-back">&larr; Back to Passage List</button>
-          <button type="button" class="btn" id="btn-send-otp">Send OTP</button>
+          <button type="button" class="btn" id="btn-login">Login</button>
+        </div>
+        <div class="authlinks">
+          <button type="button" class="linkbtn" id="btn-forgot">Forgot Password?</button>
+          <button type="button" class="linkbtn" id="btn-goto-register">New candidate? Register</button>
         </div>
       </div>
-      <div id="otp-step-code" hidden>
-        <p class="loginnote" id="otp-sent-note">A 6-digit OTP has been sent to your email.</p>
-        <label>Enter OTP
-          <input id="otp-input" type="text" inputmode="numeric" autocomplete="one-time-code"
-            maxlength="6" placeholder="------" aria-label="6-digit OTP" /></label>
-        <div class="actions">
-          <button type="button" class="linkbtn" id="btn-change-email">Change Email</button>
-          <button type="button" class="btn" id="btn-verify-otp">Verify &amp; Login</button>
+
+      <!-- REGISTER : create password, OTP once to verify email -->
+      <div id="view-register" role="tabpanel" aria-labelledby="tab-register" hidden>
+        <div id="reg-step-details">
+          <p class="loginnote">Create your account once with a password. An OTP is sent only now, to verify your email — after that you login with your password every time.</p>
+          <label>Full Name
+            <input id="reg-name" type="text" placeholder="Your full name" autocomplete="name" /></label>
+          <label>Email
+            <input id="reg-email" type="email" placeholder="Enter your email" autocomplete="email" /></label>
+          <label>Create Password
+            <input id="reg-password" type="password" placeholder="Create a password" autocomplete="new-password" />
+            <span class="fieldhint">Minimum 8 characters.</span></label>
+          <label>Confirm Password
+            <input id="reg-confirm" type="password" placeholder="Enter the password again" autocomplete="new-password" /></label>
+          <div class="actions">
+            <button type="button" class="btn secondary" id="reg-back">&larr; Back to Passage List</button>
+            <button type="button" class="btn" id="btn-reg-send-otp">Send OTP</button>
+          </div>
+          <div class="authlinks">
+            <button type="button" class="linkbtn" id="btn-goto-login">Already registered? Login</button>
+          </div>
         </div>
-        <p style="margin:6px 0 0"><button type="button" class="linkbtn" id="btn-resend-otp">Resend OTP</button></p>
+        <div id="reg-step-otp" hidden>
+          <p class="loginnote" id="reg-otp-note">A 6-digit OTP has been sent to your email.</p>
+          <label>Enter OTP
+            <input id="reg-otp-input" class="otpinput" type="text" inputmode="numeric" autocomplete="one-time-code"
+              maxlength="6" placeholder="------" aria-label="6-digit OTP" /></label>
+          <div class="actions">
+            <button type="button" class="linkbtn" id="btn-reg-change">Change Details</button>
+            <button type="button" class="btn" id="btn-create-account">Create Account</button>
+          </div>
+          <p style="margin:6px 0 0"><button type="button" class="linkbtn" id="btn-reg-resend">Resend OTP</button></p>
+        </div>
+      </div>
+
+      <!-- FORGOT PASSWORD : OTP + new password -->
+      <div id="view-forgot" hidden>
+        <div id="forgot-step-email">
+          <p class="loginnote">Enter your registered email. A 6-digit OTP will be sent to it, and you can set a new password.</p>
+          <label>Email
+            <input id="forgot-email" type="email" placeholder="Enter your email" autocomplete="email" /></label>
+          <div class="actions">
+            <button type="button" class="btn secondary" id="btn-forgot-back">&larr; Back to Login</button>
+            <button type="button" class="btn" id="btn-forgot-send-otp">Send OTP</button>
+          </div>
+        </div>
+        <div id="forgot-step-reset" hidden>
+          <p class="loginnote" id="forgot-otp-note">A 6-digit OTP has been sent to your email.</p>
+          <label>Enter OTP
+            <input id="forgot-otp-input" class="otpinput" type="text" inputmode="numeric" autocomplete="one-time-code"
+              maxlength="6" placeholder="------" aria-label="6-digit OTP" /></label>
+          <label>New Password
+            <input id="forgot-password" type="password" placeholder="Create a new password" autocomplete="new-password" />
+            <span class="fieldhint">Minimum 8 characters.</span></label>
+          <label>Confirm Password
+            <input id="forgot-confirm" type="password" placeholder="Enter the password again" autocomplete="new-password" /></label>
+          <div class="actions">
+            <button type="button" class="linkbtn" id="btn-forgot-change">Change Email</button>
+            <button type="button" class="btn" id="btn-reset-password">Reset Password</button>
+          </div>
+          <p style="margin:6px 0 0"><button type="button" class="linkbtn" id="btn-forgot-resend">Resend OTP</button></p>
+        </div>
       </div>
     </form>
   </div>
@@ -774,7 +843,7 @@ function openInstructions(passage){
   $("ins-begin").disabled = true;
   showScreen("instructions");
 }
-/* ---- Step 1: Candidate Login with email OTP ---- */
+/* ---- Step 1: Candidate Login (password; OTP only at registration / reset) ---- */
 function apiCall(path, options){
   options = options || {};
   options.credentials = "include";
@@ -812,6 +881,16 @@ function setUser(user){
   }
   updateAccountUI();
 }
+function showAuthView(view){
+  $("view-login").hidden = view!=="login";
+  $("view-register").hidden = view!=="register";
+  $("view-forgot").hidden = view!=="forgot";
+  $("tab-login").setAttribute("aria-selected", String(view==="login"));
+  $("tab-register").setAttribute("aria-selected", String(view==="register"));
+  $("login-head").textContent = view==="register" ? "Candidate Registration"
+    : view==="forgot" ? "Forgot Password" : "Candidate Login";
+  loginError("");
+}
 function openLogin(passage){
   state.passage = passage;
   var m = state.mode;
@@ -822,17 +901,31 @@ function openLogin(passage){
     ? "Staff Selection Commission · Computer Based Examination" : m.section;
   $("login-passage-note").textContent = "Passage " + passage.n + " — " + passage.title
     + " · " + m.minutes + " minutes";
-  if(state.candidate.name && state.candidate.name!=="Candidate") $("login-name").value = state.candidate.name;
-  if(state.candidate.email) $("login-email").value = state.candidate.email;
-  $("otp-step-email").hidden = false;
-  $("otp-step-code").hidden = true;
-  $("otp-input").value = "";
-  loginError("");
+  if(state.candidate.email){
+    $("login-email").value = state.candidate.email;
+    $("reg-email").value = state.candidate.email;
+    $("forgot-email").value = state.candidate.email;
+  }
+  if(state.candidate.name && state.candidate.name!=="Candidate") $("reg-name").value = state.candidate.name;
+  $("login-password").value = "";
+  $("reg-step-details").hidden = false;
+  $("reg-step-otp").hidden = true;
+  $("reg-otp-input").value = "";
+  $("forgot-step-email").hidden = false;
+  $("forgot-step-reset").hidden = true;
+  $("forgot-otp-input").value = "";
+  showAuthView("login");
   showScreen("login");
-  setTimeout(function(){ ($("login-name").value ? $("login-email") : $("login-name")).focus(); }, 60);
+  setTimeout(function(){ ($("login-email").value ? $("login-password") : $("login-email")).focus(); }, 60);
 }
-function startResendCooldown(){
-  var btn = $("btn-resend-otp"), left = 60;
+function afterAuth(user){
+  setUser(user);
+  loadAttempts();
+  if(state.passage) openInstructions(state.passage);
+  else { renderHistory(); showScreen("home"); }
+}
+function startResendCooldown(btnId){
+  var btn = $(btnId), left = 60;
   clearInterval(state.resendTimer);
   btn.disabled = true;
   btn.textContent = "Resend OTP (" + left + "s)";
@@ -847,63 +940,189 @@ function startResendCooldown(){
     }
   }, 1000);
 }
-function sendOtp(){
-  var name = $("login-name").value.trim();
+function validEmail(email){ return !!email && email.indexOf("@")>0 && email.indexOf(".", email.indexOf("@"))>0; }
+function checkPasswordPair(pw, confirm, pwEl, confirmEl){
+  if(!pw || pw.length<8){
+    loginError("Password must be at least 8 characters.");
+    pwEl.focus();
+    return false;
+  }
+  if(pw!==confirm){
+    loginError("Passwords do not match. Please enter the same password in both fields.");
+    confirmEl.focus();
+    return false;
+  }
+  return true;
+}
+/* Login tab: email + password only — no OTP */
+function doLogin(){
   var email = $("login-email").value.trim();
-  if(!email || email.indexOf("@")<1){
+  var password = $("login-password").value;
+  if(!validEmail(email)){
     loginError("Please enter a valid email address.");
     $("login-email").focus();
     return;
   }
+  if(!password){
+    loginError("Please enter your password.");
+    $("login-password").focus();
+    return;
+  }
   loginError("");
-  $("btn-send-otp").disabled = true;
-  $("btn-resend-otp").disabled = true;
+  $("btn-login").disabled = true;
+  apiCall("/api/auth/login", {method:"POST", body:{email:email, password:password}})
+  .then(function(r){
+    $("btn-login").disabled = false;
+    if(r.ok && r.data.ok && r.data.user){
+      $("login-password").value = "";
+      afterAuth(r.data.user);
+    } else {
+      loginError(r.data.error || r.data.message || "Login failed. Please check your email and password.");
+    }
+  })
+  .catch(function(){
+    $("btn-login").disabled = false;
+    loginError("Login service unavailable — please try again");
+  });
+}
+/* Register tab: details + create password, then OTP once to verify email */
+function regSendOtp(){
+  var name = $("reg-name").value.trim();
+  var email = $("reg-email").value.trim();
+  if(!name){
+    loginError("Please enter your full name.");
+    $("reg-name").focus();
+    return;
+  }
+  if(!validEmail(email)){
+    loginError("Please enter a valid email address.");
+    $("reg-email").focus();
+    return;
+  }
+  if(!checkPasswordPair($("reg-password").value, $("reg-confirm").value,
+      $("reg-password"), $("reg-confirm"))) return;
+  loginError("");
+  $("btn-reg-send-otp").disabled = true;
+  $("btn-reg-resend").disabled = true;
   apiCall("/api/auth/request-otp", {method:"POST", body:{email:email, name:name}})
   .then(function(r){
-    $("btn-send-otp").disabled = false;
+    $("btn-reg-send-otp").disabled = false;
     if(r.ok && r.data.ok){
-      $("otp-step-email").hidden = true;
-      $("otp-step-code").hidden = false;
-      $("otp-sent-note").textContent = "A 6-digit OTP has been sent to " + email + ". Enter it below to login.";
-      $("otp-input").value = "";
-      startResendCooldown();
-      $("otp-input").focus();
+      $("reg-step-details").hidden = true;
+      $("reg-step-otp").hidden = false;
+      $("reg-otp-note").textContent = "A 6-digit OTP has been sent to " + email
+        + ". Enter it below to create your account.";
+      $("reg-otp-input").value = "";
+      startResendCooldown("btn-reg-resend");
+      $("reg-otp-input").focus();
     } else {
-      $("btn-resend-otp").disabled = false;
+      $("btn-reg-resend").disabled = false;
       loginError(r.data.error || r.data.message || "Could not send OTP. Please check your email and try again.");
     }
   })
   .catch(function(){
-    $("btn-send-otp").disabled = false;
-    $("btn-resend-otp").disabled = false;
+    $("btn-reg-send-otp").disabled = false;
+    $("btn-reg-resend").disabled = false;
     loginError("Login service unavailable — please try again");
   });
 }
-function verifyOtp(){
-  var name = $("login-name").value.trim();
-  var email = $("login-email").value.trim();
-  var otp = $("otp-input").value.trim();
+function createAccount(){
+  var name = $("reg-name").value.trim();
+  var email = $("reg-email").value.trim();
+  var password = $("reg-password").value;
+  var otp = $("reg-otp-input").value.trim();
   if(!/^\d{6}$/.test(otp)){
     loginError("Please enter the 6-digit OTP sent to your email.");
-    $("otp-input").focus();
+    $("reg-otp-input").focus();
+    return;
+  }
+  if(!checkPasswordPair(password, $("reg-confirm").value,
+      $("reg-password"), $("reg-confirm"))){
+    $("reg-step-otp").hidden = true;
+    $("reg-step-details").hidden = false;
     return;
   }
   loginError("");
-  $("btn-verify-otp").disabled = true;
-  apiCall("/api/auth/verify-otp", {method:"POST", body:{email:email, otp:otp, name:name}})
+  $("btn-create-account").disabled = true;
+  apiCall("/api/auth/register", {method:"POST",
+    body:{name:name, email:email, password:password, otp:otp}})
   .then(function(r){
-    $("btn-verify-otp").disabled = false;
+    $("btn-create-account").disabled = false;
     if(r.ok && r.data.ok && r.data.user){
-      setUser(r.data.user);
-      loadAttempts();
-      if(state.passage) openInstructions(state.passage);
-      else { renderHistory(); showScreen("home"); }
+      $("reg-password").value = "";
+      $("reg-confirm").value = "";
+      $("reg-otp-input").value = "";
+      afterAuth(r.data.user);
     } else {
-      loginError(r.data.error || r.data.message || "Wrong or expired OTP. Please try again.");
+      loginError(r.data.error || r.data.message || "Could not create account. Please check the OTP and try again.");
     }
   })
   .catch(function(){
-    $("btn-verify-otp").disabled = false;
+    $("btn-create-account").disabled = false;
+    loginError("Login service unavailable — please try again");
+  });
+}
+/* Forgot Password: OTP + new password */
+function forgotSendOtp(){
+  var email = $("forgot-email").value.trim();
+  if(!validEmail(email)){
+    loginError("Please enter a valid email address.");
+    $("forgot-email").focus();
+    return;
+  }
+  loginError("");
+  $("btn-forgot-send-otp").disabled = true;
+  $("btn-forgot-resend").disabled = true;
+  apiCall("/api/auth/request-otp", {method:"POST", body:{email:email}})
+  .then(function(r){
+    $("btn-forgot-send-otp").disabled = false;
+    if(r.ok && r.data.ok){
+      $("forgot-step-email").hidden = true;
+      $("forgot-step-reset").hidden = false;
+      $("forgot-otp-note").textContent = "A 6-digit OTP has been sent to " + email
+        + ". Enter it below and set a new password.";
+      $("forgot-otp-input").value = "";
+      startResendCooldown("btn-forgot-resend");
+      $("forgot-otp-input").focus();
+    } else {
+      $("btn-forgot-resend").disabled = false;
+      loginError(r.data.error || r.data.message || "Could not send OTP. Please check your email and try again.");
+    }
+  })
+  .catch(function(){
+    $("btn-forgot-send-otp").disabled = false;
+    $("btn-forgot-resend").disabled = false;
+    loginError("Login service unavailable — please try again");
+  });
+}
+function resetPassword(){
+  var email = $("forgot-email").value.trim();
+  var otp = $("forgot-otp-input").value.trim();
+  var password = $("forgot-password").value;
+  if(!/^\d{6}$/.test(otp)){
+    loginError("Please enter the 6-digit OTP sent to your email.");
+    $("forgot-otp-input").focus();
+    return;
+  }
+  if(!checkPasswordPair(password, $("forgot-confirm").value,
+      $("forgot-password"), $("forgot-confirm"))) return;
+  loginError("");
+  $("btn-reset-password").disabled = true;
+  apiCall("/api/auth/reset-password", {method:"POST",
+    body:{email:email, otp:otp, password:password}})
+  .then(function(r){
+    $("btn-reset-password").disabled = false;
+    if(r.ok && r.data.ok && r.data.user){
+      $("forgot-password").value = "";
+      $("forgot-confirm").value = "";
+      $("forgot-otp-input").value = "";
+      afterAuth(r.data.user);
+    } else {
+      loginError(r.data.error || r.data.message || "Could not reset password. Please check the OTP and try again.");
+    }
+  })
+  .catch(function(){
+    $("btn-reset-password").disabled = false;
     loginError("Login service unavailable — please try again");
   });
 }
@@ -1736,19 +1955,60 @@ function downloadResult(){
   });
   $("ins-category").addEventListener("change",function(){ state.candidate.category = this.value; });
   $("login-back").addEventListener("click",function(){ showScreen("home"); });
-  $("btn-send-otp").addEventListener("click",sendOtp);
-  $("btn-verify-otp").addEventListener("click",verifyOtp);
-  $("btn-resend-otp").addEventListener("click",function(){ if(!this.disabled) sendOtp(); });
-  $("btn-change-email").addEventListener("click",function(){
-    $("otp-step-code").hidden = true;
-    $("otp-step-email").hidden = false;
+  $("reg-back").addEventListener("click",function(){ showScreen("home"); });
+  $("tab-login").addEventListener("click",function(){
+    showAuthView("login"); $("login-email").focus();
+  });
+  $("tab-register").addEventListener("click",function(){
+    showAuthView("register");
+    ($("reg-step-otp").hidden ? $("reg-name") : $("reg-otp-input")).focus();
+  });
+  $("btn-goto-register").addEventListener("click",function(){
+    if($("login-email").value.trim()) $("reg-email").value = $("login-email").value.trim();
+    showAuthView("register"); $("reg-name").focus();
+  });
+  $("btn-goto-login").addEventListener("click",function(){
+    if($("reg-email").value.trim()) $("login-email").value = $("reg-email").value.trim();
+    showAuthView("login"); $("login-password").focus();
+  });
+  $("btn-login").addEventListener("click",doLogin);
+  $("btn-reg-send-otp").addEventListener("click",regSendOtp);
+  $("btn-create-account").addEventListener("click",createAccount);
+  $("btn-reg-resend").addEventListener("click",function(){ if(!this.disabled) regSendOtp(); });
+  $("btn-reg-change").addEventListener("click",function(){
+    $("reg-step-otp").hidden = true;
+    $("reg-step-details").hidden = false;
     loginError("");
-    $("login-email").focus();
+    $("reg-email").focus();
+  });
+  $("btn-forgot").addEventListener("click",function(){
+    if($("login-email").value.trim()) $("forgot-email").value = $("login-email").value.trim();
+    $("forgot-step-email").hidden = false;
+    $("forgot-step-reset").hidden = true;
+    showAuthView("forgot");
+    $("forgot-email").focus();
+  });
+  $("btn-forgot-back").addEventListener("click",function(){
+    showAuthView("login"); $("login-email").focus();
+  });
+  $("btn-forgot-send-otp").addEventListener("click",forgotSendOtp);
+  $("btn-reset-password").addEventListener("click",resetPassword);
+  $("btn-forgot-resend").addEventListener("click",function(){ if(!this.disabled) forgotSendOtp(); });
+  $("btn-forgot-change").addEventListener("click",function(){
+    $("forgot-step-reset").hidden = true;
+    $("forgot-step-email").hidden = false;
+    loginError("");
+    $("forgot-email").focus();
   });
   $("btn-logout").addEventListener("click",doLogout);
   $("login-form").addEventListener("submit",function(e){
     e.preventDefault();
-    if($("otp-step-code").hidden) sendOtp(); else verifyOtp();
+    if(!$("view-login").hidden) doLogin();
+    else if(!$("view-register").hidden){
+      if($("reg-step-otp").hidden) regSendOtp(); else createAccount();
+    } else if(!$("view-forgot").hidden){
+      if($("forgot-step-reset").hidden) forgotSendOtp(); else resetPassword();
+    }
   });
   checkSession();
   $("ins-begin").addEventListener("click",startTest);
