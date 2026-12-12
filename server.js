@@ -147,7 +147,7 @@ async function verifyOtp(req, res) {
   await db.collection("users").updateOne(
     { email },
     { $set: { lastLoginAt: now, ...(displayName ? { name: displayName } : {}) },
-      $setOnInsert: { email, name: displayName, createdAt: now } },
+      $setOnInsert: { email, createdAt: now, ...(displayName ? {} : { name: "" }) } },
     { upsert: true }
   );
   const user = await db.collection("users").findOne({ email });
